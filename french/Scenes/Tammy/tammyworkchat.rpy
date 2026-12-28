@@ -1,10 +1,10 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Tammy/tammyworkchat.rpy:12
 translate french tammyworkchat_53dc2856:
 
     # tm "Hey, [pcname]. I'm getting off work pretty soon. Wanna go out on a date?"
-    tm "Salut, [pcname]. Je finis bientôt le boulot. Ça te dit de sortir ensemble ?"
+    tm "Salut, [pcname]. Je finis bientôt le boulot. Ça te dit, un rencard ?"
 
 # game/Scenes/Tammy/tammyworkchat.rpy:15
 translate french tammyworkchat_65c424e9:
@@ -28,13 +28,13 @@ translate french tammyworkchat_65c424e9_2:
 translate french tammyworkchat_4d1a6d13:
 
     # tm "Ooh, that sounds good! I'll give her a call."
-    tm "Ooh, ça a l'air bien ! Je vais l'appeler."
+    tm "Ooh, ça me dit bien ! Je vais l'appeler."
 
 # game/Scenes/Tammy/tammyworkchat.rpy:27
 translate french tammyworkchat_4d1a6d13_1:
 
     # tm "Ooh, that sounds good! I'll give her a call."
-    tm "Ooh, ça a l'air bien ! Je vais l'appeler."
+    tm "Ooh, ça me dit bien ! Je vais l'appeler."
 
 # game/Scenes/Tammy/tammyworkchat.rpy:30
 translate french tammyworkchat_4d1a6d13_2:
@@ -106,7 +106,7 @@ translate french tammyworkconvo_d9ce9749:
 translate french tammyworkconvo_e5844f44:
 
     # "Then it's time to get to school."
-    "Ensuite, il est temps d'aller à l'école."
+    "Ensuite, il est temps d'aller à la fac."
 
 # game/Scenes/Tammy/tammyworkchat.rpy:75
 translate french tammysolodate_55e811b5:
@@ -136,7 +136,7 @@ translate french tammysolodate_ce36037c:
 translate french tammysolodate_36de0b55:
 
     # tm "So I was thinking we could go over to the school cafe, if you want to?"
-    tm "Alors je me disais qu'on pourrait aller au café de l'école, si tu veux ?"
+    tm "Alors je me disais qu'on pourrait aller au café de la fac, si tu veux ?"
 
 # game/Scenes/Tammy/tammyworkchat.rpy:83
 translate french tammysolodate_59a349bf:
@@ -148,7 +148,7 @@ translate french tammysolodate_59a349bf:
 translate french tammysolodate_1f469c5b:
 
     # tm "Awesome! I'll just get finished up here real quick and we can go."
-    tm "Super ! Je finis juste ça rapidement et on y va."
+    tm "Super ! Je termine vite fait ici et on y va."
 
 # game/Scenes/Tammy/tammyworkchat.rpy:90
 translate french tammysolodate_8a16607a:
@@ -220,11 +220,11 @@ translate french strings:
 
     # game/Scenes/Tammy/tammyworkchat.rpy:44
     old "Let's go to The Grotto with Suzy"
-    new "Allons à The Grotto avec Suzy"
+    new "Allons au Grotto avec Suzy"
 
     # game/Scenes/Tammy/tammyworkchat.rpy:47
     old "Let's go to The Grotto with Suzy (NEW CONVOS)"
-    new "Allons à The Grotto avec Suzy (NOUVELLES CONVERSATIONS)"
+    new "Allons au Grotto avec Suzy (NOUVELLES CONVERSATIONS)"
 
     # game/Scenes/Tammy/tammyworkchat.rpy:50
     old "We should go out, just me and you"
