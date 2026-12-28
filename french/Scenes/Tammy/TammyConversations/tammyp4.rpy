@@ -1,10 +1,10 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Tammy/TammyConversations/tammyp4.rpy:12
 translate french tammyp4_b3c75113:
 
     # tm "Hmm... I don't really get embarrassed easily anymore."
-    tm "Hmm... Je ne suis plus vraiment gênée facilement maintenant."
+    tm "Hmm... Il n'y a plus grand-chose qui me gêne, maintenant."
 
 # game/Scenes/Tammy/TammyConversations/tammyp4.rpy:14
 translate french tammyp4_7dbb06fe:
@@ -16,7 +16,7 @@ translate french tammyp4_7dbb06fe:
 translate french tammyp4_517688f5:
 
     # tm "You remember I was pretty heavy back then?"
-    tm "Tu te souviens que j’étais assez gros à l’époque ?"
+    tm "Tu te souviens que j’étais plutôt grosse à l’époque ?"
 
 # game/Scenes/Tammy/TammyConversations/tammyp4.rpy:17
 translate french tammyp4_61f9d13f:
@@ -28,19 +28,19 @@ translate french tammyp4_61f9d13f:
 translate french tammyp4_90e934b9:
 
     # tm "She just harassed me all the fucking time about my weight."
-    tm "Elle n’arrêtait pas de me harceler tout le temps à propos de mon poids."
+    tm "Elle me harcelait tout le temps à propos de mon poids, putain."
 
 # game/Scenes/Tammy/TammyConversations/tammyp4.rpy:19
 translate french tammyp4_e0983f18:
 
     # tm "Then once, in gym class, she pulled my gym shorts off and took them."
-    tm "Puis un jour, en cours de gym, elle m’a retiré mon short de sport et me l’a pris."
+    tm "Puis un jour, en cours de sport, elle m’a retiré mon short et me l’a pris."
 
 # game/Scenes/Tammy/TammyConversations/tammyp4.rpy:20
 translate french tammyp4_2ebfc425:
 
     # tm "I stood there in my underwear while she tossed my shorts back and forth with her friends, laughing about how big they were."
-    tm "Je suis resté là en sous-vêtements pendant qu’elle lançait mon short d’un bout à l’autre avec ses copines, en rigolant de sa taille."
+    tm "Je suis restée là, en sous-vêtements, pendant qu’elle et ses copines se lançaient mon short en rigolant de sa taille."
 
 # game/Scenes/Tammy/TammyConversations/tammyp4.rpy:21
 translate french tammyp4_b101b427:
@@ -58,13 +58,13 @@ translate french tammyp4_c2851a07:
 translate french tammyp4_60da982f:
 
     # tm "It gets worse though. One of the girls pulled out her phone and took pictures of me in my underwear."
-    tm "Mais ça empire. Une des filles a sorti son téléphone et a pris des photos de moi en sous-vêtements."
+    tm "Mais il y a pire. Une des filles a sorti son téléphone et a pris des photos de moi en sous-vêtements."
 
 # game/Scenes/Tammy/TammyConversations/tammyp4.rpy:26
 translate french tammyp4_2444c810:
 
     # tm "I was trying to cover myself and hide, but they got a few pictures."
-    tm "J’essayais de me couvrir et de me cacher, mais elles ont pris quelques photos."
+    tm "J’essayais de me couvrir et de me cacher, mais elles ont réussi à en prendre quelques-unes."
 
 # game/Scenes/Tammy/TammyConversations/tammyp4.rpy:27
 translate french tammyp4_10f70037:
@@ -76,7 +76,7 @@ translate french tammyp4_10f70037:
 translate french tammyp4_cdc4773f:
 
     # tm "So, that was fun."
-    tm "Alors, c’était sympa."
+    tm "Bref, un vrai bonheur."
 
 # game/Scenes/Tammy/TammyConversations/tammyp4.rpy:29
 translate french tammyp4_6d6521f6:
@@ -118,13 +118,13 @@ translate french tammyp4_6de1774f:
 translate french tammyp4_b9801e45:
 
     # tm "She actually apologized for that whole thing. Said she felt awful about it."
-    tm "En fait, elle s'est excusée pour toute cette histoire. Elle a dit qu'elle se sentait vraiment mal à ce sujet."
+    tm "Elle s'est même excusée pour toute cette histoire. Elle a dit qu'elle s'en voulait énormément."
 
 # game/Scenes/Tammy/TammyConversations/tammyp4.rpy:40
 translate french tammyp4_b6f3a659:
 
     # pc "Oh, wow. That's nice."
-    pc "Oh, wow. C'est sympa."
+    pc "Oh, ouah. C'est sympa."
 
 # game/Scenes/Tammy/TammyConversations/tammyp4.rpy:41
 translate french tammyp4_898b79c4:
@@ -172,5 +172,5 @@ translate french tammyp4_25ffa93e:
 translate french tammyp4_12604935:
 
     # tm "Yeah. Embarrassing moments will pass. Everything can be overcome."
-    tm "Ouais. Les moments gênants finissent par passer. On peut surmonter tout."
+    tm "Ouais. Les moments gênants finissent par passer. On peut tout surmonter."
 
