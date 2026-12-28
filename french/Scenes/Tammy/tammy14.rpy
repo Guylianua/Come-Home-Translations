@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Tammy/tammy14.rpy:18
 translate french tammy14_7a4e2492:
@@ -64,7 +64,7 @@ translate french tammy14_7704ce42:
 translate french tammy14_dbcf64d2:
 
     # ss "Her step-dad is being awful again."
-    ss "Son beau-père se comporte encore comme un monstre."
+    ss "Son beau-père est encore odieux avec elle."
 
 # game/Scenes/Tammy/tammy14.rpy:33
 translate french tammy14_c999da2a:
@@ -112,7 +112,7 @@ translate french tammy14_ceb95749:
 translate french tammy14_b95023cd:
 
     # ss "I've been telling her that she can move in with us, Mom."
-    ss "Je lui ai dit qu’elle pouvait emménager avec nous, maman."
+    ss "Je lui ai dit qu’elle pouvait emménager avec nous, Maman."
 
 # game/Scenes/Tammy/tammy14.rpy:48
 translate french tammy14_6d319373:
@@ -154,19 +154,19 @@ translate french tammy14_24587f81:
 translate french tammy14_6511bc47:
 
     # sp "I've made my share of mistakes too. It's hard to get out of them sometimes."
-    sp "J'ai fait ma part d'erreurs moi aussi. C'est difficile de s'en sortir parfois."
+    sp "J'ai fait mon lot d'erreurs, moi aussi. Ce n'est pas toujours facile de s'en sortir."
 
 # game/Scenes/Tammy/tammy14.rpy:57
 translate french tammy14_80ccefda:
 
     # sp "Hopefully your mom will come around eventually."
-    sp "Avec un peu de chance, ta mère finira par se raviser."
+    sp "Avec un peu de chance, ta mère finira par ouvrir les yeux."
 
 # game/Scenes/Tammy/tammy14.rpy:58
 translate french tammy14_4207618e:
 
     # sp "Until then, why don't you stay here, please?"
-    sp "En attendant, pourquoi ne resterais-tu pas ici, s'il te plaît ?"
+    sp "En attendant, reste ici, s'il te plaît."
 
 # game/Scenes/Tammy/tammy14.rpy:61
 translate french tammy14_457c6c40:
@@ -244,13 +244,13 @@ translate french tammy14_380d34b5:
 translate french tammy14_03746258:
 
     # sp "Just focus on yourself for a while."
-    sp "Concentre-toi juste sur toi-même pendant un moment."
+    sp "Pense un peu à toi, pour une fois."
 
 # game/Scenes/Tammy/tammy14.rpy:79
 translate french tammy14_01c8cdc6:
 
     # "I know that Lisa is struggling to pay all the bills. Even then, she wouldn't accept payment for helping Tammy."
-    "Je sais que Lisa a du mal à payer toutes les factures. Même dans ces conditions, elle n'accepterait pas d'être payée pour aider Tammy."
+    "Je sais que Lisa a du mal à payer toutes les factures. Malgré ça, elle refuserait d'être payée pour aider Tammy."
 
 # game/Scenes/Tammy/tammy14.rpy:80
 translate french tammy14_423f725c:
@@ -274,7 +274,7 @@ translate french tammy14_a7518ba2:
 translate french tammy14_6bfe5e7b:
 
     # sp "Let me know if you need anything though."
-    sp "Fais-moi savoir si tu as besoin de quoi que ce soit."
+    sp "Dis-moi si tu as besoin de quoi que ce soit."
 
 # game/Scenes/Tammy/tammy14.rpy:87
 translate french tammy14_2d169360:
@@ -292,13 +292,13 @@ translate french tammy14_dfbbd1a7:
 translate french tammy14_092737ee:
 
     # ss "Good night, Mom!"
-    ss "Bonne nuit, maman !"
+    ss "Bonne nuit, Maman !"
 
 # game/Scenes/Tammy/tammy14.rpy:90
 translate french tammy14_ffdf8a5b:
 
     # tm "Good night, Mom!"
-    tm "Bonne nuit, maman !"
+    tm "Bonne nuit, Maman !"
 
 # game/Scenes/Tammy/tammy14.rpy:91
 translate french tammy14_da82243e:
@@ -340,13 +340,13 @@ translate french tammy14_13fb3cd3:
 translate french tammy14_9bd84187:
 
     # tm "Ugh, not really. Just my step-dad being a toolbag again."
-    tm "Euh, pas vraiment. C’est juste mon beau-père qui fait encore l’imbécile."
+    tm "Pff, pas vraiment. C’est juste mon beau-père qui fait encore le connard."
 
 # game/Scenes/Tammy/tammy14.rpy:102
 translate french tammy14_a309b747:
 
     # ss "One of his friends saw me and Tammy kissing at the ice cream parlor the other day and told him."
-    ss "Un de ses potes nous a vus, Tammy et moi, en train de s'embrasser à la glacerie l'autre jour et il lui a dit."
+    ss "Un de ses potes nous a vues, Tammy et moi, en train de nous embrasser chez le glacier l'autre jour, et il le lui a répété."
 
 # game/Scenes/Tammy/tammy14.rpy:103
 translate french tammy14_7b955f80:
@@ -358,7 +358,7 @@ translate french tammy14_7b955f80:
 translate french tammy14_9d57193f:
 
     # pc "Fuck, that's awful. I'm sorry."
-    pc "Putain, c'est horrible. Je suis désolée."
+    pc "Putain, c'est horrible. Je suis désolé."
 
 # game/Scenes/Tammy/tammy14.rpy:105
 translate french tammy14_9f68ab72:
@@ -382,13 +382,13 @@ translate french tammy14_c6134a41:
 translate french tammy14_050d517c:
 
     # tm "Then my mom hit me and yelled at me to get off of him... so I let him go."
-    tm "Puis ma mère m'a frappé et m'a crié de le lâcher... alors je l'ai lâché."
+    tm "Puis ma mère m'a frappée et m'a crié de le lâcher... alors je l'ai lâché."
 
 # game/Scenes/Tammy/tammy14.rpy:111
 translate french tammy14_087ad477:
 
     # tm "And I left."
-    tm "Et je suis parti."
+    tm "Et je suis partie."
 
 # game/Scenes/Tammy/tammy14.rpy:112
 translate french tammy14_14e5199b:
@@ -460,7 +460,7 @@ translate french tammy14_4a5effb9:
 translate french tammy14_1915a42f:
 
     # ss "Could they be badasses who can act?"
-    ss "Est-ce qu'ils pourraient être des durs à cuire qui savent jouer la comédie ?"
+    ss "Ils pourraient pas être des durs à cuire qui savent jouer ?"
 
 # game/Scenes/Tammy/tammy14.rpy:132
 translate french tammy14_636b6f2c:
@@ -478,7 +478,7 @@ translate french tammy14_f27e8653:
 translate french tammy14_17b93ba5:
 
     # tm "No, that was Tony Leung in Hero. Donnie Yen was in that too though. He had that badass fight in the courtyard with Jet Li."
-    tm "Non, c'était Tony Leung dans Hero. Mais Donnie Yen était là aussi. Il a eu ce combat de badass dans la cour avec Jet Li."
+    tm "Non, c'était Tony Leung dans Hero. Mais Donnie Yen jouait dedans aussi. Il y a ce combat d'enfer dans la cour avec Jet Li."
 
 # game/Scenes/Tammy/tammy14.rpy:135
 translate french tammy14_00ddbddc:
@@ -496,19 +496,19 @@ translate french tammy14_b5dbc1b2:
 translate french tammy14_7e9fe87d:
 
     # "It's nice to just spend time with the girls and relax. I think Tammy needed that."
-    "C'est sympa de passer du temps entre filles et de se détendre. Je crois que Tammy en avait besoin."
+    "C'est sympa de passer du temps avec les filles et de se détendre. Je crois que Tammy en avait besoin."
 
 # game/Scenes/Tammy/tammy14.rpy:140
 translate french tammy14_6459b26b:
 
     # "By the time the movie is over, all three of us are tired and ready for bed."
-    "À la fin du film, on est toutes les trois fatiguées et prêtes à aller se coucher."
+    "À la fin du film, on est fatigués tous les trois et prêts à aller se coucher."
 
 # game/Scenes/Tammy/tammy14.rpy:143
 translate french tammy14_f0ea57e0:
 
     # "Sleeping arrangements are not even discussed. All three of us go to my bed together."
-    "On ne discute même pas de la répartition des lits. On va toutes les trois dans mon lit ensemble."
+    "On ne discute même pas de la répartition des lits. On va tous les trois dans mon lit."
 
 # game/Scenes/Tammy/tammy14.rpy:144
 translate french tammy14_8f8ef515:
@@ -580,7 +580,7 @@ translate french tammy14_c86d70b8:
 translate french tammy14_08d29a8b:
 
     # ss "Don't threaten me with a good time!"
-    ss "Ne me menace pas avec un moment de plaisir !"
+    ss "C'est une menace ou une promesse ?"
 
 # game/Scenes/Tammy/tammy14.rpy:162
 translate french tammy14_3ce42e73:
@@ -688,7 +688,7 @@ translate french tammy14_da5d00b9:
 translate french tammy14_2af8e2e3:
 
     # "I have great dreams all night, but somehow they don't even compare to my waking life."
-    "Je fais de beaux rêves toute la nuit, mais d'une certaine manière, ils ne valent pas ma vie éveillée."
+    "Je fais de beaux rêves toute la nuit, mais ils n'arrivent même pas à la cheville de ma vraie vie."
 
 # game/Scenes/Tammy/tammy14.rpy:192
 translate french tammy14_d8050fd9:
@@ -770,5 +770,5 @@ translate french strings:
 
     # game/Scenes/Tammy/tammy14.rpy:3
     old "and you have talked to them about Tammy moving out of her parents house, this will happen automatically at home at night."
-    new "et après leur avoir parlé du départ de Tammy de chez ses parents, ceci se produira automatiquement à la maison le soir."
+    new "et après leur avoir parlé du départ de Tammy de chez ses parents, cette scène se déclenchera automatiquement, le soir, à la maison."
 
