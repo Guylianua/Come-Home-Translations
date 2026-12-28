@@ -1,10 +1,10 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Tammy/TammyConversations/tammys4.rpy:13
 translate french tammys4_16964ad4:
 
     # tm "Fucking {i}pizza{/i}! Easy!"
-    tm "Putain de {i}pizza{/i} ! C'est facile !"
+    tm "La {i}pizza{/i}, putain ! Facile !"
 
 # game/Scenes/Tammy/TammyConversations/tammys4.rpy:15
 translate french tammys4_155656a4:
@@ -16,7 +16,7 @@ translate french tammys4_155656a4:
 translate french tammys4_7486e142:
 
     # pc "Why not?"
-    pc "Pourquoi pas ?"
+    pc "Pourquoi ?"
 
 # game/Scenes/Tammy/TammyConversations/tammys4.rpy:18
 translate french tammys4_2d38f9a4:
@@ -52,7 +52,7 @@ translate french tammys4_485c8d22:
 translate french tammys4_5128b712:
 
     # tm "all combined together it's absolutely amazing, but not good for somebody who is trying to cut fat."
-    tm "tout ça combiné, c'est absolument incroyable, mais pas bon pour quelqu'un qui essaie de perdre du gras."
+    tm "tout ça réuni, c'est absolument incroyable, mais pas bon pour quelqu'un qui essaie de perdre du gras."
 
 # game/Scenes/Tammy/TammyConversations/tammys4.rpy:27
 translate french tammys4_fed4fd41:
@@ -64,25 +64,25 @@ translate french tammys4_fed4fd41:
 translate french tammys4_3b549b67:
 
     # pc "Is the body really worth it?"
-    pc "Est-ce que le corps en vaut vraiment la peine ?"
+    pc "Ça vaut vraiment le coup, pour avoir ce corps ?"
 
 # game/Scenes/Tammy/TammyConversations/tammys4.rpy:30
 translate french tammys4_9fd58e40:
 
     # tm "Fuck yeah, it is!"
-    tm "Putain, oui, ça en vaut la peine !"
+    tm "Putain, oui, ça vaut le coup !"
 
 # game/Scenes/Tammy/TammyConversations/tammys4.rpy:32
 translate french tammys4_8abc697a:
 
     # tm "Man, I've been fat before. It makes you feel like shit all the time."
-    tm "Mec, j'ai déjà été gros. Ça te fait te sentir comme une merde tout le temps."
+    tm "Mec, j'ai déjà été grosse. On se sent comme une merde tout le temps."
 
 # game/Scenes/Tammy/TammyConversations/tammys4.rpy:34
 translate french tammys4_999a9fbf:
 
     # tm "I'd eat tasteless protein powder my whole life to feel as hot and strong as I do right now."
-    tm "Je mangerais de la poudre de protéines insipide toute ma vie pour me sentir aussi sexy et fort que je le suis en ce moment."
+    tm "Je mangerais de la poudre de protéines insipide toute ma vie pour me sentir aussi sexy et forte qu'en ce moment."
 
 # game/Scenes/Tammy/TammyConversations/tammys4.rpy:36
 translate french tammys4_9f874dfb:
@@ -94,11 +94,11 @@ translate french tammys4_9f874dfb:
 translate french tammys4_54a817cf:
 
     # tm "Once or twice a year, after I accomplish something big. {i}Then{/i}, I'll eat a pizza."
-    tm "Une ou deux fois par an, après avoir accompli quelque chose d’important. {i}Alors{/i}, je mange une pizza."
+    tm "Une ou deux fois par an, après avoir accompli quelque chose d’important. {i}Là{/i}, je mange une pizza."
 
 # game/Scenes/Tammy/TammyConversations/tammys4.rpy:39
 translate french tammys4_45e305f4:
 
     # tm "And it's fucking amazing."
-    tm "Et c’est putain de génial."
+    tm "Et c’est trop bon, putain."
 
