@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Tammy/TammyMMA/tammymma.rpy:17
 translate french tammymmanormal_55eb3e45:
@@ -16,7 +16,7 @@ translate french tammymmanormal_095f6c6f:
 translate french tammymmanormal_bccaba74:
 
     # pc "You're going to punch me, aren't you?"
-    pc "Tu vas me frapper, n'est-ce pas ?"
+    pc "Tu vas me frapper, hein ?"
 
 # game/Scenes/Tammy/TammyMMA/tammymma.rpy:21
 translate french tammymmanormal_e526c3d8:
@@ -58,19 +58,19 @@ translate french tammymmanormal_8aa64221:
 translate french tammymmanormal_90068145:
 
     # "But she blocks every punch I throw."
-    "Mais elle bloque tous les coups que je lance."
+    "Mais elle bloque tous mes coups de poing."
 
 # game/Scenes/Tammy/TammyMMA/tammymma.rpy:32
 translate french tammymmanormal_dd5027d0:
 
     # tm "Focus on technique. Don't worry about actually hitting me, just make sure that your movements are correct."
-    tm "Concentre-toi sur la technique. Ne t'inquiète pas de me toucher, assure-toi juste que tes mouvements sont corrects."
+    tm "Concentre-toi sur la technique. Ne cherche pas à me toucher à tout prix, assure-toi juste que tes mouvements sont corrects."
 
 # game/Scenes/Tammy/TammyMMA/tammymma.rpy:35
 translate french tammymmanormal_bfe308ae:
 
     # "Tammy and I spar in the ring for a while."
-    "Tammy et moi faisons un peu de combat sur le ring."
+    "Tammy et moi faisons du sparring sur le ring pendant un moment."
 
 # game/Scenes/Tammy/TammyMMA/tammymma.rpy:39
 translate french tammymmanormal_0bc42d9a:
@@ -88,7 +88,7 @@ translate french tammymmanormal_a242518d:
 translate french tammymmanormal_cc85c375:
 
     # "Now I need to hurry and get to school."
-    "Maintenant, je dois me dépêcher d'aller à l'école."
+    "Maintenant, je dois me dépêcher d'aller à la fac."
 
 # game/Scenes/Tammy/TammyMMA/tammymma.rpy:48
 translate french tammymmanormal_7844d429:
@@ -100,11 +100,11 @@ translate french tammymmanormal_7844d429:
 translate french tammymmanormal_f7e04aed:
 
     # "I feel sore and tired, but it was fun and I did learn a lot."
-    "Je me sens courbaturée et fatiguée, mais c'était sympa et j'ai beaucoup appris."
+    "Je suis courbaturé et fatigué, mais c'était sympa et j'ai vraiment beaucoup appris."
 
 # game/Scenes/Tammy/TammyMMA/tammymma.rpy:53
 translate french tammymmanormal_37ff6d3e:
 
     # "We say our goodbyes and go our separate ways."
-    "On se dit au revoir et on se sépare."
+    "On se dit au revoir et on part chacun de notre côté."
 
