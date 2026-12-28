@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Tammy/tammy17.rpy:23
 translate french tammy17_f5c33ad6:
@@ -34,7 +34,7 @@ translate french tammy17_0ba2c0e2:
 translate french tammy17_687c1d9f:
 
     # ss "School. I suck at school. I'm so stupid."
-    ss "L'école. Je suis nulle à l'école. Je suis tellement bête."
+    ss "Les cours. Je suis nulle en cours. Je suis tellement bête."
 
 # game/Scenes/Tammy/tammy17.rpy:31
 translate french tammy17_7f9c54b0:
@@ -46,7 +46,7 @@ translate french tammy17_7f9c54b0:
 translate french tammy17_46f159ca:
 
     # ss "Then why can't I pass my English class? I literally only speak English, but I'm going to fail the damn class."
-    ss "Alors pourquoi je n'arrive pas à réussir mon cours d'anglais ? Je ne parle littéralement que l'anglais, mais je vais échouer à ce fichu cours."
+    ss "Alors pourquoi je n'arrive pas à réussir mon cours d'anglais ? Je ne parle que l'anglais, et je vais quand même rater ce fichu cours."
 
 # game/Scenes/Tammy/tammy17.rpy:34
 translate french tammy17_4fde4816:
@@ -70,7 +70,7 @@ translate french tammy17_67612f4b:
 translate french tammy17_67e8a41b:
 
     # ss "I don't want to study anymore today. I just want to have a fun, relaxing night."
-    ss "Je ne veux plus étudier aujourd’hui. Je veux juste passer une soirée sympa et relaxante."
+    ss "Je ne veux plus étudier aujourd’hui. Je veux juste passer une soirée sympa et tranquille."
 
 # game/Scenes/Tammy/tammy17.rpy:42
 translate french tammy17_9b040327:
@@ -94,7 +94,7 @@ translate french tammy17_90aa88d8:
 translate french tammy17_dab0f602:
 
     # "Half an hour later, we're sitting on the couch eating Chinese food and watching TV together."
-    "Une demi-heure plus tard, on est assis sur le canapé à manger chinois et à regarder la télé ensemble."
+    "Une demi-heure plus tard, on est assis sur le canapé à manger des plats chinois et à regarder la télé ensemble."
 
 # game/Scenes/Tammy/tammy17.rpy:48
 translate french tammy17_a7638889:
@@ -106,7 +106,7 @@ translate french tammy17_a7638889:
 translate french tammy17_e011051f:
 
     # ss "Shut up. You eat it. I'm sad, so you eat it."
-    ss "Tais-toi. C'est toi qui le manges. Je suis triste, alors c'est toi qui le manges."
+    ss "Tais-toi et mange. Je suis triste, alors tu manges."
 
 # game/Scenes/Tammy/tammy17.rpy:50
 translate french tammy17_17f0f9b3:
@@ -124,7 +124,7 @@ translate french tammy17_579b3c5f:
 translate french tammy17_3e6d080d:
 
     # "We watch TV for a while, cuddling together on the couch. It's nice."
-    "On regarde la télé un moment, blottis l'un contre l'autre sur le canapé. C'est sympa."
+    "On regarde la télé un moment, blottis les uns contre les autres sur le canapé. C'est sympa."
 
 # game/Scenes/Tammy/tammy17.rpy:55
 translate french tammy17_352e1444:
@@ -202,7 +202,7 @@ translate french tammy17_2aa9687b:
 translate french tammy17_c2a5cbb1:
 
     # ss "You two are amazing."
-    ss "Vous êtes incroyables, toutes les deux."
+    ss "Vous êtes incroyables, tous les deux."
 
 # game/Scenes/Tammy/tammy17.rpy:77
 translate french tammy17_1514cba2:
@@ -232,13 +232,13 @@ translate french tammy17_c6c86221:
 translate french tammy17_ffacd034:
 
     # "All three of us scramble to cover up what we were doing, just before she walks into the living room."
-    "Toutes les trois, on se précipite pour cacher ce qu'on était en train de faire, juste avant qu'elle n'entre dans le salon."
+    "Tous les trois, on se précipite pour cacher ce qu'on était en train de faire, juste avant qu'elle n'entre dans le salon."
 
 # game/Scenes/Tammy/tammy17.rpy:86
 translate french tammy17_181f4a25:
 
     # ss "Hi Mom!"
-    ss "Salut maman !"
+    ss "Salut, Maman !"
 
 # game/Scenes/Tammy/tammy17.rpy:87
 translate french tammy17_95e2c474:
@@ -262,7 +262,7 @@ translate french tammy17_0924fe23:
 translate french tammy17_4ab3f205:
 
     # sp "What did you have for dinner?"
-    sp "Qu'est-ce que vous avez mangé pour le dîner ?"
+    sp "Vous avez mangé quoi, ce soir ?"
 
 # game/Scenes/Tammy/tammy17.rpy:91
 translate french tammy17_c4da1aa0:
@@ -274,7 +274,7 @@ translate french tammy17_c4da1aa0:
 translate french tammy17_41655f8c:
 
     # sp "Oh okay, I thought I smelled seafood."
-    sp "Oh d'accord, je croyais bien sentir les fruits de mer."
+    sp "Ah, d'accord, il me semblait bien que ça sentait les fruits de mer."
 
 # game/Scenes/Tammy/tammy17.rpy:93
 translate french tammy17_cdac7d3f:
@@ -292,7 +292,7 @@ translate french tammy17_698c75e1:
 translate french tammy17_044f22b1:
 
     # ss "Okay, Mom. Yeah, you should get some rest."
-    ss "D'accord, maman. Ouais, tu devrais te reposer."
+    ss "D'accord, Maman. Ouais, tu devrais te reposer."
 
 # game/Scenes/Tammy/tammy17.rpy:98
 translate french tammy17_5768a133:
@@ -304,7 +304,7 @@ translate french tammy17_5768a133:
 translate french tammy17_7ff42995:
 
     # ss "Love you too, Mom."
-    ss "Je t'aime aussi, maman."
+    ss "Je t'aime aussi, Maman."
 
 # game/Scenes/Tammy/tammy17.rpy:102
 translate french tammy17_f4f40a48:
@@ -334,7 +334,7 @@ translate french tammy17_a275c047:
 translate french tammy17_8ca2e5be:
 
     # tm "Maybe we should take this upstairs."
-    tm "On devrait peut-être monter à l'étage."
+    tm "On devrait peut-être continuer ça en haut."
 
 # game/Scenes/Tammy/tammy17.rpy:109
 translate french tammy17_ea115f22:
@@ -352,7 +352,7 @@ translate french tammy17_6516ac75:
 translate french tammy17_53dfc38b:
 
     # "As soon as we're in the bedroom, Tammy and I both go down on Suzy."
-    "Dès qu'on est dans la chambre, Tammy et moi, on se penche toutes les deux sur Suzy."
+    "Dès qu'on est dans la chambre, Tammy et moi, on se penche tous les deux sur Suzy."
 
 # game/Scenes/Tammy/tammy17.rpy:114
 translate french tammy17_fab08146:
@@ -424,7 +424,7 @@ translate french tammy17_23276827:
 translate french tammy17_26a7bbd2:
 
     # "Tammy and I both get between her legs, licking wherever we can, our tongues sliding against her and against each other."
-    "Tammy et moi nous glissons toutes les deux entre ses jambes, léchant partout où on peut, nos langues glissant contre elle et l’une contre l’autre."
+    "Tammy et moi nous glissons tous les deux entre ses jambes, léchant partout où on peut, nos langues glissant contre elle et l’une contre l’autre."
 
 # game/Scenes/Tammy/tammy17.rpy:136
 translate french tammy17_48d5809d:
@@ -652,7 +652,7 @@ translate french tammy17_5ac496b6:
 translate french tammy17_446e1d36:
 
     # "She flexes her hips, pushing back against Tammy, then forward against me again."
-    "Elle cambre les hanches, se cambrant contre Tammy, puis se cambrant à nouveau contre moi."
+    "Elle bouge les hanches, se pousse contre Tammy, puis revient contre moi."
 
 # game/Scenes/Tammy/tammy17.rpy:200
 translate french tammy17_4b0cfc52:
@@ -778,31 +778,31 @@ translate french tammy17_5bf3501a:
 translate french tammy17_a6041ab2:
 
     # "Shot after shot, it feels like I'll never stop cumming."
-    "Jette après jette, j’ai l’impression que je ne vais jamais m’arrêter de jouir."
+    "Jet après jet, j’ai l’impression que je ne vais jamais m’arrêter de jouir."
 
 # game/Scenes/Tammy/tammy17.rpy:231
 translate french tammy17_1cb83f44:
 
     # "Even as my cum splatters on her back, she's still trembling, mid-orgasm, barely able to hold herself up."
-    "Même alors que mon sperme éclabousse son dos, elle tremble encore, en plein orgasme, à peine capable de se tenir debout."
+    "Même alors que mon sperme éclabousse son dos, elle tremble encore, en plein orgasme, à peine capable de tenir debout."
 
 # game/Scenes/Tammy/tammy17.rpy:234
 translate french tammy17_ccd4cfe5:
 
     # "Until finally, we are all spent."
-    "Jusqu’à ce que, finalement, nous soyons tous épuisés."
+    "Jusqu’à ce que, finalement, on soit tous épuisés."
 
 # game/Scenes/Tammy/tammy17.rpy:235
 translate french tammy17_359a1ec4:
 
     # ss "No more..."
-    ss "C’est fini…"
+    ss "J’en peux plus…"
 
 # game/Scenes/Tammy/tammy17.rpy:238
 translate french tammy17_00ba2f5f:
 
     # "After we take a minute to clean up, we lie together in the bed, sweaty and tired."
-    "Après avoir pris une minute pour nous nettoyer, nous nous allongeons ensemble dans le lit, en sueur et fatigués."
+    "Après avoir pris une minute pour nous nettoyer, on s’allonge ensemble dans le lit, en sueur et fatigués."
 
 # game/Scenes/Tammy/tammy17.rpy:239
 translate french tammy17_4a684805:
@@ -832,7 +832,7 @@ translate french tammy17_52917269:
 translate french tammy17_1c39ad55:
 
     # tm "Thanks for helping me take care of her."
-    tm "Merci de m'avoir aidé à prendre soin d'elle."
+    tm "Merci de m'avoir aidée à prendre soin d'elle."
 
 # game/Scenes/Tammy/tammy17.rpy:248
 translate french tammy17_f9f8319b:
@@ -868,7 +868,7 @@ translate french tammy17_5f212012:
 translate french tammy17_0a5ae002:
 
     # "We fall asleep cuddled in bed together."
-    "On s'endort blottis l'un contre l'autre dans le lit."
+    "On s'endort blottis les uns contre les autres dans le lit."
 
 # game/Scenes/Tammy/tammy17.rpy:256
 translate french tammy17_a7d8cfee:
@@ -884,5 +884,5 @@ translate french strings:
 
     # game/Scenes/Tammy/tammy17.rpy:8
     old "this scene will be available in the evening."
-    new "cette scène sera disponible dans la soirée."
+    new "cette scène sera disponible le soir."
 
