@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Tammy/tammy6.rpy:30
 translate french tammy6_63345545:
@@ -22,7 +22,7 @@ translate french tammy6_39c74365:
 translate french tammy6_d0eb5014:
 
     # tm "You made it! Good, I was worried you weren't coming."
-    tm "Tu es venue ! Super, j’avais peur que tu ne viennes pas."
+    tm "Tu es venu ! Super, j'avais peur que tu ne viennes pas."
 
 # game/Scenes/Tammy/tammy6.rpy:38
 translate french tammy6_9d3f76f5:
@@ -34,7 +34,7 @@ translate french tammy6_9d3f76f5:
 translate french tammy6_e9f9fafe:
 
     # pc "Got to see my girl kick some ass."
-    pc "Je vais voir ma copine botter des fesses."
+    pc "Fallait que je vienne voir ma copine botter des fesses."
 
 # game/Scenes/Tammy/tammy6.rpy:41
 translate french tammy6_b3d3b98d:
@@ -58,7 +58,7 @@ translate french tammy6_d7451422:
 translate french tammy6_010b3b6b:
 
     # tm "I knew it! You're such a slut."
-    tm "Je le savais ! T'es vraiment une salope."
+    tm "Je le savais ! T'es vraiment un chaud lapin."
 
 # game/Scenes/Tammy/tammy6.rpy:51
 translate french tammy6_5805f097:
@@ -100,7 +100,7 @@ translate french tammy6_601d23fa:
 translate french tammy6_09dc05cf:
 
     # pc "Are you two even in the same weight class?"
-    pc "Vous êtes même dans la même catégorie de poids, toutes les deux ?"
+    pc "Vous êtes vraiment dans la même catégorie de poids, toutes les deux ?"
 
 # game/Scenes/Tammy/tammy6.rpy:64
 translate french tammy6_2e9991a8:
@@ -112,7 +112,7 @@ translate french tammy6_2e9991a8:
 translate french tammy6_cb74d3bb:
 
     # tm "This isn't the UFC. She outweighs me by like 25 pounds. Doesn't mean I'm not going to whip her ass though."
-    tm "On n'est pas à l'UFC. Elle pèse environ 11 kilos de plus que moi. Ça veut pas dire que je vais pas lui botter le cul pour autant."
+    tm "On n'est pas à l'UFC. Elle pèse une dizaine de kilos de plus que moi. Ça veut pas dire que je vais pas lui botter le cul pour autant."
 
 # game/Scenes/Tammy/tammy6.rpy:66
 translate french tammy6_af8d612f:
@@ -130,7 +130,7 @@ translate french tammy6_4d3dfadb:
 translate french tammy6_836f375c:
 
     # tm "It's all about technique baby. I got this."
-    tm "Tout est une question de technique, mon pote. Je m'en charge."
+    tm "Tout est une question de technique, bébé. Je gère."
 
 # game/Scenes/Tammy/tammy6.rpy:69
 translate french tammy6_65c40087:
@@ -148,7 +148,7 @@ translate french tammy6_fa4677bd:
 translate french tammy6_5b25dae0:
 
     # "Man" "Hello everybody and welcome!"
-    "Man" "Bonjour à tous et bienvenue !"
+    "Homme" "Bonjour à tous et bienvenue !"
 
 # game/Scenes/Tammy/tammy6.rpy:74
 translate french tammy6_b1a6c7f2:
@@ -160,7 +160,7 @@ translate french tammy6_b1a6c7f2:
 translate french tammy6_4cf3cb93:
 
     # "Chuck" "I am the owner of this gym and the organizer for Skyhill's sanctioned MMA tournaments, and I'll be serving as referee for this fight."
-    "Chuck" "Je suis le propriétaire de cette salle de sport et l'organisateur des tournois de MMA sanctionnés par Skyhill, et je vais officier en tant qu'arbitre pour ce combat."
+    "Chuck" "Je suis le propriétaire de cette salle de sport et l'organisateur des tournois officiels de MMA de Skyhill, et c'est moi qui arbitrerai ce combat."
 
 # game/Scenes/Tammy/tammy6.rpy:76
 translate french tammy6_ccb970c9:
@@ -172,13 +172,13 @@ translate french tammy6_ccb970c9:
 translate french tammy6_daeb5613:
 
     # "Chuck" "And the two that are in the ring for you tonight are two of the best in the area."
-    "Chuck" "Et les deux qui sont sur le ring pour vous ce soir comptent parmi les meilleurs de la région."
+    "Chuck" "Et les deux qui sont sur le ring pour vous ce soir comptent parmi les meilleures de la région."
 
 # game/Scenes/Tammy/tammy6.rpy:78
 translate french tammy6_1c244dcc:
 
     # "Chuck" "Yet this is the first time they've ever fought! We're in for a treat tonight ladies and gentlemen."
-    "Chuck" "Pourtant, c'est la première fois qu'ils s'affrontent ! Nous allons nous régaler ce soir, mesdames et messieurs."
+    "Chuck" "Pourtant, c'est la première fois qu'elles s'affrontent ! Nous allons nous régaler ce soir, mesdames et messieurs."
 
 # game/Scenes/Tammy/tammy6.rpy:80
 translate french tammy6_af62ead9:
@@ -214,7 +214,7 @@ translate french tammy6_051eef13:
 translate french tammy6_fc42a57b:
 
     # "Chuck" "I want a nice clean fight. No eye-poking, hair pulling, nipple-twisting, or pussy-grabbing, got it?"
-    "Chuck" "Je veux un combat propre et fair-play. Pas de coups dans les yeux, pas de cheveux tirés, pas de tétons tordus, ni de chatte attrapée, compris ?"
+    "Chuck" "Je veux un combat propre. Pas de doigts dans les yeux, on ne tire pas les cheveux, on ne tord pas les tétons et on n'attrape pas la chatte, compris ?"
 
 # game/Scenes/Tammy/tammy6.rpy:89
 translate french tammy6_2b25ff3d:
@@ -232,7 +232,7 @@ translate french tammy6_4015a27c:
 translate french tammy6_d40bb16a:
 
     # "Referee" "Three... Two.... One... FIGHT!"
-    "Referee" "Trois... Deux... Un... COMBAT !"
+    "Arbitre" "Trois... Deux... Un... COMBAT !"
 
 # game/Scenes/Tammy/tammy6.rpy:95
 translate french tammy6_235f0e0e:
@@ -292,13 +292,13 @@ translate french tammy6_f503d86e:
 translate french tammy6_ee10b215:
 
     # "She got a little too aggressive though, and left herself open."
-    "Elle s’est toutefois montrée un peu trop agressive et s’est laissée exposée."
+    "Mais elle s'est montrée un peu trop agressive et a baissé sa garde."
 
 # game/Scenes/Tammy/tammy6.rpy:116
 translate french tammy6_78eff14d:
 
     # "Sara breaks away a bit, then spins and kicks Tammy hard in the side with a smack of skin-on-skin that echoes throughout the gym."
-    "Sara prend un peu de recul, puis pivote et donne un coup de pied violent à Tammy sur le flanc, avec un bruit de peau contre peau qui résonne dans toute la salle."
+    "Sara prend un peu de recul, puis pivote et donne un violent coup de pied dans le flanc de Tammy, avec un claquement de peau contre peau qui résonne dans toute la salle."
 
 # game/Scenes/Tammy/tammy6.rpy:117
 translate french tammy6_e7d0fc5c:
@@ -322,19 +322,19 @@ translate french tammy6_1b9b0e94:
 translate french tammy6_0d2230f2:
 
     # "And as soon as she does, Tammy is ready, bringing her leg up quick, slamming her shin into the side of Sara's head."
-    "Et dès qu'elle le fait, Tammy est prête : elle lève rapidement la jambe et enfonce son tibia sur le côté de la tête de Sara."
+    "Et dès qu'elle le fait, Tammy est prête : elle lève rapidement la jambe et son tibia percute le côté de la tête de Sara."
 
 # game/Scenes/Tammy/tammy6.rpy:124
 translate french tammy6_7646cb1e:
 
     # "The crowd groans in pain, but somehow Sara stays standing."
-    "La foule gémit de douleur, mais Sara reste debout, d'une manière ou d'une autre."
+    "La foule gémit de douleur mais, je ne sais comment, Sara reste debout."
 
 # game/Scenes/Tammy/tammy6.rpy:126
 translate french tammy6_57d35f0a:
 
     # "They circle again."
-    "Elles tournent à nouveau en rond."
+    "Elles se remettent à tourner l'une autour de l'autre."
 
 # game/Scenes/Tammy/tammy6.rpy:128
 translate french tammy6_9e44b398:
@@ -376,13 +376,13 @@ translate french tammy6_14c8ab9e:
 translate french tammy6_d7aed926:
 
     # "Sara is relentless. She smells blood and Tammy can't hold her back at all."
-    "Sara est implacable. Elle a le goût du sang et Tammy ne peut absolument pas la retenir."
+    "Sara est implacable. Elle a flairé le sang et Tammy ne peut absolument pas la retenir."
 
 # game/Scenes/Tammy/tammy6.rpy:146
 translate french tammy6_254afe34:
 
     # "Then one of her punches knocks Tammy out cold."
-    "Puis l'un de ses coups de poing assomme Tammy."
+    "Puis l'un de ses coups de poing met Tammy K.O."
 
 # game/Scenes/Tammy/tammy6.rpy:147
 translate french tammy6_86dca21f:
@@ -394,7 +394,7 @@ translate french tammy6_86dca21f:
 translate french tammy6_0e6878c3:
 
     # "I rush into the ring and over to where Tammy is laying."
-    "Je me précipite sur le ring et vers l'endroit où Tammy est allongée."
+    "Je me précipite sur le ring, auprès de Tammy."
 
 # game/Scenes/Tammy/tammy6.rpy:150
 translate french tammy6_5bfc5c9c:
@@ -436,7 +436,7 @@ translate french tammy6_10f92484:
 translate french tammy6_16f47c61:
 
     # "Tammy rises up and stands next to the ref as he raises Sara's hand and announces her the winner."
-    "Tammy se relève et se place à côté de l'arbitre alors qu'il lève la main de Sara et l'annonce vainqueur."
+    "Tammy se relève et se place à côté de l'arbitre alors qu'il lève la main de Sara et la déclare gagnante."
 
 # game/Scenes/Tammy/tammy6.rpy:158
 translate french tammy6_a6c4c2eb:
@@ -454,7 +454,7 @@ translate french tammy6_35b2ec02:
 translate french tammy6_9a90d6b8:
 
     # "After testing a few more jabs, she goes in for the take-down."
-    "Après avoir testé quelques jabs supplémentaires, elle tente un takedown."
+    "Après avoir testé quelques jabs supplémentaires, elle tente une amenée au sol."
 
 # game/Scenes/Tammy/tammy6.rpy:166
 translate french tammy6_d01b8451:
@@ -472,7 +472,7 @@ translate french tammy6_e95109c5:
 translate french tammy6_57739c36:
 
     # "Then Tammy starts slamming her fists into Sara's face."
-    "Puis Tammy commence à marteler son visage de coups de poing."
+    "Puis Tammy commence à marteler le visage de Sara de coups de poing."
 
 # game/Scenes/Tammy/tammy6.rpy:173
 translate french tammy6_75418c8b:
@@ -538,25 +538,25 @@ translate french tammy6_505d4269:
 translate french tammy6_27b65d7d:
 
     # "A few moments later, the three of them go to he middle of the ring and Chuck raises Tammy's hand to announce her the winner."
-    "Quelques instants plus tard, toutes les trois se rendent au centre du ring et Chuck lève la main de Tammy pour l'annoncer vainqueur."
+    "Quelques instants plus tard, ils se rendent tous les trois au centre du ring et Chuck lève la main de Tammy pour la déclarer gagnante."
 
 # game/Scenes/Tammy/tammy6.rpy:194
 translate french tammy6_e29ff579:
 
     # "I have never seen Tammy that happy before. I feel so proud of her."
-    "Je n’ai jamais vu Tammy aussi heureuse. Je suis tellement fière d’elle."
+    "Je n’ai jamais vu Tammy aussi heureuse. Je suis tellement fier d’elle."
 
 # game/Scenes/Tammy/tammy6.rpy:205
 translate french tammy6_2ee66e15:
 
     # "A little while later, after most of the people had left, she and I are in the locker rooms in the back of the gym."
-    "Un peu plus tard, alors que la plupart des gens sont partis, elle et moi sommes dans les vestiaires à l’arrière de la salle de sport."
+    "Un peu plus tard, alors que la plupart des gens sont partis, on est tous les deux dans les vestiaires au fond de la salle de sport."
 
 # game/Scenes/Tammy/tammy6.rpy:211
 translate french tammy6_fdeddb3e:
 
     # "She comes out of the showers, looking bruised, beaten, and down."
-    "Elle sort des douches, l’air meurtrie, battue et abattue."
+    "Elle sort des douches, couverte de bleus, amochée et abattue."
 
 # game/Scenes/Tammy/tammy6.rpy:212
 translate french tammy6_11fbec1b:
@@ -568,7 +568,7 @@ translate french tammy6_11fbec1b:
 translate french tammy6_692439bf:
 
     # pc "I'm sorry. Can I help?"
-    pc "Je suis désolée. Je peux t’aider ?"
+    pc "Je suis désolé. Je peux t’aider ?"
 
 # game/Scenes/Tammy/tammy6.rpy:214
 translate french tammy6_c9f21634:
@@ -628,7 +628,7 @@ translate french tammy6_8fe6a49f:
 translate french tammy6_d7c1e6ad:
 
     # tm "All that sparring helped so much. It was almost like my body knew what to do even before I thought about doing it."
-    tm "Tout ce combat m'a beaucoup aidée. C'était presque comme si mon corps savait quoi faire avant même que j'y pense."
+    tm "Tout ce sparring m'a beaucoup aidée. C'était presque comme si mon corps savait quoi faire avant même que j'y pense."
 
 # game/Scenes/Tammy/tammy6.rpy:230
 translate french tammy6_0125a6b9:
@@ -640,7 +640,7 @@ translate french tammy6_0125a6b9:
 translate french tammy6_ecbcb132:
 
     # tm "You think you could help me with something else?"
-    tm "Tu crois que tu pourrais m'aider avec autre chose ?"
+    tm "Tu crois que tu pourrais m'aider pour autre chose ?"
 
 # game/Scenes/Tammy/tammy6.rpy:232
 translate french tammy6_4fb94cf7:
@@ -688,7 +688,7 @@ translate french tammy6_49dd26f6_1:
 translate french tammy6_1b347e51:
 
     # "I oil up her shoulders and start rubbing."
-    "Je lui enduis les épaules d'huile et commence à les frictionner."
+    "Je lui enduis les épaules d'huile et je commence à les masser."
 
 # game/Scenes/Tammy/tammy6.rpy:244
 translate french tammy6_8f3560e3:
@@ -706,7 +706,7 @@ translate french tammy6_77222aba:
 translate french tammy6_fe237b8b:
 
     # "I keep rubbing her shoulders for a while, my hands moving over her oiled-slick skin."
-    "Je continue à lui frictionner les épaules pendant un moment, mes mains glissant sur sa peau lisse et huilée."
+    "Je continue à lui masser les épaules pendant un moment, mes mains glissant sur sa peau huilée."
 
 # game/Scenes/Tammy/tammy6.rpy:247
 translate french tammy6_595e23ae:
@@ -736,7 +736,7 @@ translate french tammy6_7b5f9d9b:
 translate french tammy6_8d1c86e3:
 
     # tm "Can you do my lower back too?"
-    tm "Tu peux m'en mettre dans le bas du dos aussi ?"
+    tm "Tu peux me faire le bas du dos aussi ?"
 
 # game/Scenes/Tammy/tammy6.rpy:254
 translate french tammy6_cc345eca:
@@ -808,7 +808,7 @@ translate french tammy6_c22dcaec:
 translate french tammy6_21bcd3f1:
 
     # "I keep rubbing her ass, massaging her cheeks and hips."
-    "Je continue à lui masser les fesses, en lui caressant les fesses et les hanches."
+    "Je continue à lui masser les fesses et les hanches."
 
 # game/Scenes/Tammy/tammy6.rpy:272
 translate french tammy6_7bf8478e:
@@ -964,7 +964,7 @@ translate french tammy6_121a5b5f:
 translate french tammy6_c46a0b54:
 
     # pc "Any time."
-    pc "De rien."
+    pc "Quand tu veux."
 
 # game/Scenes/Tammy/tammy6.rpy:310
 translate french tammy6_5627eb9c:
@@ -1066,7 +1066,7 @@ translate french tammy6_427c46ad:
 translate french tammy6_03058774:
 
     # tm "Thanks for being in my corner today."
-    tm "Merci d'avoir été de mon côté aujourd'hui."
+    tm "Merci d'avoir été dans mon coin aujourd'hui."
 
 # game/Scenes/Tammy/tammy6.rpy:340
 translate french tammy6_2c74ab1f:
@@ -1078,13 +1078,13 @@ translate french tammy6_2c74ab1f:
 translate french tammy6_67f3ea81:
 
     # pc "Okay. Bye, Tammy."
-    pc "D'accord. Salut, Tammy."
+    pc "D'accord. Au revoir, Tammy."
 
 # game/Scenes/Tammy/tammy6.rpy:343
 translate french tammy6_9a5348f4:
 
     # tm "Bye."
-    tm "Salut."
+    tm "Au revoir."
 
 # game/Scenes/Tammy/tammy6.rpy:348
 translate french tammy6_17b0953c:
@@ -1096,7 +1096,7 @@ translate french tammy6_17b0953c:
 translate french tammy6_f63bcd9e:
 
     # tm "Oh wow."
-    tm "Oh wow."
+    tm "Oh, ouah."
 
 # game/Scenes/Tammy/tammy6.rpy:350
 translate french tammy6_560b696e:
@@ -1162,7 +1162,7 @@ translate french tammy6_e78814a8:
 translate french tammy6_dc4e0473:
 
     # tm "I'm sorry, [pcname]."
-    tm "Je suis désolé, [pcname]."
+    tm "Je suis désolée, [pcname]."
 
 # game/Scenes/Tammy/tammy6.rpy:366
 translate french tammy6_270eec3d:
@@ -1288,7 +1288,7 @@ translate french tammy6_26527b8a:
 translate french tammy6_67f3ea81_1:
 
     # pc "Okay. Bye, Tammy."
-    pc "D'accord. Salut, Tammy."
+    pc "D'accord. Au revoir, Tammy."
 
 # game/Scenes/Tammy/tammy6.rpy:398
 translate french tammy6anal_a60f3dd3:
@@ -1480,7 +1480,7 @@ translate french tammy6anal_863aa050:
 translate french tammy6anal_834ed28b:
 
     # "I shoot my cum into her until I am completely drained."
-    "Je gicle mon sperme en elle jusqu’à ce que je sois complètement vidé."
+    "J'éjacule en elle jusqu’à ce que je sois complètement vidé."
 
 # game/Scenes/Tammy/tammy6.rpy:443
 translate french tammy6anal_5440121b:
@@ -1534,7 +1534,7 @@ translate french tammy6anal_cd38215c:
 translate french tammy6anal_339f9bca:
 
     # tm "You and me both baby. Beating that girls ass, then getting my own ass fucked..."
-    tm "Toi et moi, bébé. Baiser le cul de cette fille, puis me faire baiser le cul…"
+    tm "Toi et moi, bébé. Botter le cul de cette fille, puis me faire baiser le cul…"
 
 # game/Scenes/Tammy/tammy6.rpy:455
 translate french tammy6anal_8f4e9bdc:
@@ -1552,7 +1552,7 @@ translate french tammy6anal_8d8b00f4:
 translate french tammy6anal_8a98fc77:
 
     # pc "You sure?"
-    pc "Tu es sûr ?"
+    pc "Tu es sûre ?"
 
 # game/Scenes/Tammy/tammy6.rpy:458
 translate french tammy6anal_dcb986ad:
@@ -1570,7 +1570,7 @@ translate french tammy6anal_2951ed74:
 translate french tammy6anal_fe82445f:
 
     # tm "And hey, do me a favor. Don't tell Suzy about this."
-    tm "Et tiens, rends-moi service. Ne dis rien à Suzy à ce sujet."
+    tm "Au fait, rends-moi service. N'en parle pas à Suzy."
 
 # game/Scenes/Tammy/tammy6.rpy:463
 translate french tammy6anal_b116dd69:
@@ -1606,7 +1606,7 @@ translate french tammy6anal_d180732f:
 translate french tammy6anal_fcfe39d7:
 
     # "I get dressed and leave the gym, feeling pretty amazing."
-    "Je m'habille et je quitte la salle de sport, me sentant plutôt bien."
+    "Je m'habille et je quitte la salle de sport. Je me sens incroyablement bien."
 
 # game/Scenes/Tammy/tammy6.rpy:475
 translate french tammy6anal_0c09ad4e:
@@ -1618,7 +1618,7 @@ translate french tammy6anal_0c09ad4e:
 translate french tammy6anal_8586b27a:
 
     # "I head out to my car, practically walking on air."
-    "Je me dirige vers ma voiture, marchant pratiquement sur un nuage."
+    "Je me dirige vers ma voiture, presque sur un petit nuage."
 
 # game/Scenes/Tammy/tammy6.rpy:485
 translate french tammy6nosex_a348a3e8:
@@ -1630,7 +1630,7 @@ translate french tammy6nosex_a348a3e8:
 translate french tammy6nosex_cf786364:
 
     # "If I would have practiced more with Tammy, maybe she would have won that fight and she'd be in a better mood."
-    "Si j'avais plus m'entraîné avec Tammy, peut-être qu'elle aurait gagné ce combat et qu'elle serait de meilleure humeur."
+    "Si je m'étais plus entraîné avec Tammy, peut-être qu'elle aurait gagné ce combat et qu'elle serait de meilleure humeur."
 
 # game/Scenes/Tammy/tammy6.rpy:488
 translate french tammy6nosex_478188ed:
@@ -1648,11 +1648,11 @@ translate french strings:
 
     # game/Scenes/Tammy/tammy6.rpy:8
     old "Tammy feels like she's ready for her big fight."
-    new "Tammy a l'impression d'être prête pour son grand combat."
+    new "Tammy se sent prête pour son grand combat."
 
     # game/Scenes/Tammy/tammy6.rpy:9
     old "It will happen automatically on the weekend."
-    new "Ça se passera tout naturellement ce week-end."
+    new "La scène se déclenchera automatiquement le week-end."
 
     # game/Scenes/Tammy/tammy6.rpy:24
     old "How hard did you train with Tammy?"
@@ -1668,7 +1668,7 @@ translate french strings:
 
     # game/Scenes/Tammy/tammy6.rpy:48
     old "One of them anyway"
-    new "L'un des deux, en tout cas"
+    new "L'une d'elles, en tout cas"
 
     # game/Scenes/Tammy/tammy6.rpy:52
     old "I mean as a training partner"
@@ -1692,7 +1692,7 @@ translate french strings:
 
     # game/Scenes/Tammy/tammy6.rpy:332
     old "Turn down anal sex, like a crazy person"
-    new "Refuse le sexe anal, comme une folle"
+    new "Refuse le sexe anal, comme une fou"
 
     # game/Scenes/Tammy/tammy6.rpy:346
     old "Rub her asshole"
@@ -1700,5 +1700,5 @@ translate french strings:
 
     # game/Scenes/Tammy/tammy6.rpy:385
     old "Don't push it"
-    new "N'en fais pas trop"
+    new "N'insiste pas"
 
