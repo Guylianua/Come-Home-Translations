@@ -1,10 +1,10 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Tammy/tammybaigymthreesome.rpy:18
 translate french tammybaigymthreesome_de3d39b8:
 
     # tm "Hey, I wanted to tell you that I talked to Suzy about the threesome idea with me, you, and another guy."
-    tm "Hé, je voulais te dire que j'ai parlé à Suzy de l'idée d'un plan à trois avec moi, toi et un autre mec."
+    tm "Hé, je voulais te dire que j'ai parlé à Suzy de l'idée d'un plan à trois entre toi, moi et un autre mec."
 
 # game/Scenes/Tammy/tammybaigymthreesome.rpy:19
 translate french tammybaigymthreesome_ab8dd8da:
@@ -22,7 +22,7 @@ translate french tammybaigymthreesome_399bdc0f:
 translate french tammybaigymthreesome_26ad7bd0:
 
     # tm "Yeah, she said whatever would make me feel good. She doesn't really want to see it though. And it's not something she would want to do."
-    tm "Ouais, elle a dit que tout ce qui me ferait plaisir, ça lui allait. Mais elle ne veut pas vraiment voir ça. Et c'est pas quelque chose qu'elle voudrait faire."
+    tm "Ouais, elle a dit que si ça me faisait plaisir, ça lui allait. Mais elle ne veut pas vraiment voir ça. Et c'est pas quelque chose qu'elle voudrait faire."
 
 # game/Scenes/Tammy/tammybaigymthreesome.rpy:22
 translate french tammybaigymthreesome_0da10890:
@@ -46,13 +46,13 @@ translate french tammybaigymthreesome_43ac0582:
 translate french tammybaigymthreesome_29a55e43:
 
     # "Tammy and I are just getting started on our weight training when I notice Bai walk in and look around, like he's lost."
-    "Tammy et moi venons juste de commencer notre séance de musculation quand je remarque que Bai entre et regarde autour de lui, comme s’il était perdu."
+    "On vient juste de commencer notre séance de musculation, Tammy et moi, quand je vois Bai entrer et regarder autour de lui, comme s'il était perdu."
 
 # game/Scenes/Tammy/tammybaigymthreesome.rpy:28
 translate french tammybaigymthreesome_a9a82734:
 
     # pc "Hey, Bai! Over here."
-    pc "Salut, Bai ! Par ici."
+    pc "Hé, Bai ! Par ici."
 
 # game/Scenes/Tammy/tammybaigymthreesome.rpy:31
 translate french tammybaigymthreesome_e719ffdf:
@@ -76,19 +76,19 @@ translate french tammybaigymthreesome_feae86de:
 translate french tammybaigymthreesome_cb284d2a:
 
     # bai "Nice to meet you too. Not very many people here, huh?"
-    bai "Enchanté aussi. Il n’y a pas grand monde ici, hein ?"
+    bai "Enchanté, moi aussi. Il n’y a pas grand monde ici, hein ?"
 
 # game/Scenes/Tammy/tammybaigymthreesome.rpy:35
 translate french tammybaigymthreesome_3d2adb7e:
 
     # tm "Yeah it's not very crowded. That's part of the reason I like the place. What gym do you go to?"
-    tm "Ouais, c'est pas très bondé. C'est en partie pour ça que j'aime cet endroit. Tu vas dans quelle salle de sport ?"
+    tm "Ouais, c'est pas bondé. C'est en partie pour ça que j'aime cet endroit. Tu vas dans quelle salle de sport ?"
 
 # game/Scenes/Tammy/tammybaigymthreesome.rpy:36
 translate french tammybaigymthreesome_5e554c85:
 
     # bai "Oh, usually I just work out at home."
-    bai "Oh, d'habitude, je m'entraîne juste à la maison."
+    bai "Oh, d'habitude, je m'entraîne chez moi."
 
 # game/Scenes/Tammy/tammybaigymthreesome.rpy:37
 translate french tammybaigymthreesome_9aa4c26c:
@@ -118,7 +118,7 @@ translate french tammybaigymthreesome_7aebf8b2:
 translate french tammybaigymthreesome_50d8a879:
 
     # tm "Did I sense something between you two? Are you and Bai bi?"
-    tm "J'ai senti un truc entre vous deux ? Est-ce que toi et Bai êtes bi ?"
+    tm "J'ai senti un truc entre vous deux ? Bai et toi, vous êtes bi ?"
 
 # game/Scenes/Tammy/tammybaigymthreesome.rpy:45
 translate french tammybaigymthreesome_26be095a:
@@ -148,7 +148,7 @@ translate french tammybaigymthreesome_30265ecd:
 translate french tammybaigymthreesome_d14b638e:
 
     # pc "I don't know. I guess we'll just see what happens? I'd be surprised if he wasn't into you though."
-    pc "Je sais pas. On verra bien ce qui se passe, je suppose ? Ça m'étonnerait qu'il ne soit pas à fond sur toi, par contre."
+    pc "Je sais pas. On verra bien ce qui se passe, je suppose ? Mais ça m'étonnerait que tu ne lui plaises pas."
 
 # game/Scenes/Tammy/tammybaigymthreesome.rpy:50
 translate french tammybaigymthreesome_b35533d9:
@@ -202,7 +202,7 @@ translate french tammybaigymthreesome_0b4a0575:
 translate french tammybaigymthreesome_0bf02ddb:
 
     # "I stand by and watch as Tammy spots Bai while he lifts. Adding weights until he is struggling a bit."
-    "Je reste à côté et observe Tammy qui assure la sécurité de Bai pendant qu'il soulève. Elle ajoute des poids jusqu'à ce qu'il commence à avoir un peu de mal."
+    "Je reste à côté et observe Tammy qui pare Bai pendant qu'il soulève. Elle ajoute des poids jusqu'à ce qu'il commence à avoir un peu de mal."
 
 # game/Scenes/Tammy/tammybaigymthreesome.rpy:63
 translate french tammybaigymthreesome_01564e9c:
@@ -214,7 +214,7 @@ translate french tammybaigymthreesome_01564e9c:
 translate french tammybaigymthreesome_ec9a8410:
 
     # bai "Thanks. I've always been more into aerobic exercises and martial arts than lifting."
-    bai "Merci. J'ai toujours préféré les exercices d'aérobie et les arts martiaux à la musculation."
+    bai "Merci. J'ai toujours préféré le cardio et les arts martiaux à la musculation."
 
 # game/Scenes/Tammy/tammybaigymthreesome.rpy:65
 translate french tammybaigymthreesome_19c2aae9:
@@ -232,13 +232,13 @@ translate french tammybaigymthreesome_f9b51b77:
 translate french tammybaigymthreesome_6b5054e0:
 
     # "I stand nearby while Bai curls dumbells in each hand. Tammy can't help but touch his muscled arms, caressing his bicep."
-    "Je reste à proximité pendant que Bai fait des flexions avec des haltères dans chaque main. Tammy ne peut s'empêcher de toucher ses bras musclés, caressant son biceps."
+    "Je reste à proximité pendant que Bai fait des curls avec un haltère dans chaque main. Tammy ne peut s'empêcher de toucher ses bras musclés, caressant son biceps."
 
 # game/Scenes/Tammy/tammybaigymthreesome.rpy:70
 translate french tammybaigymthreesome_0170d12d:
 
     # tm "You've done a great job of keeping your body lean and muscled. You're looking great."
-    tm "Tu as fait un super boulot pour garder un corps mince et musclé. Tu es superbe."
+    tm "Tu as fait un super boulot pour garder un corps sec et musclé. Tu es superbe."
 
 # game/Scenes/Tammy/tammybaigymthreesome.rpy:71
 translate french tammybaigymthreesome_99d8a3cd:
@@ -250,7 +250,7 @@ translate french tammybaigymthreesome_99d8a3cd:
 translate french tammybaigymthreesome_a252a223:
 
     # tm "Do you fight any?"
-    tm "Tu fais de la combat ?"
+    tm "Tu fais des combats ?"
 
 # game/Scenes/Tammy/tammybaigymthreesome.rpy:73
 translate french tammybaigymthreesome_84f8d9b6:
@@ -286,7 +286,7 @@ translate french tammybaigymthreesome_bbce2e63:
 translate french tammybaigymthreesome_b78d9309:
 
     # bai "Wow, I don't think I've ever seen a girl with abs like yours. Damn."
-    bai "Waouh, je ne crois pas avoir déjà vu une fille avec des abdos comme les tiens. Bon sang."
+    bai "Ouah, je ne crois pas avoir déjà vu une fille avec des abdos comme les tiens. Bon sang."
 
 # game/Scenes/Tammy/tammybaigymthreesome.rpy:81
 translate french tammybaigymthreesome_76f49e22:
@@ -316,7 +316,7 @@ translate french tammybaigymthreesome_0ce9a772:
 translate french tammybaigymthreesome_1dedaceb:
 
     # tm "Want to do some pushups? I'm kinda curious who can do the most between you and [pcname]."
-    tm "Tu veux faire des pompes ? Je suis un peu curieux de savoir qui fera le plus entre toi et [pcname]."
+    tm "Tu veux faire des pompes ? Je suis un peu curieuse de savoir qui de toi ou de [pcname] en fera le plus."
 
 # game/Scenes/Tammy/tammybaigymthreesome.rpy:86
 translate french tammybaigymthreesome_eadaff0a:
@@ -334,7 +334,7 @@ translate french tammybaigymthreesome_2b2b44e1:
 translate french tammybaigymthreesome_4a1e0631:
 
     # pc "I'm in."
-    pc "Je suis partante."
+    pc "Je suis partant."
 
 # game/Scenes/Tammy/tammybaigymthreesome.rpy:89
 translate french tammybaigymthreesome_522227e1:
@@ -370,7 +370,7 @@ translate french tammybaigymthreesome_df5cb7fd:
 translate french tammybaigymthreesome_36fdf976:
 
     # tm "Oh I don't know. Is there anything you want?"
-    tm "Oh, je ne sais pas. Y a-t-il quelque chose que tu voudrais ?"
+    tm "Oh, je ne sais pas. Il y a quelque chose qui te ferait envie ?"
 
 # game/Scenes/Tammy/tammybaigymthreesome.rpy:97
 translate french tammybaigymthreesome_6a897079:
@@ -412,7 +412,7 @@ translate french tammybaigymthreesome_7a762953:
 translate french tammybaigymthreesome_298d597c:
 
     # tm "How's this? Can you keep going like this?"
-    tm "Ça te va ? Tu peux continuer comme ça ?"
+    tm "Et là ? Tu peux continuer comme ça ?"
 
 # game/Scenes/Tammy/tammybaigymthreesome.rpy:108
 translate french tammybaigymthreesome_6ca81fa5:
@@ -454,7 +454,7 @@ translate french tammybaigymthreesome_c6750e5f:
 translate french tammybaigymthreesome_022c6a7a:
 
     # "Tammy runs off towards the back, leaving me and Bai sitting on the mat."
-    "Tammy file vers l'arrière, nous laissant, Bai et moi, assis sur le tapis."
+    "Tammy file vers le fond de la salle, nous laissant, Bai et moi, assis sur le tapis."
 
 # game/Scenes/Tammy/tammybaigymthreesome.rpy:122
 translate french tammybaigymthreesome_e0e4f15d:
@@ -478,7 +478,7 @@ translate french tammybaigymthreesome_50c9576d:
 translate french tammybaigymthreesome_97371ce6:
 
     # pc "If you want to, I'm sure she'll be into it. She definitely likes you."
-    pc "Si tu veux, je suis sûr qu'elle sera partante. Elle t'aime vraiment bien."
+    pc "Si tu veux, je suis sûr qu'elle sera partante. C'est clair que tu lui plais."
 
 # game/Scenes/Tammy/tammybaigymthreesome.rpy:126
 translate french tammybaigymthreesome_00885cf9:
@@ -490,7 +490,7 @@ translate french tammybaigymthreesome_00885cf9:
 translate french tammybaigymthreesome_38f73928:
 
     # bai "Are you and her sleeping together too?"
-    bai "Toi aussi, tu couches avec elle ?"
+    bai "Vous couchez ensemble aussi, elle et toi ?"
 
 # game/Scenes/Tammy/tammybaigymthreesome.rpy:129
 translate french tammybaigymthreesome_215c391e:
@@ -526,7 +526,7 @@ translate french tammybaigymthreesome_c9227901:
 translate french tammybaigymthreesome_c88a959c:
 
     # bai "Like, you and me both fucking her? Or you fucking both me and her? Or you fucking me and I'll fuck her?"
-    bai "Genre, toi et moi en train de la baiser tous les deux ? Ou toi en train de nous baiser tous les deux ? Ou toi en train de me baiser et moi en train de la baiser ?"
+    bai "Genre, toi et moi en train de la baiser tous les deux ? Ou toi en train de nous baiser, elle et moi ? Ou toi en train de me baiser et moi en train de la baiser ?"
 
 # game/Scenes/Tammy/tammybaigymthreesome.rpy:135
 translate french tammybaigymthreesome_f3d3ff4f:
@@ -538,13 +538,13 @@ translate french tammybaigymthreesome_f3d3ff4f:
 translate french tammybaigymthreesome_cd3f6b24:
 
     # bai "That's like the hottest thing I've ever heard in my life. Yeah, I'm into it."
-    bai "C'est la chose la plus excitante que j'ai jamais entendue de ma vie. Ouais, ça me dit bien."
+    bai "C'est la chose la plus excitante que j'aie jamais entendue de ma vie. Ouais, ça me dit bien."
 
 # game/Scenes/Tammy/tammybaigymthreesome.rpy:139
 translate french tammybaigymthreesome_d0403297:
 
     # pc "Cool. Just follow my lead then."
-    pc "Cool. Suis-moi, alors."
+    pc "Cool. T'as qu'à suivre le mouvement, alors."
 
 # game/Scenes/Tammy/tammybaigymthreesome.rpy:140
 translate french tammybaigymthreesome_94cbef39:
@@ -562,7 +562,7 @@ translate french tammybaigymthreesome_4e42d7ad:
 translate french tammybaigymthreesome_1ffcc7ae:
 
     # pc "Oh nothing. Let's get back to work."
-    pc "Oh, rien. Remettons-nous au boulot."
+    pc "Oh, rien. Allez, on s'y remet."
 
 # game/Scenes/Tammy/tammybaigymthreesome.rpy:145
 translate french tammybaigymthreesome_ff7ce4a5:
@@ -628,7 +628,7 @@ translate french tammybaigymthreesome_6086ef8c:
 translate french tammybaigymthreesome_f5b516d7:
 
     # tm "What took you so long?"
-    tm "Qu’est-ce qui vous a pris si longtemps ?"
+    tm "Pourquoi vous avez mis autant de temps ?"
 
 # game/Scenes/Tammy/tammybaigymthreesome.rpy:165
 translate french tammybaigymthreesome_c18f43ea:
@@ -652,13 +652,13 @@ translate french tammybaigymthreesome_af273e3c:
 translate french tammybaigymthreesome_04c70bcc:
 
     # "She turns and kisses Bai too."
-    "Elle se retourne et embrasse Bai aussi."
+    "Elle se tourne vers Bai et l'embrasse aussi."
 
 # game/Scenes/Tammy/tammybaigymthreesome.rpy:171
 translate french tammybaigymthreesome_0ef4a03b:
 
     # tm "And you are so hot. I wanted you as soon as I saw you walk in."
-    tm "Et tu es tellement sexy. J'avais envie de toi dès que je t'ai vu entrer."
+    tm "Et tu es tellement sexy. J'ai eu envie de toi dès que je t'ai vu entrer."
 
 # game/Scenes/Tammy/tammybaigymthreesome.rpy:172
 translate french tammybaigymthreesome_189085d9:
@@ -700,7 +700,7 @@ translate french tammybaigymthreesome_215c391e_1:
 translate french tammybaigymthreesome_ae9878ed:
 
     # "She turns and takes my cock into her mouth now too, continuing to stroke Bai."
-    "Elle se retourne et prend ma bite dans sa bouche à son tour, tout en continuant à caresser Bai."
+    "Elle se tourne vers moi et prend ma bite dans sa bouche à son tour, tout en continuant à caresser Bai."
 
 # game/Scenes/Tammy/tammybaigymthreesome.rpy:183
 translate french tammybaigymthreesome_796f5ce5:
@@ -748,7 +748,7 @@ translate french tammybaigymthreesome_dc2888e5:
 translate french tammybaigymthreesome_1891620f:
 
     # tm "Wow. I've never seen a guy suck a dick in person before. It's super hot."
-    tm "Ouah. J'ai jamais vu un mec sucer une bite en vrai avant. C'est super excitant."
+    tm "Ouah. J'avais jamais vu un mec sucer une bite en vrai. C'est super excitant."
 
 # game/Scenes/Tammy/tammybaigymthreesome.rpy:196
 translate french tammybaigymthreesome_c35596dc:
@@ -874,7 +874,7 @@ translate french tammybaigymthreesome_411154eb:
 translate french tammybaigymthreesome_83441e3e:
 
     # "She stands up and leans back against Bai, taking his cock deep inside her asshole, while I move up and slide my own cock into her pussy."
-    "Elle se lève et se penche en arrière contre Bai, prenant sa bite au plus profond de son trou du cul, tandis que je me place au-dessus d'elle et glisse ma propre bite dans sa chatte."
+    "Elle se relève et s'adosse à Bai, prenant sa bite au plus profond de son trou du cul, tandis que je m'avance et glisse ma propre bite dans sa chatte."
 
 # game/Scenes/Tammy/tammybaigymthreesome.rpy:226
 translate french tammybaigymthreesome_fdf6fbee:
@@ -958,7 +958,7 @@ translate french tammybaigymthreesome_80a45262:
 translate french tammybaigymthreesome_6bc2e5f7:
 
     # tm "Whoa, this is hot."
-    tm "Waouh, c'est chaud."
+    tm "Ouah, c'est excitant."
 
 # game/Scenes/Tammy/tammybaigymthreesome.rpy:247
 translate french tammybaigymthreesome_14d23347:
@@ -982,13 +982,13 @@ translate french tammybaigymthreesome_c6c9c569:
 translate french tammybaigymthreesome_be42bf2e:
 
     # "Then Bai picks Tammy up and holds her, fucking her pussy while I fuck his ass."
-    "Puis Bai soulève Tammy et la tient, lui baisant la chatte pendant que je lui baise le cul."
+    "Puis Bai soulève Tammy et la tient, lui baisant la chatte pendant que je le baise par-derrière."
 
 # game/Scenes/Tammy/tammybaigymthreesome.rpy:253
 translate french tammybaigymthreesome_ac81c986:
 
     # "The three of us moan in unison, beyond words at this point."
-    "On gémit tous les trois à l'unisson, au-delà des mots à ce stade."
+    "On gémit tous les trois à l'unisson, incapables de dire quoi que ce soit."
 
 # game/Scenes/Tammy/tammybaigymthreesome.rpy:254
 translate french tammybaigymthreesome_cf11fb88:
@@ -1018,7 +1018,7 @@ translate french tammybaigymthreesome_372c612c:
 translate french tammybaigymthreesome_4deb7334:
 
     # pc "Just like this."
-    pc "Juste comme ça."
+    pc "Comme ça."
 
 # game/Scenes/Tammy/tammybaigymthreesome.rpy:263
 translate french tammybaigymthreesome_d973fc3c:
@@ -1066,7 +1066,7 @@ translate french tammybaigymthreesome_a2fd2c5a:
 translate french tammybaigymthreesome_d3516d09:
 
     # "My cock pulses cum deep inside Tammy's ass and I can feel Bai's cock too, throbbing in her pussy."
-    "Ma bite pulse de sperme au fond du cul de Tammy et je sens aussi celle de Bai, qui palpite dans sa chatte."
+    "Ma bite se vide par à-coups au fond du cul de Tammy et je sens aussi celle de Bai, qui palpite dans sa chatte."
 
 # game/Scenes/Tammy/tammybaigymthreesome.rpy:278
 translate french tammybaigymthreesome_1908986f:
@@ -1084,7 +1084,7 @@ translate french tammybaigymthreesome_20c48650:
 translate french tammybaigymthreesome_feb1ab90:
 
     # tm "Wow. That was like, the biggest orgasm I've ever had."
-    tm "Wow. C'était genre, le plus gros orgasme que j'aie jamais eu."
+    tm "Ouah. C'était genre le plus gros orgasme que j'aie jamais eu."
 
 # game/Scenes/Tammy/tammybaigymthreesome.rpy:286
 translate french tammybaigymthreesome_26f24bf4:
@@ -1096,7 +1096,7 @@ translate french tammybaigymthreesome_26f24bf4:
 translate french tammybaigymthreesome_b961a445:
 
     # "We pound our cocks into her, until all three of us begin to reach the peak."
-    "On enfonçons nos bites en elle, jusqu'à ce qu'on commence tous les trois à atteindre l'orgasme."
+    "On enfonce nos bites en elle, jusqu'à ce qu'on commence tous les trois à atteindre l'orgasme."
 
 # game/Scenes/Tammy/tammybaigymthreesome.rpy:288
 translate french tammybaigymthreesome_072b0e07:
@@ -1114,13 +1114,13 @@ translate french tammybaigymthreesome_b6db140e:
 translate french tammybaigymthreesome_a2fd2c5a_1:
 
     # "Then all three of us cum together, our moans barely drowned out by the running shower water."
-    "Puis on jouit tous les trois en même temps, nos gémissements à peine couverts par le bruit de l'eau qui coule sous la douche."
+    "Puis on jouit tous les trois ensemble, nos gémissements à peine couverts par le bruit de l'eau qui coule sous la douche."
 
 # game/Scenes/Tammy/tammybaigymthreesome.rpy:293
 translate french tammybaigymthreesome_d3516d09_1:
 
     # "My cock pulses cum deep inside Tammy's ass and I can feel Bai's cock too, throbbing in her pussy."
-    "Ma bite pulse de sperme au fond du cul de Tammy et je sens aussi celle de Bai, qui palpite dans sa chatte."
+    "Ma bite se vide par à-coups au fond du cul de Tammy et je sens aussi celle de Bai, qui palpite dans sa chatte."
 
 # game/Scenes/Tammy/tammybaigymthreesome.rpy:294
 translate french tammybaigymthreesome_1908986f_1:
@@ -1138,7 +1138,7 @@ translate french tammybaigymthreesome_20c48650_1:
 translate french tammybaigymthreesome_feb1ab90_1:
 
     # tm "Wow. That was like, the biggest orgasm I've ever had."
-    tm "Wow. C'était genre, le plus gros orgasme que j'ai jamais eu."
+    tm "Ouah. C'était genre le plus gros orgasme que j'aie jamais eu."
 
 # game/Scenes/Tammy/tammybaigymthreesome.rpy:301
 translate french tammybaigymthreesome_52cb2c37:
@@ -1156,7 +1156,7 @@ translate french tammybaigymthreesome_77c38b4f:
 translate french tammybaigymthreesome_0f8b8b53:
 
     # pc "You're amazing."
-    pc "Tu es géniale."
+    pc "C'est toi qui es incroyable."
 
 # game/Scenes/Tammy/tammybaigymthreesome.rpy:304
 translate french tammybaigymthreesome_fbc25f0f:
@@ -1168,19 +1168,19 @@ translate french tammybaigymthreesome_fbc25f0f:
 translate french tammybaigymthreesome_ce5727d2:
 
     # tm "You're telling me. I've been wanting that for a long time."
-    tm "Tu m'en diras tant. Ça fait longtemps que j’en avais envie."
+    tm "Tu m'étonnes. Ça fait longtemps que j’en avais envie."
 
 # game/Scenes/Tammy/tammybaigymthreesome.rpy:306
 translate french tammybaigymthreesome_1b06a152:
 
     # bai "Well thanks for inviting me along."
-    bai "Eh bien, merci de m’avoir invitée."
+    bai "Eh bien, merci de m’avoir invité."
 
 # game/Scenes/Tammy/tammybaigymthreesome.rpy:307
 translate french tammybaigymthreesome_8eccf41a:
 
     # tm "No problem. You were perfect."
-    tm "Pas de problème. Tu as été parfaite."
+    tm "De rien. Tu as été parfait."
 
 # game/Scenes/Tammy/tammybaigymthreesome.rpy:310
 translate french tammybaigymthreesome_bdcc9a87:
@@ -1210,7 +1210,7 @@ translate french tammybaigymthreesome_23ec8ccc:
 translate french tammybaigymthreesome_f2679320:
 
     # "I can barely believe that just happened."
-    "J'ai du mal à croire que ça vient de se passer."
+    "J'ai du mal à croire ce qui vient de se passer."
 
 # game/Scenes/Tammy/tammybaigymthreesome.rpy:317
 translate french tammybaigymthreesome_9b634da4:
@@ -1226,13 +1226,13 @@ translate french strings:
 
     # game/Scenes/Tammy/tammybaigymthreesome.rpy:4
     old "After that, invite Bai to come to the gym with you by talking to him on the phone or on a date. If you are on a romance path with Bai, this option will only be available after having sex with him. Then go to the gym on a weekend morning and workout with Tammy."
-    new "Après ça, invite Bai à venir à la salle de sport avec toi en lui parlant au téléphone ou lors d'un rendez-vous. Si tu suis la voie de la romance avec Bai, cette option ne sera disponible qu'après avoir couché avec lui. Ensuite, va à la salle de sport un matin de week-end et entraîne-toi avec Tammy."
+    new "Après ça, invite Bai à venir à la salle de sport avec toi en lui parlant au téléphone ou lors d'un rendez-vous. Si tu suis la voie romantique avec Bai, cette option ne sera disponible qu'après avoir couché avec lui. Ensuite, va à la salle de sport un matin de week-end et entraîne-toi avec Tammy."
 
     # game/Scenes/Tammy/tammybaigymthreesome.rpy:259
     old "Finish in Bai"
-    new "Finis avec Bai"
+    new "Finir dans Bai"
 
     # game/Scenes/Tammy/tammybaigymthreesome.rpy:268
     old "Finish in Tammy"
-    new "Finis avec Tammy"
+    new "Finir dans Tammy"
 
