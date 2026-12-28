@@ -1,10 +1,10 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Tammy/TammyConversations/tammys3.rpy:11
 translate french tammys3_865a31cb:
 
     # tm "I don't know. I guess it's just fun and I'm good at it. I've never thought about it too much."
-    tm "Je ne sais pas. Je suppose que c’est juste amusant et que je suis doué pour ça. Je n’y ai jamais trop réfléchi."
+    tm "Je ne sais pas. Je suppose que c’est juste amusant et que je suis douée pour ça. Je n’y ai jamais trop réfléchi."
 
 # game/Scenes/Tammy/TammyConversations/tammys3.rpy:12
 translate french tammys3_e5f23020:
@@ -22,7 +22,7 @@ translate french tammys3_a2a6fb65:
 translate french tammys3_50887f1d:
 
     # tm "Well, I like training because it's like I can do a thing that improves me as a person, you know what I mean?"
-    tm "Eh bien, j'aime m'entraîner parce que c'est comme si je faisais quelque chose qui m'améliore en tant que personne, tu vois ce que je veux dire ?"
+    tm "Eh bien, j'aime m'entraîner parce que ça me permet de m'améliorer en tant que personne, tu vois ce que je veux dire ?"
 
 # game/Scenes/Tammy/TammyConversations/tammys3.rpy:15
 translate french tammys3_e339f511:
@@ -52,7 +52,7 @@ translate french tammys3_0d4213c5:
 translate french tammys3_b1b96046:
 
     # tm "I think that I need that, or else I would be a very angry person."
-    tm "Je pense que j’en ai besoin, sinon je serais quelqu’un de très en colère."
+    tm "Je pense que j’en ai besoin, sinon je serais tout le temps en colère."
 
 # game/Scenes/Tammy/TammyConversations/tammys3.rpy:20
 translate french tammys3_0f3b895f:
@@ -64,7 +64,7 @@ translate french tammys3_0f3b895f:
 translate french tammys3_211333e0:
 
     # tm "Oh man, that's a whole other story that would take a while to tell."
-    tm "Oh mec, c’est toute une autre histoire qui prendrait un moment à raconter."
+    tm "Oh mec, ça, c’est une autre histoire, et elle serait longue à raconter."
 
 # game/Scenes/Tammy/TammyConversations/tammys3.rpy:22
 translate french tammys3_28cc3454:
@@ -76,7 +76,7 @@ translate french tammys3_28cc3454:
 translate french tammys3_087b7e28:
 
     # pc "I see. Well that's cool that you have that outlet to relieve the pressure."
-    pc "Je vois. C’est cool que tu aies ce exutoire pour évacuer la pression."
+    pc "Je vois. C’est cool que tu aies cet exutoire pour évacuer la pression."
 
 # game/Scenes/Tammy/TammyConversations/tammys3.rpy:24
 translate french tammys3_d6316d2e:
