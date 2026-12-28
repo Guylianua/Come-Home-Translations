@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Tammy/tammy7.rpy:13
 translate french tammy7_99fe0ce0:
@@ -28,7 +28,7 @@ translate french tammy7_ee7dd474:
 translate french tammy7_6712da90:
 
     # tm "Cool, do you have time right now? Maybe just go for a walk in the park or something?"
-    tm "Cool, tu as le temps tout de suite ? On pourrait aller se promener dans le parc ou quelque chose comme ça ?"
+    tm "Cool, tu as le temps, là, tout de suite ? On pourrait juste aller se promener au parc, par exemple ?"
 
 # game/Scenes/Tammy/tammy7.rpy:21
 translate french tammy7_39757b54:
@@ -40,7 +40,7 @@ translate french tammy7_39757b54:
 translate french tammy7_9883fc38:
 
     # tm "Okay, let me get my stuff and I'll ride with you."
-    tm "D'accord, je vais chercher mes affaires et je viendrai avec toi."
+    tm "D'accord, je vais chercher mes affaires et je monte avec toi."
 
 # game/Scenes/Tammy/tammy7.rpy:25
 translate french tammy7_86cbca7d:
@@ -58,13 +58,13 @@ translate french tammy7_53cbd7ea:
 translate french tammy7_89815d25:
 
     # "She goes to the back and grabs her things, coming back out in the shortest shorts I've ever seen."
-    "Elle va à l'arrière chercher ses affaires, puis revient vêtue du short le plus court que j'aie jamais vu."
+    "Elle va au fond de la salle chercher ses affaires, puis revient vêtue du short le plus court que j'aie jamais vu."
 
 # game/Scenes/Tammy/tammy7.rpy:39
 translate french tammy7_a0e72a03:
 
     # tm "Ready?"
-    tm "Prête ?"
+    tm "Prêt ?"
 
 # game/Scenes/Tammy/tammy7.rpy:40
 translate french tammy7_944b950e:
@@ -76,7 +76,7 @@ translate french tammy7_944b950e:
 translate french tammy7_0b5147e5:
 
     # "We leave the gym and drive over to the park."
-    "On quitte la salle de sport et on roule jusqu'au parc."
+    "On quitte la salle de sport et on prend la voiture jusqu'au parc."
 
 # game/Scenes/Tammy/tammy7.rpy:44
 translate french tammy7_5f5cf17e:
@@ -124,7 +124,7 @@ translate french tammy7_f4d82e0e:
 translate french tammy7_a67e7097:
 
     # pc "I'd like that too."
-    pc "J’aimerais bien ça aussi."
+    pc "Moi aussi, j’aimerais bien."
 
 # game/Scenes/Tammy/tammy7.rpy:54
 translate french tammy7_2fb0a4f9:
@@ -136,19 +136,19 @@ translate french tammy7_2fb0a4f9:
 translate french tammy7_7832194b:
 
     # pc "Okay, so tell me about you. You're not going to school, right?"
-    pc "Bon, alors parle-moi de toi. Tu ne vas pas à l'école, c'est ça ?"
+    pc "Bon, alors parle-moi de toi. Tu ne vas pas à la fac, c'est ça ?"
 
 # game/Scenes/Tammy/tammy7.rpy:56
 translate french tammy7_16e28e98:
 
     # tm "Right. I did for a semester, but I did really bad and since I was on a grant, they wouldn't pay any more, and I didn't have the money to pay myself."
-    tm "C'est ça. J'y suis allée pendant un semestre, mais j'ai eu de très mauvaises notes et comme j'avais une bourse, ils ne voulaient plus me payer, et je n'avais pas les moyens de payer moi-même."
+    tm "C'est ça. J'y suis allée pendant un semestre, mais j'ai eu de très mauvaises notes. Comme j'avais une bourse, ils ont arrêté de payer, et je n'avais pas les moyens de payer moi-même."
 
 # game/Scenes/Tammy/tammy7.rpy:57
 translate french tammy7_6213e96f:
 
     # tm "So, college drop-out - that's me."
-    tm "Alors, j'ai laissé tomber la fac… c'est moi."
+    tm "Eh oui, celle qui a laissé tomber la fac, c'est moi."
 
 # game/Scenes/Tammy/tammy7.rpy:58
 translate french tammy7_9a2bf1c7:
@@ -166,7 +166,7 @@ translate french tammy7_29dcd428:
 translate french tammy7_15fceae6:
 
     # pc "Well when you're as good as you are at both of those things, you might have a shot."
-    pc "Eh bien, quand on est aussi doué que toi dans ces deux domaines, on a peut-être une chance."
+    pc "Eh bien, quand on est aussi douée que toi dans ces deux domaines, on a peut-être une chance."
 
 # game/Scenes/Tammy/tammy7.rpy:61
 translate french tammy7_e7ce94f1:
@@ -178,13 +178,13 @@ translate french tammy7_e7ce94f1:
 translate french tammy7_91ef33a4:
 
     # tm "What about you? Suzy says you're following in your dad's footsteps, becoming a scientist."
-    tm "Et toi ? Suzy dit que tu suis les traces de ton père et que tu deviens scientifique."
+    tm "Et toi ? Suzy dit que tu suis les traces de ton père et que tu veux devenir scientifique."
 
 # game/Scenes/Tammy/tammy7.rpy:65
 translate french tammy7_8b643eb0:
 
     # pc "Yeah, that's what I went to Brazil for, what I'm getting my degree in."
-    pc "Ouais, c’est pour ça que je suis allé au Brésil, c’est le sujet de mon diplôme."
+    pc "Ouais, c’est pour ça que je suis allé au Brésil, c’est ce que j’étudie."
 
 # game/Scenes/Tammy/tammy7.rpy:66
 translate french tammy7_9cf7a6f4:
@@ -208,7 +208,7 @@ translate french tammy7_1690008d:
 translate french tammy7_dffbec85:
 
     # tm "Hah, well I guess we're in similar boats."
-    tm "Hah, eh bien je suppose qu'on est dans le même bateau."
+    tm "Ha, eh bien je suppose qu'on est dans le même bateau."
 
 # game/Scenes/Tammy/tammy7.rpy:72
 translate french tammy7_b81cce1c:
@@ -238,13 +238,13 @@ translate french tammy7_5ec5270d:
 translate french tammy7_1d637e67:
 
     # tm "My parents don't really approve of anything I do. My mom never has, and all three of my step-dads have been just awful, each one worse than the one before."
-    tm "Mes parents n'approuvent vraiment rien de ce que je fais. Ma mère ne l'a jamais fait, et mes trois beaux-pères ont tous été horribles, chacun pire que le précédent."
+    tm "Mes parents n'approuvent rien de ce que je fais. Ma mère ne l'a jamais fait, et mes trois beaux-pères ont tous été horribles, chacun pire que le précédent."
 
 # game/Scenes/Tammy/tammy7.rpy:78
 translate french tammy7_7892f489:
 
     # pc "I'm sorry to hear that."
-    pc "Je suis désolé d'entendre ça."
+    pc "Je suis désolé pour toi."
 
 # game/Scenes/Tammy/tammy7.rpy:79
 translate french tammy7_1d385a1a:
@@ -262,25 +262,25 @@ translate french tammy7_af270fdd:
 translate french tammy7_71ebb445:
 
     # pc "What the fuck?"
-    pc "C'est quoi ce bordel ?"
+    pc "C'est quoi ce délire ?"
 
 # game/Scenes/Tammy/tammy7.rpy:82
 translate french tammy7_8a478947:
 
     # tm "Right?"
-    tm "N'est-ce pas ?"
+    tm "T'as vu ça ?"
 
 # game/Scenes/Tammy/tammy7.rpy:83
 translate french tammy7_6b8cefa0:
 
     # tm "I could kick his ass too if I wanted. He's a fucking pansy."
-    tm "Je pourrais lui casser la gueule si je voulais. C'est une putain de tapette."
+    tm "Je pourrais lui casser la gueule si je voulais. C'est une putain de mauviette."
 
 # game/Scenes/Tammy/tammy7.rpy:84
 translate french tammy7_f3a79e95:
 
     # tm "You have no idea how many times I've come close to just knocking his stupid methed-up teeth out of his skull."
-    tm "Tu n'as pas idée du nombre de fois où j'ai failli lui casser ses stupides dents de drogué."
+    tm "Tu n'as pas idée du nombre de fois où j'ai failli lui faire sauter ses sales dents de camé."
 
 # game/Scenes/Tammy/tammy7.rpy:86
 translate french tammy7_1bdfd87c:
@@ -292,7 +292,7 @@ translate french tammy7_1bdfd87c:
 translate french tammy7_f74da521:
 
     # tm "It's just hard."
-    tm "C'est juste dur."
+    tm "C'est dur, c'est tout."
 
 # game/Scenes/Tammy/tammy7.rpy:90
 translate french tammy7_3b4c1af5:
@@ -304,7 +304,7 @@ translate french tammy7_3b4c1af5:
 translate french tammy7_99a4c8bc:
 
     # pc "Sorry you're going through all this."
-    pc "Désolé que tu traverses tout ça."
+    pc "Désolé que tu doives vivre tout ça."
 
 # game/Scenes/Tammy/tammy7.rpy:92
 translate french tammy7_681a9117:
@@ -316,7 +316,7 @@ translate french tammy7_681a9117:
 translate french tammy7_6bb97dc5:
 
     # pc "I know you will. You're a pretty tough chick."
-    pc "Je sais que tu t'en sortiras. T'es une fille bien coriace."
+    pc "J'en suis sûr. T'es une sacrée dure à cuire."
 
 # game/Scenes/Tammy/tammy7.rpy:94
 translate french tammy7_f70c2d36:
@@ -358,7 +358,7 @@ translate french tammy7_ad45f012:
 translate french tammy7_1b0c130a:
 
     # "I lean down and kiss her lips softly. She returns the kiss sweetly, romantically."
-    "Je me penche et l'embrasse doucement sur les lèvres. Elle me rend mon baiser tendrement, romantiquement."
+    "Je me penche et l'embrasse doucement sur les lèvres. Elle me rend mon baiser avec tendresse, de façon romantique."
 
 # game/Scenes/Tammy/tammy7.rpy:105
 translate french tammy7_86f20055:
@@ -370,13 +370,13 @@ translate french tammy7_86f20055:
 translate french tammy7_cc527deb:
 
     # tm "That was nice. This whole day has been nice. Thank you."
-    tm "C'était agréable. Toute cette journée a été agréable. Merci."
+    tm "C'était agréable. Toute cette journée était agréable. Merci."
 
 # game/Scenes/Tammy/tammy7.rpy:109
 translate french tammy7_59b18797:
 
     # pc "Thank you. You're great company."
-    pc "Merci. Tu es de très bonne compagnie."
+    pc "Merci à toi. Tu es de très bonne compagnie."
 
 # game/Scenes/Tammy/tammy7.rpy:111
 translate french tammy7_25786c70:
@@ -412,13 +412,13 @@ translate french tammy7_b320ae80:
 translate french tammy7_6f38cf1d:
 
     # tm "And, like I'm not jealous. You can be with whoever you want, but Suzy…"
-    tm "Et, c'est pas que je sois jaloux. Tu peux être avec qui tu veux, mais Suzy…"
+    tm "Et, c'est pas que je sois jalouse. Tu peux être avec qui tu veux, mais Suzy…"
 
 # game/Scenes/Tammy/tammy7.rpy:117
 translate french tammy7_c5070d07:
 
     # tm "She's not as big on sharing."
-    tm "Elle n'aime pas trop partager."
+    tm "Partager, c'est moins son truc."
 
 # game/Scenes/Tammy/tammy7.rpy:118
 translate french tammy7_afd9aaa4:
@@ -430,7 +430,7 @@ translate french tammy7_afd9aaa4:
 translate french tammy7_f2301bf5:
 
     # pc "But she saw you sucking my dick the other night."
-    pc "Mais elle t'a vu me sucer l'autre soir."
+    pc "Mais elle t'a vue me sucer l'autre soir."
 
 # game/Scenes/Tammy/tammy7.rpy:121
 translate french tammy7_28b88a83:
@@ -442,13 +442,13 @@ translate french tammy7_28b88a83:
 translate french tammy7_2c3d1dc5:
 
     # tm "She's scared to take the initiative with you, but she'll come around."
-    tm "Elle a peur de prendre l'initiative avec toi, mais elle finira par s'y faire."
+    tm "Elle a peur de faire le premier pas avec toi, mais ça viendra."
 
 # game/Scenes/Tammy/tammy7.rpy:123
 translate french tammy7_60ef6267:
 
     # tm "Until then, let's keep this thing between me and you on the down-low."
-    tm "En attendant, gardons ça entre nous, en secret."
+    tm "En attendant, que ça reste entre toi et moi."
 
 # game/Scenes/Tammy/tammy7.rpy:124
 translate french tammy7_63249940:
@@ -484,7 +484,7 @@ translate french tammy7_4a631625:
 translate french tammy7_f24f7206:
 
     # tm "I'll work on her. Just give me time."
-    tm "Je vais m’occuper d’elle. Donne-moi juste un peu de temps."
+    tm "Je vais la travailler un peu. Laisse-moi juste du temps."
 
 # game/Scenes/Tammy/tammy7.rpy:131
 translate french tammy7_63023601:
@@ -502,7 +502,7 @@ translate french tammy7_2500bbeb:
 translate french tammy7_34448e78:
 
     # "We don't talk much more, but the quiet feels comfortable."
-    "On ne parle pas beaucoup, mais ce silence est réconfortant."
+    "On ne parle plus beaucoup, mais ce silence n'a rien de gênant."
 
 # game/Scenes/Tammy/tammy7.rpy:138
 translate french tammy7_20d0a5d9:
@@ -526,7 +526,7 @@ translate french tammy7_4435a80a:
 translate french tammy7_43022a90:
 
     # tm "I don't have a phone. I know… what a loser."
-    tm "Je n'ai pas de téléphone. Je sais… quel loser."
+    tm "Je n'ai pas de téléphone. Je sais… la loseuse."
 
 # game/Scenes/Tammy/tammy7.rpy:143
 translate french tammy7_740cded7:
@@ -538,7 +538,7 @@ translate french tammy7_740cded7:
 translate french tammy7_2cdffae3:
 
     # tm "Well, I can't afford one really - not with what I make at Java Lava."
-    tm "Eh bien, je n'ai pas vraiment les moyens d'en acheter un – pas avec ce que je gagne chez Java Lava."
+    tm "Eh bien, je n'ai pas vraiment les moyens d'en avoir un – pas avec ce que je gagne au Java Lava."
 
 # game/Scenes/Tammy/tammy7.rpy:145
 translate french tammy7_7526bf26:
@@ -550,7 +550,7 @@ translate french tammy7_7526bf26:
 translate french tammy7_566b41a6:
 
     # tm "Okay. Well, I better take off. I have to go home and get cleaned up before my shift tonight."
-    tm "D'accord. Bon, je ferais mieux d'y aller. Je dois rentrer chez moi et me rafraîchir avant ma garde de ce soir."
+    tm "D'accord. Bon, je ferais mieux d'y aller. Je dois rentrer chez moi et me doucher avant mon service de ce soir."
 
 # game/Scenes/Tammy/tammy7.rpy:148
 translate french tammy7_2c74ab1f:
@@ -562,7 +562,7 @@ translate french tammy7_2c74ab1f:
 translate french tammy7_cb6ec452:
 
     # "We embrace one more time, lingering a little long."
-    "On s’embrasse une dernière fois, en s’attardant un peu plus longtemps."
+    "On s’enlace une dernière fois, un peu plus longtemps que nécessaire."
 
 # game/Scenes/Tammy/tammy7.rpy:153
 translate french tammy7_6b17e6e2:
@@ -580,7 +580,7 @@ translate french tammy7_44df5233:
 translate french tammy7_3c91317b:
 
     # "But finally, she does."
-    "Mais finalement, elle le fait."
+    "Mais elle finit par le faire."
 
 # game/Scenes/Tammy/tammy7.rpy:158
 translate french tammy7_0326b7de:
@@ -622,7 +622,7 @@ translate french tammy7_795eb20f:
 translate french tammy7_c72b26e9:
 
     # "What a day. I feel like I've learned more about her in the last hour than in all the other time that I've known her."
-    "Quelle journée ! J'ai l'impression d'en avoir appris plus sur elle en une heure qu'en tout le temps où je la connais."
+    "Quelle journée ! J'ai l'impression d'en avoir appris plus sur elle en une heure que depuis tout le temps que je la connais."
 
 # game/Scenes/Tammy/tammy7.rpy:167
 translate french tammy7_537d36fc:
@@ -634,7 +634,7 @@ translate french tammy7_537d36fc:
 translate french tammy7_ab930a7e:
 
     # "Just wow."
-    "C'est juste incroyable."
+    "Juste ouah."
 
 translate french strings:
 
@@ -652,7 +652,7 @@ translate french strings:
 
     # game/Scenes/Tammy/tammy7.rpy:6
     old "You should go to the gym when she's there on the weekend and take her on a date."
-    new "Tu devrais aller à la salle de sport quand elle y est le week-end et l'inviter à sortir."
+    new "Tu devrais aller à la salle de sport le week-end, quand elle y est, et l'inviter à sortir."
 
     # game/Scenes/Tammy/tammy7.rpy:19
     old "Sure, that sounds great"
