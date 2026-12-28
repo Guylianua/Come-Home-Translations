@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Tammy/TammyConversations/tammyp5.rpy:14
 translate french tammyp5_2370520a:
@@ -34,7 +34,7 @@ translate french tammyp5_b31b99af:
 translate french tammyp5_46dc0da0:
 
     # tm "I am, kinda. Yeah."
-    tm "Oui, en quelque sorte. Ouais."
+    tm "Un peu, ouais."
 
 # game/Scenes/Tammy/TammyConversations/tammyp5.rpy:28
 translate french tammyp5_68869bb4:
@@ -46,19 +46,19 @@ translate french tammyp5_68869bb4:
 translate french tammyp5_66575628:
 
     # tm "I'm extremely happy with our relationship as it is."
-    tm "Je suis extrêmement heureux de notre relation telle qu’elle est."
+    tm "Je suis extrêmement heureuse de notre relation telle qu’elle est."
 
 # game/Scenes/Tammy/TammyConversations/tammyp5.rpy:31
 translate french tammyp5_a74f3ea9:
 
     # tm "Really fucking bad, actually."
-    tm "Vraiment très mal, en fait."
+    tm "J'en crève d'envie, en fait, putain."
 
 # game/Scenes/Tammy/TammyConversations/tammyp5.rpy:32
 translate french tammyp5_b062ad44:
 
     # tm "I've been fantasizing about it a lot. You and another guy just filling me up. It's so fucking hot."
-    tm "J’y ai beaucoup fantasmé. Toi et un autre mec qui me comble. C’est tellement excitant."
+    tm "J’y ai beaucoup fantasmé. Toi et un autre mec en train de me remplir. C’est tellement excitant."
 
 # game/Scenes/Tammy/TammyConversations/tammyp5.rpy:33
 translate french tammyp5_722a0ec3:
@@ -82,7 +82,7 @@ translate french tammyp5_d7b1b8f4:
 translate french tammyp5_95510856:
 
     # tm "Oh, speaking of, I'd have to check with her first to make sure she's okay with it."
-    tm "Oh, à propos, je devrais d'abord lui demander si ça lui va."
+    tm "Oh, à propos, il faudrait d'abord que je lui demande si ça lui va."
 
 # game/Scenes/Tammy/TammyConversations/tammyp5.rpy:39
 translate french tammyp5_eb88c25c:
@@ -106,13 +106,13 @@ translate french tammyp5_9f4fb9e6:
 translate french tammyp5_8e67b1ff:
 
     # pc "I'll keep that in mind. If I think of somebody, I'll let you know."
-    pc "Je vais y penser. Si je pense à quelqu'un, je te le ferai savoir."
+    pc "J'y réfléchirai. Si je pense à quelqu'un, je te le dirai."
 
 # game/Scenes/Tammy/TammyConversations/tammyp5.rpy:44
 translate french tammyp5_2397c02c:
 
     # pc "I don't have very many guy friends though."
-    pc "Mais je n'ai pas beaucoup d'amis mecs."
+    pc "Mais côté mecs, je n'ai pas beaucoup de potes."
 
 # game/Scenes/Tammy/TammyConversations/tammyp5.rpy:46
 translate french tammyp5_ce127e51:
@@ -124,7 +124,7 @@ translate french tammyp5_ce127e51:
 translate french tammyp5_9d982d1d:
 
     # tm "Slut."
-    tm "Salope."
+    tm "Chaud lapin."
 
 # game/Scenes/Tammy/TammyConversations/tammyp5.rpy:48
 translate french tammyp5_fb0563c0:
@@ -140,7 +140,7 @@ translate french strings:
 
     # game/Scenes/Tammy/TammyConversations/tammyp5.rpy:4
     old "This conversation becomes available after you establish your throuple with Suzy."
-    new "Cette conversation devient disponible après avoir formé ton trio avec Suzy."
+    new "Cette conversation devient disponible une fois que tu as formé un trio avec Suzy."
 
     # game/Scenes/Tammy/TammyConversations/tammyp5.rpy:20
     old "Only if it's something you would want"
