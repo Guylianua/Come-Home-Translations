@@ -1,10 +1,10 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Tammy/tammy9.rpy:15
 translate french tammy9_5df2d0c3:
 
     # "Tammy and I get up into the ring and she looks at me confidently."
-    "Tammy et moi montons sur le ring et elle me regarde avec assurance."
+    "On monte sur le ring, Tammy et moi, et elle me regarde avec assurance."
 
 # game/Scenes/Tammy/tammy9.rpy:16
 translate french tammy9_a8502577:
@@ -22,13 +22,13 @@ translate french tammy9_de472e37:
 translate french tammy9_749b1a09:
 
     # "Before I can get my defenses up, she slams into me and knocks me onto my ass, once again."
-    "Avant que je puisse lever mes défenses, elle me percute et me fait tomber sur les fesses, une fois de plus."
+    "Avant que j'aie le temps de me mettre en garde, elle me percute et me fait tomber sur les fesses, une fois de plus."
 
 # game/Scenes/Tammy/tammy9.rpy:23
 translate french tammy9_baa33fde:
 
     # tm "That was way too easy. Your takedown defense definitely needs more work."
-    tm "C'était beaucoup trop facile. Ta défense contre les amenés au sol a vraiment besoin d'être travaillée."
+    tm "C'était beaucoup trop facile. Ta défense contre les amenées au sol a vraiment besoin d'être travaillée."
 
 # game/Scenes/Tammy/tammy9.rpy:24
 translate french tammy9_729e6f93:
@@ -88,19 +88,19 @@ translate french tammy9_a71a3fc6:
 translate french tammy9_a97b2455:
 
     # "Her arm is around my throat suddenly and I can't breathe."
-    "Son bras est soudainement autour de ma gorge et je ne peux plus respirer."
+    "Soudain, son bras est autour de ma gorge et je ne peux plus respirer."
 
 # game/Scenes/Tammy/tammy9.rpy:40
 translate french tammy9_0718da80:
 
     # tm "You should tap or you're going to pass out."
-    tm "Tu devrais taper ou tu vas t'évanouir."
+    tm "Tu devrais taper, sinon tu vas t'évanouir."
 
 # game/Scenes/Tammy/tammy9.rpy:41
 translate french tammy9_f3e43071:
 
     # "I tap my hand on the mat and she releases me."
-    "Je tape ma main sur le tapis et elle me relâche."
+    "Je tape de la main sur le tapis et elle me relâche."
 
 # game/Scenes/Tammy/tammy9.rpy:44
 translate french tammy9_12114d64:
@@ -130,7 +130,7 @@ translate french tammy9_82f07566:
 translate french tammy9_45f50833:
 
     # tm "Woah!"
-    tm "Woah !"
+    tm "Ouah !"
 
 # game/Scenes/Tammy/tammy9.rpy:51
 translate french tammy9_6e5e4987:
@@ -244,7 +244,7 @@ translate french tammy9_1ea6c11a:
 translate french tammy9_d7605065:
 
     # tm "Fuuuuuck!"
-    tm "Putain !"
+    tm "Putaiiiin !"
 
 # game/Scenes/Tammy/tammy9.rpy:79
 translate french tammy9_0d909e57:
@@ -256,7 +256,7 @@ translate french tammy9_0d909e57:
 translate french tammy9_57b0dc8a:
 
     # "I'm getting close too."
-    "Je vais jouir moi aussi."
+    "Je vais bientôt jouir moi aussi."
 
 # game/Scenes/Tammy/tammy9.rpy:86
 translate french tammy9_15465681:
@@ -298,7 +298,7 @@ translate french tammy9_575288cc:
 translate french tammy9_934851cb:
 
     # "She does as she's told, dropping to her knees and looking up at me expectantly."
-    "Elle fait ce qu'on lui dit, tombant à genoux et me regardant avec impatience."
+    "Elle obéit, se met à genoux et lève les yeux vers moi avec impatience."
 
 # game/Scenes/Tammy/tammy9.rpy:99
 translate french tammy9_b8b25f0b:
@@ -322,7 +322,7 @@ translate french tammy9_e3b2e810:
 translate french tammy9_e7c3f4e4:
 
     # "A few minutes later, after we're all cleaned up, we leave the showers together."
-    "Quelques minutes plus tard, après nous être tous nettoyés, nous sortons ensemble des douches."
+    "Quelques minutes plus tard, une fois lavés, on sort des douches ensemble."
 
 # game/Scenes/Tammy/tammy9.rpy:113
 translate french tammy9_d99a7455:
@@ -352,13 +352,13 @@ translate french tammy9_22fcadaf:
 translate french tammy9_b557c11b:
 
     # tm "A lot is good too."
-    tm "C'est bien aussi."
+    tm "Beaucoup, c'est bien aussi."
 
 # game/Scenes/Tammy/tammy9.rpy:118
 translate french tammy9_eab499f5:
 
     # tm "I'm going to get dressed and head out, [pcname]. I'll see you again soon."
-    tm "Je vais m'habiller et sortir, [pcname]. À bientôt."
+    tm "Je vais m'habiller et y aller, [pcname]. À bientôt."
 
 # game/Scenes/Tammy/tammy9.rpy:119
 translate french tammy9_0472b961:
@@ -374,5 +374,5 @@ translate french strings:
 
     # game/Scenes/Tammy/tammy9.rpy:3
     old "Go train MMA with Tammy at the gym on the weekend."
-    new "Je vais m'entraîner au MMA avec Tammy à la salle de sport ce week-end."
+    new "va t'entraîner au MMA avec Tammy à la salle de sport le week-end."
 
