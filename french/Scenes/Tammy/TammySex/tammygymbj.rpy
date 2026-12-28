@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Tammy/TammySex/tammygymbj.rpy:13
 translate french tammygymbj_bed0c6cd:
@@ -10,13 +10,13 @@ translate french tammygymbj_bed0c6cd:
 translate french tammygymbj_9caf34d8:
 
     # "She smoothly strokes my shaft, her hands gripping and slightly twisting towards her mouth."
-    "Elle caresse doucement mon membre, ses mains le serrant et le tordant légèrement vers sa bouche."
+    "Elle caresse doucement mon membre, ses mains le serrant et pivotant légèrement en remontant vers sa bouche."
 
 # game/Scenes/Tammy/TammySex/tammygymbj.rpy:19
 translate french tammygymbj_dc50d93f:
 
     # "She sucks on the tip, bobbing her head up and down slightly, her tongue rubbing against the soft underside of my cock."
-    "Elle suce le bout, bougeant légèrement la tête de haut en bas, sa langue frottant contre la face inférieure douce de ma bite."
+    "Elle suce le bout, bougeant légèrement la tête de haut en bas, sa langue frottant contre la peau douce du dessous de ma bite."
 
 # game/Scenes/Tammy/TammySex/tammygymbj.rpy:20
 translate french tammygymbj_27deb07e:
@@ -46,13 +46,13 @@ translate french tammygymbj_64b85080:
 translate french tammygymbj_d25b423a:
 
     # tm "Give it to me, baby. I want it all over my face."
-    tm "Donne-le-moi, bébé. Je veux que ça coule sur tout mon visage."
+    tm "Donne-moi ça, bébé. J'en veux partout sur le visage."
 
 # game/Scenes/Tammy/TammySex/tammygymbj.rpy:35
 translate french tammygymbj_9ea42f46:
 
     # "That does it, pushing me over the edge. My legs go weak and my cock spasms, spurting several shots onto her face and in her mouth."
-    "Ça suffit, ça me fait basculer. Mes jambes se dérobent et ma bite se contracte, giclant plusieurs jets sur son visage et dans sa bouche."
+    "C'en est trop, je bascule. Mes jambes se dérobent et ma bite se contracte, projetant plusieurs jets sur son visage et dans sa bouche."
 
 # game/Scenes/Tammy/TammySex/tammygymbj.rpy:36
 translate french tammygymbj_4072dbe3:
@@ -70,5 +70,5 @@ translate french strings:
 
     # game/Scenes/Tammy/TammySex/tammygymbj.rpy:2
     old "Ask her for a BJ then."
-    new "Demande-lui une pipe alors."
+    new "À ce moment-là, demande-lui une pipe."
 
