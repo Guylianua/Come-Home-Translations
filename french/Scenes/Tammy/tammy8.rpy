@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Tammy/tammy8.rpy:14
 translate french tammy8_2a0418fe:
@@ -28,13 +28,13 @@ translate french tammy8_b50eedeb:
 translate french tammy8_9cd20dd2:
 
     # pc "Well, what are we going to do about that?"
-    pc "Eh bien, qu'est-ce qu'on va faire à ce sujet ?"
+    pc "Bon, et qu'est-ce qu'on fait pour arranger ça ?"
 
 # game/Scenes/Tammy/tammy8.rpy:20
 translate french tammy8_274dff8f:
 
     # tm "I don't know, why don't you tell me?"
-    tm "Je sais pas, pourquoi tu me le dis pas ?"
+    tm "Je sais pas, à toi de me le dire."
 
 # game/Scenes/Tammy/tammy8.rpy:23
 translate french tammy8_c8a316f5:
@@ -46,19 +46,19 @@ translate french tammy8_c8a316f5:
 translate french tammy8_6791d94c:
 
     # pc "I mean it. I'll come around that counter right now."
-    pc "Je suis sérieuse. Je vais passer par-dessus le comptoir tout de suite."
+    pc "Je suis sérieux. Je vais passer derrière le comptoir tout de suite."
 
 # game/Scenes/Tammy/tammy8.rpy:25
 translate french tammy8_d284156b:
 
     # tm "Don't tease me. Just do it."
-    tm "Ne me taquine pas. Vas-y, fais-le."
+    tm "Arrête de me faire languir. Vas-y, fais-le."
 
 # game/Scenes/Tammy/tammy8.rpy:26
 translate french tammy8_0afa680d:
 
     # pc "Alright then."
-    pc "D'accord, alors."
+    pc "Très bien, alors."
 
 # game/Scenes/Tammy/tammy8.rpy:28
 translate french tammy8_30f6557d:
@@ -76,19 +76,19 @@ translate french tammy8_ddb11ba0:
 translate french tammy8_1c1f0682:
 
     # pc "So you want me to come around the counter right now?"
-    pc "Tu veux que je passe par-dessus le comptoir tout de suite ?"
+    pc "Tu veux que je passe derrière le comptoir tout de suite ?"
 
 # game/Scenes/Tammy/tammy8.rpy:31
 translate french tammy8_d284156b_1:
 
     # tm "Don't tease me. Just do it."
-    tm "Ne me taquine pas. Vas-y, fais-le."
+    tm "Arrête de me faire languir. Vas-y, fais-le."
 
 # game/Scenes/Tammy/tammy8.rpy:32
 translate french tammy8_0afa680d_1:
 
     # pc "Alright then."
-    pc "D'accord, alors."
+    pc "Très bien, alors."
 
 # game/Scenes/Tammy/tammy8.rpy:35
 translate french tammy8_9a48203d:
@@ -100,7 +100,7 @@ translate french tammy8_9a48203d:
 translate french tammy8_f921a6a3:
 
     # pc "If you got time to lean, you got time to clean."
-    pc "Si t'as le temps de te pencher, t'as le temps de nettoyer."
+    pc "Si t'as le temps de traîner, t'as le temps de nettoyer."
 
 # game/Scenes/Tammy/tammy8.rpy:37
 translate french tammy8_8bde7d06:
@@ -112,7 +112,7 @@ translate french tammy8_8bde7d06:
 translate french tammy8_e2418b6d:
 
     # tm "Why don't you just come over here and fuck me already?"
-    tm "Pourquoi tu viens pas juste ici pour me baiser une bonne fois pour toutes ?"
+    tm "Qu'est-ce que t'attends pour venir me baiser ?"
 
 # game/Scenes/Tammy/tammy8.rpy:41
 translate french tammy8_d3135bd2:
@@ -148,19 +148,19 @@ translate french tammy8_92698b5a:
 translate french tammy8_ca9fc069:
 
     # "I walk around to the side and slip in through the gap in the counter, joining her near the cash register."
-    "Je fais le tour par le côté et me faufile par l'espace entre le comptoir et la caisse, la rejoignant près de la caisse."
+    "Je fais le tour et me faufile par l'ouverture du comptoir pour la rejoindre près de la caisse."
 
 # game/Scenes/Tammy/tammy8.rpy:58
 translate french tammy8_7fe84231:
 
     # tm "Okay, well now you're back here with me. What are you going to do with me?"
-    tm "Bon, maintenant que tu es de retour ici avec moi, qu'est-ce que tu vas me faire ?"
+    tm "Bon, maintenant que tu es derrière le comptoir avec moi, qu'est-ce que tu vas me faire ?"
 
 # game/Scenes/Tammy/tammy8.rpy:59
 translate french tammy8_523a0b46:
 
     # pc "Are you not worried about the cameras?"
-    pc "Tu ne t'inquiètes pas pour les caméras ?"
+    pc "Les caméras ne t'inquiètent pas ?"
 
 # game/Scenes/Tammy/tammy8.rpy:60
 translate french tammy8_20a3ed5b:
@@ -184,7 +184,7 @@ translate french tammy8_da6199f5:
 translate french tammy8_c738d97d:
 
     # "She gasps, but looks back at me with a smile."
-    "Elle halète, mais me regarde avec un sourire."
+    "Elle laisse échapper un hoquet de surprise, mais se retourne vers moi avec un sourire."
 
 # game/Scenes/Tammy/tammy8.rpy:66
 translate french tammy8_c6f8b9d6:
@@ -268,7 +268,7 @@ translate french tammy8_6cb983d1:
 translate french tammy8_341efd88:
 
     # "She holds onto the counter while I pound her hard from behind. Every time I thrust inward, she lets out a little moan that fills the small café."
-    "Elle s’agrippe au comptoir pendant que je la prends violemment par derrière. À chaque coup de reins, elle laisse échapper un petit gémissement qui résonne dans le petit café."
+    "Elle s’agrippe au comptoir pendant que je la prends vigoureusement par-derrière. À chaque coup de reins, elle laisse échapper un petit gémissement qui résonne dans le petit café."
 
 # game/Scenes/Tammy/tammy8.rpy:86
 translate french tammy8_6a62d15a:
@@ -322,7 +322,7 @@ translate french tammy8_a446b3b5:
 translate french tammy8_d4e86b96:
 
     # tm "Oh shiiiitt..."
-    tm "Oh merde..."
+    tm "Oh meeeerde..."
 
 # game/Scenes/Tammy/tammy8.rpy:97
 translate french tammy8_19468676:
@@ -334,7 +334,7 @@ translate french tammy8_19468676:
 translate french tammy8_37e44d1a:
 
     # "Her dress falls back down into place, but what the hell am I supposed to do? I think about dropping down to the floor to put on my shorts, but instead just move closer to the counter to hide the nudeness of my lower body."
-    "Sa robe retombe en place, mais qu’est-ce que je suis censé faire, bon sang ? Je pense à me laisser tomber par terre pour enfiler mon short, mais je me contente plutôt de me rapprocher du comptoir pour cacher la nudité du bas de mon corps."
+    "Sa robe retombe en place, mais moi, qu'est-ce que je suis censé faire, bon sang ? Je pense à me baisser pour remettre mon short, mais je me contente de me rapprocher du comptoir pour cacher que je n'ai rien en bas."
 
 # game/Scenes/Tammy/tammy8.rpy:99
 translate french tammy8_9e76931f:
@@ -346,7 +346,7 @@ translate french tammy8_9e76931f:
 translate french tammy8_a0fe2985:
 
     # "The woman walks up to the counter, looking at the menu the whole time, barely acknowledging that Tammy and I are there."
-    "La femme s’approche du comptoir, les yeux rivés sur le menu, sans même remarquer que Tammy et moi sommes là."
+    "La femme s’approche du comptoir, les yeux rivés sur le menu, en remarquant à peine notre présence."
 
 # game/Scenes/Tammy/tammy8.rpy:103
 translate french tammy8_f125561f:
@@ -358,13 +358,13 @@ translate french tammy8_f125561f:
 translate french tammy8_20c890ed:
 
     # "Tammy's legs are still trembling, but she's holding it together somehow."
-    "Les jambes de Tammy tremblent toujours, mais elle arrive tant bien que mal à se tenir debout."
+    "Les jambes de Tammy tremblent toujours, mais elle arrive tant bien que mal à donner le change."
 
 # game/Scenes/Tammy/tammy8.rpy:105
 translate french tammy8_3a3ed803:
 
     # "Woman" "I'll have a medium Americana with an extra shot of espresso."
-    "Woman" "Je vais prendre un Americana moyen avec un supplément d’expresso."
+    "Femme" "Je vais prendre un Americano moyen avec un supplément d’expresso."
 
 # game/Scenes/Tammy/tammy8.rpy:106
 translate french tammy8_dd7ca337:
@@ -376,7 +376,7 @@ translate french tammy8_dd7ca337:
 translate french tammy8_f4049bf7:
 
     # "Tammy walks behind and starts making the woman's drink, leaving me standing behind the counter alone... with my penis out."
-    "Tammy se dirige vers l’arrière et commence à préparer la boisson de la femme, me laissant seul derrière le comptoir… avec mon pénis à l’air."
+    "Tammy se dirige vers l’arrière et commence à préparer la boisson de la femme, me laissant seul derrière le comptoir… le pénis à l’air."
 
 # game/Scenes/Tammy/tammy8.rpy:110
 translate french tammy8_1ed919fe:
@@ -388,7 +388,7 @@ translate french tammy8_1ed919fe:
 translate french tammy8_07ee8853:
 
     # "Woman" "Very good thank you. Are you... training?"
-    "Woman" "Très bien, merci. Vous êtes… en formation ?"
+    "Femme" "Très bien, merci. Vous êtes… en formation ?"
 
 # game/Scenes/Tammy/tammy8.rpy:112
 translate french tammy8_a7582105:
@@ -400,7 +400,7 @@ translate french tammy8_a7582105:
 translate french tammy8_1fe5bfff:
 
     # "Woman" "Then why are you back there?"
-    "Woman" "Alors pourquoi êtes-vous là-bas ?"
+    "Femme" "Alors pourquoi êtes-vous derrière le comptoir ?"
 
 # game/Scenes/Tammy/tammy8.rpy:114
 translate french tammy8_31f54b29:
@@ -424,7 +424,7 @@ translate french tammy8_1cddb22c:
 translate french tammy8_f1d5b555:
 
     # "Woman" "Oh okay. Well I hope everything goes well with that..."
-    "Woman" "Oh, d'accord. Eh bien, j'espère que tout se passera bien..."
+    "Femme" "Oh, d'accord. Eh bien, j'espère que tout se passera bien..."
 
 # game/Scenes/Tammy/tammy8.rpy:118
 translate french tammy8_554f383b:
@@ -448,25 +448,25 @@ translate french tammy8_8351d123:
 translate french tammy8_f35f06a2:
 
     # tm "One Americana with extra espresso. Is that all?"
-    tm "Un Americana avec un supplément d'expresso. C'est tout ?"
+    tm "Un Americano avec un supplément d'expresso. Ce sera tout ?"
 
 # game/Scenes/Tammy/tammy8.rpy:124
 translate french tammy8_115d44ce:
 
     # "Woman" "That's all."
-    "Woman" "C'est tout."
+    "Femme" "Ce sera tout."
 
 # game/Scenes/Tammy/tammy8.rpy:125
 translate french tammy8_51add2f9:
 
     # tm "Great! Well I hope you enjoy and have an awesome day."
-    tm "Super ! Eh bien, j'espère que vous l'apprécierez et que vous passerez une excellente journée."
+    tm "Super ! Eh bien, bonne dégustation et passez une excellente journée."
 
 # game/Scenes/Tammy/tammy8.rpy:126
 translate french tammy8_341a5780:
 
     # "Woman" "Shouldn't I pay for this?"
-    "Woman" "Je ne devrais pas payer ça ?"
+    "Femme" "Je ne dois pas payer ?"
 
 # game/Scenes/Tammy/tammy8.rpy:127
 translate french tammy8_f7e21c7b:
@@ -478,13 +478,13 @@ translate french tammy8_f7e21c7b:
 translate french tammy8_d72e598b:
 
     # tm "So this one is on the house."
-    tm "Donc celui-ci est offert par la maison."
+    tm "Donc cette fois, c'est offert par la maison."
 
 # game/Scenes/Tammy/tammy8.rpy:129
 translate french tammy8_8bab28b8:
 
     # "Woman" "Oh okay, that's nice of you. Thank you."
-    "Woman" "Oh d'accord, c'est gentil de votre part. Merci."
+    "Femme" "Oh d'accord, c'est gentil de votre part. Merci."
 
 # game/Scenes/Tammy/tammy8.rpy:130
 translate french tammy8_8516c3cd:
@@ -496,7 +496,7 @@ translate french tammy8_8516c3cd:
 translate french tammy8_7b8d0ecd:
 
     # "Woman" "Hope you two have a good day as well."
-    "Woman" "J'espère que vous passerez une bonne journée vous aussi."
+    "Femme" "J'espère que vous passerez une bonne journée vous aussi."
 
 # game/Scenes/Tammy/tammy8.rpy:134
 translate french tammy8_fbd45f0f:
@@ -508,7 +508,7 @@ translate french tammy8_fbd45f0f:
 translate french tammy8_c17e98b0:
 
     # tm "Please leave, please leave, please leave..."
-    tm "S'il te plaît, pars, s'il te plaît, pars, s'il te plaît, pars..."
+    tm "Pitié, va-t'en, pitié, va-t'en, pitié, va-t'en..."
 
 # game/Scenes/Tammy/tammy8.rpy:136
 translate french tammy8_76e6c5b0:
@@ -520,7 +520,7 @@ translate french tammy8_76e6c5b0:
 translate french tammy8_2aea6ce5:
 
     # "Woman" "I think I'll just sit and enjoy my coffee here."
-    "Woman" "Je crois que je vais m'asseoir ici et profiter de mon café."
+    "Femme" "Je crois que je vais m'installer ici pour savourer mon café."
 
 # game/Scenes/Tammy/tammy8.rpy:138
 translate french tammy8_699aa4e4:
@@ -538,7 +538,7 @@ translate french tammy8_1357c047:
 translate french tammy8_e9a9db7f:
 
     # "Woman" "Thank you."
-    "Woman" "Merci."
+    "Femme" "Merci."
 
 # game/Scenes/Tammy/tammy8.rpy:143
 translate french tammy8_6669065c:
@@ -556,7 +556,7 @@ translate french tammy8_c8484d56:
 translate french tammy8_c000e662:
 
     # pc "Putting my pants on. What are you doing?"
-    pc "Je remets mon pantalon. Et toi, qu’est-ce que tu fais ?"
+    pc "Je remets mon short. Et toi, qu’est-ce que tu fais ?"
 
 # game/Scenes/Tammy/tammy8.rpy:146
 translate french tammy8_e7961e5d:
@@ -574,7 +574,7 @@ translate french tammy8_c0543da7:
 translate french tammy8_d3f75414:
 
     # pc "You are crazy. She's sitting right there."
-    pc "Tu es fou. Elle est assise juste là."
+    pc "Tu es folle. Elle est assise juste là."
 
 # game/Scenes/Tammy/tammy8.rpy:149
 translate french tammy8_dd1a1353:
@@ -586,13 +586,13 @@ translate french tammy8_dd1a1353:
 translate french tammy8_e93a09ed:
 
     # pc "Absolutely crazy."
-    pc "C'est complètement fou."
+    pc "Complètement folle."
 
 # game/Scenes/Tammy/tammy8.rpy:151
 translate french tammy8_4f2bbab7:
 
     # "But I can't help but do as she asked. Better make this quick."
-    "Mais je ne peux m'empêcher de faire ce qu'elle me demande. Autant faire vite."
+    "Mais je ne peux m'empêcher de faire ce qu'elle me demande. J'ai intérêt à faire vite."
 
 # game/Scenes/Tammy/tammy8.rpy:153
 translate french tammy8_59a7ece4:
@@ -610,7 +610,7 @@ translate french tammy8_68c1fad5:
 translate french tammy8_df4202ae:
 
     # "I'm afraid that the woman is going to turn and see us, or hear our wet sexy noises, but somehow that just makes all of this even hotter."
-    "J'ai peur que la femme se retourne et nous voie, ou qu'elle entende nos gémissements sexy et humides, mais d'une certaine manière, ça rend tout ça encore plus excitant."
+    "J'ai peur que la femme se retourne et nous voie, ou qu'elle entende nos bruits humides et sexy, mais d'une certaine manière, ça rend tout ça encore plus excitant."
 
 # game/Scenes/Tammy/tammy8.rpy:156
 translate french tammy8_909e2a8e:
@@ -646,19 +646,19 @@ translate french tammy8_e8c96d2a:
 translate french tammy8_2c08805f:
 
     # tm "Cum inside me, baby. I'm on the pill now, it's okay."
-    tm "Éjacule en moi, chéri. Je prends la pilule maintenant, ça va."
+    tm "Éjacule en moi, bébé. Je prends la pilule maintenant, t'inquiète pas."
 
 # game/Scenes/Tammy/tammy8.rpy:166
 translate french tammy8_91abef7c:
 
     # "And I do. I bury my face in her shoulder to keep myself from making noise as I release deep inside of her."
-    "Et je le fais. Je plonge mon visage dans son épaule pour m'empêcher de crier alors que je jouis au plus profond d'elle."
+    "Et je le fais. J'enfouis mon visage dans son épaule pour m'empêcher de faire du bruit alors que je jouis au plus profond d'elle."
 
 # game/Scenes/Tammy/tammy8.rpy:167
 translate french tammy8_dedbef6d:
 
     # "She doesn't stop grinding until I'm completely empty and feel like I'm going to collapse."
-    "Elle n'arrête pas de se frotter contre moi jusqu'à ce que je sois complètement vidé et que j'aie l'impression de m'effondrer."
+    "Elle n'arrête pas de se frotter contre moi jusqu'à ce que je sois complètement vidé et que j'aie l'impression que je vais m'effondrer."
 
 # game/Scenes/Tammy/tammy8.rpy:171
 translate french tammy8_ed13e681:
@@ -670,7 +670,7 @@ translate french tammy8_ed13e681:
 translate french tammy8_ace1867c:
 
     # tm "Do you think she noticed?"
-    tm "Tu crois qu'elle a remarqué ?"
+    tm "Tu crois qu'elle a remarqué quelque chose ?"
 
 # game/Scenes/Tammy/tammy8.rpy:173
 translate french tammy8_b6a31ca3:
@@ -706,19 +706,19 @@ translate french tammy8_860e147d:
 translate french tammy8_fbf58c7c:
 
     # tm "Put your pants on."
-    tm "Remets ton pantalon."
+    tm "Remets ton short."
 
 # game/Scenes/Tammy/tammy8.rpy:182
 translate french tammy8_0438dd5f:
 
     # "I do as she says, kneeling down behind the counter to put my shorts back on. Then I walk around to the front of the counter."
-    "Je fais ce qu’elle me dit, m’agenouillant derrière le comptoir pour remettre mon short. Puis je contourne le comptoir pour me retrouver devant."
+    "Je fais ce qu’elle me dit, m’agenouillant derrière le comptoir pour remettre mon short. Puis je repasse de l’autre côté du comptoir."
 
 # game/Scenes/Tammy/tammy8.rpy:183
 translate french tammy8_de423946:
 
     # tm "Well thank you sir for making those repairs. I hope you have a good day."
-    tm "Eh bien merci monsieur d’avoir effectué ces réparations. Je vous souhaite une bonne journée."
+    tm "Eh bien, merci, monsieur, d’avoir effectué ces réparations. Je vous souhaite une bonne journée."
 
 # game/Scenes/Tammy/tammy8.rpy:184
 translate french tammy8_e5c42a0b:
@@ -754,7 +754,7 @@ translate french tammy8_46eeeb46:
 translate french tammy8end_3f601079:
 
     # "I rush to school to get there on time."
-    "Je me dépêche d’aller à l’école pour arriver à l’heure."
+    "Je me dépêche d’aller à la fac pour arriver à l’heure."
 
 translate french strings:
 
@@ -772,7 +772,7 @@ translate french strings:
 
     # game/Scenes/Tammy/tammy8.rpy:27
     old "We could take it to the restroom"
-    new "On pourrait aller aux toilettes"
+    new "On pourrait faire ça aux toilettes"
 
     # game/Scenes/Tammy/tammy8.rpy:33
     old "You could just get to work"
