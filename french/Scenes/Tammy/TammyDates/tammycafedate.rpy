@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Tammy/TammyDates/tammycafedate.rpy:10
 translate french tammycafedate_761abafa:
@@ -16,7 +16,7 @@ translate french tammycafestartdate_34cf15cf:
 translate french tammycafestartdate_3bd70c3d:
 
     # tm "I like this place. The coffee isn't quite as good as what we make, but the atmosphere is a little more upbeat, you know?"
-    tm "J’aime bien cet endroit. Le café n’est pas aussi bon que celui qu’on fait nous-mêmes, mais l’ambiance est un peu plus animée, tu vois ?"
+    tm "J'aime bien cet endroit. Le café n'est pas tout à fait aussi bon que le nôtre, mais l'ambiance est un peu plus animée, tu vois ?"
 
 # game/Scenes/Tammy/TammyDates/tammycafedate.rpy:28
 translate french tammycafestartdate_d957fd81:
@@ -28,7 +28,7 @@ translate french tammycafestartdate_d957fd81:
 translate french tammycafestartdate_cfe5cfd9:
 
     # tm "Java Lava is all business people. People getting their coffee on the way to work or something."
-    tm "Au Java Lava, ce ne sont que des gens d’affaires. Des gens qui prennent leur café en allant au travail ou quelque chose comme ça."
+    tm "Au Java Lava, il n'y a que des cadres. Des gens qui prennent leur café en allant au travail, ce genre de trucs."
 
 # game/Scenes/Tammy/TammyDates/tammycafedate.rpy:35
 translate french tammycafestartdate_d91a9226:
@@ -46,19 +46,19 @@ translate french tammycafestartdate_c45a6676:
 translate french tammycafestartdate_08d5d909:
 
     # tm "I feel like I need quiet time like this every once in a while, you know?"
-    tm "J'ai l'impression d'avoir besoin d'un moment de calme comme ça de temps en temps, tu vois ?"
+    tm "Je crois que j'ai besoin d'un moment de calme comme ça de temps en temps, tu vois ?"
 
 # game/Scenes/Tammy/TammyDates/tammycafedate.rpy:42
 translate french tammycafestartdate_067f3278:
 
     # tm "Feels like I'm so busy all the time."
-    tm "J'ai l'impression d'être tout le temps débordé."
+    tm "J'ai l'impression d'être tout le temps débordée."
 
 # game/Scenes/Tammy/TammyDates/tammycafedate.rpy:43
 translate french tammycafestartdate_6bfbd889:
 
     # pc "Well, any time you want to just take a break and chill with somebody, I'm here for you."
-    pc "Eh bien, chaque fois que tu veux juste faire une pause et te détendre avec quelqu'un, je suis là pour toi."
+    pc "Eh bien, dès que tu as envie de faire une pause et de te détendre avec quelqu'un, je suis là pour toi."
 
 # game/Scenes/Tammy/TammyDates/tammycafedate.rpy:45
 translate french tammycafestartdate_61b43eaf:
@@ -76,13 +76,13 @@ translate french tammycafestartdate_94e049d1:
 translate french tammycafestartdate_4dfe2e92:
 
     # tm "How about you take me home now and we see if Suzy is up for some fun?"
-    tm "Et si tu me ramenais chez moi maintenant pour voir si Suzy est partante pour s'amuser un peu ?"
+    tm "Et si tu me ramenais à la maison maintenant, pour voir si Suzy est partante pour s'amuser un peu ?"
 
 # game/Scenes/Tammy/TammyDates/tammycafedate.rpy:56
 translate french tammycafestartdate_52151c73:
 
     # "When we get back to the house, we find Suzy doing some homework in her bedroom."
-    "Quand on arrive à la maison, on trouve Suzy en train de faire ses devoirs dans sa chambre."
+    "Quand on rentre à la maison, on trouve Suzy en train de faire ses devoirs dans sa chambre."
 
 # game/Scenes/Tammy/TammyDates/tammycafedate.rpy:57
 translate french tammycafestartdate_582cfa5e:
@@ -118,7 +118,7 @@ translate french tammycafestartdate_fd31597b:
 translate french tammycafestartdate_55f91831:
 
     # tm "Well, whatever. I'll see you around then, I guess."
-    tm "Bon, peu importe. On se reverra plus tard, j'imagine."
+    tm "Bon, peu importe. On se recroisera, j'imagine."
 
 # game/Scenes/Tammy/TammyDates/tammycafedate.rpy:73
 translate french tammycafestartdate_8c6c9c67:
@@ -152,7 +152,7 @@ translate french strings:
 
     # game/Scenes/Tammy/TammyDates/tammycafedate.rpy:4
     old "you can visit her in the evening on weekdays at Java Lava and she will ask you out there."
-    new "tu peux lui rendre visite le soir en semaine au Java Lava et elle t'invitera à sortir là-bas."
+    new "tu peux aller la voir au Java Lava le soir en semaine et elle t'y proposera un rendez-vous."
 
     # game/Scenes/Tammy/TammyDates/tammycafedate.rpy:65
     old "I have something else going on"
