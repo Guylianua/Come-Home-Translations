@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Tammy/TammyConversations/tammyq3.rpy:14
 translate french tammyq3_7a44c872:
@@ -16,7 +16,7 @@ translate french tammyq3_ce59f756:
 translate french tammyq3_dc24052d:
 
     # tm "I thought so! You slut!"
-    tm "C’est bien ce que je pensais ! Espèce de salope !"
+    tm "C’est bien ce que je pensais ! Sacré chaud lapin !"
 
 # game/Scenes/Tammy/TammyConversations/tammyq3.rpy:23
 translate french tammyq3_b90bae6d:
@@ -40,7 +40,7 @@ translate french tammyq3_c6ffb438:
 translate french tammyq3_7bba286d:
 
     # tm "Bitch, I know the sounds you make when you're fucking!"
-    tm "Salope, je connais les bruits que tu fais quand tu baises !"
+    tm "Arrête, je connais les bruits que tu fais quand tu baises !"
 
 # game/Scenes/Tammy/TammyConversations/tammyq3.rpy:28
 translate french tammyq3_285fab97:
@@ -88,7 +88,7 @@ translate french tammyq3_6351c043:
 translate french tammyq3_12569be4:
 
     # tm "She must have liked it. Kinky."
-    tm "Elle a dû aimer ça. C'est coquin."
+    tm "Elle a dû aimer ça. La coquine."
 
 # game/Scenes/Tammy/TammyConversations/tammyq3.rpy:39
 translate french tammyq3_26112a38:
@@ -106,13 +106,13 @@ translate french tammyq3_f7cc62e9:
 translate french tammyq3_a041f112:
 
     # tm "Lisa has big MILF energy. I can see why you'd want some of that."
-    tm "Lisa a vraiment l'allure d'une MILF. Je comprends pourquoi tu en voudrais un peu."
+    tm "Lisa a vraiment tout d'une MILF. Je comprends que ça te donne envie."
 
 # game/Scenes/Tammy/TammyConversations/tammyq3.rpy:44
 translate french tammyq3_e6a42105:
 
     # pc "Do {i}you{/i} want some of that too?"
-    pc "Tu en voudrais un peu aussi ?"
+    pc "Et {i}toi{/i}, ça te donne envie aussi ?"
 
 # game/Scenes/Tammy/TammyConversations/tammyq3.rpy:46
 translate french tammyq3_e070e713:
@@ -130,7 +130,7 @@ translate french tammyq3_8337d275:
 translate french tammyq3_ba9b4044:
 
     # tm "I guess she is to you too though, huh?"
-    tm "Je suppose qu'elle l'est pour toi aussi, hein ?"
+    tm "Mais j'imagine que pour toi aussi, hein ?"
 
 # game/Scenes/Tammy/TammyConversations/tammyq3.rpy:51
 translate french tammyq3_273a4e52:
@@ -142,7 +142,7 @@ translate french tammyq3_273a4e52:
 translate french tammyq3_073e6894:
 
     # tm "It {i}would{/i} be pretty hot though. Maybe."
-    tm "Mais ça serait plutôt excitant. Peut-être."
+    tm "Mais ça {i}serait{/i} plutôt excitant. Peut-être."
 
 # game/Scenes/Tammy/TammyConversations/tammyq3.rpy:55
 translate french tammyq3_a2160647:
@@ -178,13 +178,13 @@ translate french tammyq3_4f1801a7:
 translate french tammyq3_bff487ca:
 
     # tm "Let's just wait and see what happens."
-    tm "Attendons de voir ce qui se passe."
+    tm "On verra bien ce qui se passe."
 
 translate french strings:
 
     # game/Scenes/Tammy/TammyConversations/tammyq3.rpy:4
     old "This is a question that Tammy will ask when you are on a solo date with her."
-    new "C'est une question que Tammy te posera quand tu seras en rendez-vous en tête-à-tête avec elle."
+    new "C'est une question que Tammy te posera lors d'un rendez-vous en tête-à-tête avec elle."
 
     # game/Scenes/Tammy/TammyConversations/tammyq3.rpy:5
     old "To unlock this conversation, Tammy has to be living at the house with you, and you have to be caught having sex with Lisa."
