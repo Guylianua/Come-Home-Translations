@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Tammy/TammyConversations/tammyp3.rpy:12
 translate french tammyp3_2b78caca:
@@ -40,7 +40,7 @@ translate french tammyp3_c6e615ac:
 translate french tammyp3_0a1a447d:
 
     # tm "I'm not sure how kinky it is, but probably the hottest sex I had was actually with another girl."
-    tm "Je sais pas si c'est très pervers, mais le sexe le plus chaud que j'ai eu, c'était en fait avec une autre fille."
+    tm "Je sais pas si c'est très pervers, mais la fois la plus chaude que j'aie vécue, en fait, c'était avec une autre fille."
 
 # game/Scenes/Tammy/TammyConversations/tammyp3.rpy:22
 translate french tammyp3_ae871f39:
@@ -52,7 +52,7 @@ translate french tammyp3_ae871f39:
 translate french tammyp3_906ca704:
 
     # tm "Yeah. We had this double-sided dildo and we bent it so that it would go inside of both of our pussies while we were sitting facing each other on the bed."
-    tm "Ouais. On avait ce gode double et on l'a plié pour qu'il pénètre nos chattes toutes les deux alors qu'on était assises face à face sur le lit."
+    tm "Ouais. On avait un gode double et on l'a plié pour qu'il nous pénètre toutes les deux pendant qu'on était assises face à face sur le lit."
 
 # game/Scenes/Tammy/TammyConversations/tammyp3.rpy:24
 translate french tammyp3_2b016104:
@@ -64,7 +64,7 @@ translate french tammyp3_2b016104:
 translate french tammyp3_52db859b:
 
     # tm "Then we just grinded and made out and had orgasm after orgasm together until we couldn't take any more."
-    tm "Puis on s'est juste frottées, on s'est embrassées et on a eu orgasme après orgasme ensemble jusqu'à ce qu'on n'en puisse plus."
+    tm "Puis on s'est frottées, on s'est embrassées et on a enchaîné les orgasmes ensemble jusqu'à ne plus en pouvoir."
 
 # game/Scenes/Tammy/TammyConversations/tammyp3.rpy:26
 translate french tammyp3_ce59dba2:
