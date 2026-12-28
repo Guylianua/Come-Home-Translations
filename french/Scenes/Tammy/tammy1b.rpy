@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Tammy/tammy1b.rpy:11
 translate french tammy1b_e3683166:
@@ -34,7 +34,7 @@ translate french tammy1b_9f753069:
 translate french tammy1b_671e6fc9:
 
     # tm "Hey, [pcname]. Glad you came. Ready to get your workout on?"
-    tm "Salut, [pcname]. Content que tu sois venu. Prêt à t’entraîner ?"
+    tm "Salut, [pcname]. Contente que tu sois venu. Prêt à t’entraîner ?"
 
 # game/Scenes/Tammy/tammy1b.rpy:19
 translate french tammy1b_bcae12a9:
@@ -58,7 +58,7 @@ translate french tammy1b_9d33ab78:
 translate french tammy1b_5c6e9d09:
 
     # tm "Alright, looking good there, [pcname]. You're not in bad shape, but look like you could use a little more muscle."
-    tm "Très bien, ça te va bien, [pcname]. Tu n'es pas en mauvaise forme, mais on dirait que tu aurais besoin d'un peu plus de muscle."
+    tm "Pas mal du tout, [pcname]. Tu n'es pas en mauvaise forme, mais on dirait que tu aurais besoin de prendre un peu de muscle."
 
 # game/Scenes/Tammy/tammy1b.rpy:27
 translate french tammy1b_40793a0e:
@@ -82,7 +82,7 @@ translate french tammy1b_68f22cd1:
 translate french tammy1b_a5cfcbe8:
 
     # pc "I don't know, just stay busy I guess?"
-    pc "Je sais pas, je reste juste occupé, j’imagine ?"
+    pc "Je sais pas, je bouge pas mal, j’imagine ?"
 
 # game/Scenes/Tammy/tammy1b.rpy:31
 translate french tammy1b_ccc6b955:
@@ -94,7 +94,7 @@ translate french tammy1b_ccc6b955:
 translate french tammy1b_4f70adfd:
 
     # tm "Here, spot me and I'll show you the proper way to do this, just as a reminder. Then we can figure out how much you can bench."
-    tm "Tiens, aide-moi et je vais te montrer la bonne façon de faire, juste pour te rafraîchir la mémoire. Après, on verra combien tu peux soulever."
+    tm "Tiens, pare-moi et je vais te montrer la bonne façon de faire, juste pour te rafraîchir la mémoire. Après, on verra combien tu peux soulever."
 
 # game/Scenes/Tammy/tammy1b.rpy:35
 translate french tammy1b_c0d9e914:
@@ -130,7 +130,7 @@ translate french tammy1b_c0183d90:
 translate french tammy1b_4a711d57:
 
     # tm "Start with what I was lifting. You should be able to handle that, given how much bigger than me you are."
-    tm "Commence par ce que je soulevais. Tu devrais pouvoir y arriver, vu que tu es bien plus grande que moi."
+    tm "Commence par ce que je soulevais. Tu devrais pouvoir y arriver, vu que tu es bien plus grand que moi."
 
 # game/Scenes/Tammy/tammy1b.rpy:44
 translate french tammy1b_63023601:
@@ -154,7 +154,7 @@ translate french tammy1b_388a95d1:
 translate french tammy1b_1d8c9a1b:
 
     # "I am surprised at how heavy it is. She hadn't seemed to have much trouble lifting it, but I find myself struggling."
-    "Je suis surprise de voir à quel point c'est lourd. Elle n'avait pas l'air d'avoir beaucoup de mal à le soulever, mais moi, j'ai du mal."
+    "Je suis surpris de voir à quel point c'est lourd. Elle n'avait pas l'air d'avoir beaucoup de mal à le soulever, mais moi, j'ai du mal."
 
 # game/Scenes/Tammy/tammy1b.rpy:50
 translate french tammy1b_0188fccb:
@@ -172,19 +172,19 @@ translate french tammy1b_61239f96:
 translate french tammy1b_d6ccb3fd:
 
     # "I keep pushing, barely making it to 10. Then she pulls the weight back onto the hook for me."
-    "Je continue à pousser, arrivant à peine à 10. Puis elle remet le poids sur le crochet pour moi."
+    "Je continue à pousser et j'arrive tout juste à dix. Puis elle remet le poids sur le crochet pour moi."
 
 # game/Scenes/Tammy/tammy1b.rpy:56
 translate french tammy1b_37c438ac:
 
     # tm "Well you're definitely more out of shape than you look. We're going to need to do a lot more of this."
-    tm "Eh bien, tu es clairement moins en forme que tu n'en as l'air. On va devoir faire beaucoup plus d'exercices comme ça."
+    tm "Eh bien, tu es clairement moins en forme que tu n'en as l'air. On va devoir faire beaucoup plus de séances comme ça."
 
 # game/Scenes/Tammy/tammy1b.rpy:57
 translate french tammy1b_cf997fe8:
 
     # pc "You're telling me. Man, I'm hurting."
-    pc "Tu m'en diras tant. Bon sang, j'ai mal partout."
+    pc "À qui le dis-tu ! Bon sang, j'ai mal partout."
 
 # game/Scenes/Tammy/tammy1b.rpy:58
 translate french tammy1b_76be2251:
@@ -196,7 +196,7 @@ translate french tammy1b_76be2251:
 translate french tammy1b_2df16e27:
 
     # pc "Other?"
-    pc "Les autres ?"
+    pc "D'autres exercices ?"
 
 # game/Scenes/Tammy/tammy1b.rpy:62
 translate french tammy1b_e32e4b37:
@@ -208,7 +208,7 @@ translate french tammy1b_e32e4b37:
 translate french tammy1b_774f99cb:
 
     # "I take a rest, then we get back to it, moving around the gym to different areas to do a full-body workout."
-    "Je me repose, puis on s'y remet, en se déplaçant dans la salle vers différentes zones pour faire un entraînement complet du corps."
+    "Je me repose, puis on s'y remet, en passant d'un appareil à l'autre pour travailler tout le corps."
 
 # game/Scenes/Tammy/tammy1b.rpy:66
 translate french tammy1b_07f4d546:
@@ -220,7 +220,7 @@ translate french tammy1b_07f4d546:
 translate french tammy1b_ecf18d91:
 
     # tm "You did good today for a first gym day in a long time."
-    tm "Tu t'en es bien sorti aujourd'hui pour un premier jour de gym depuis longtemps."
+    tm "Tu t'en es bien sorti aujourd'hui, pour une reprise après tout ce temps."
 
 # game/Scenes/Tammy/tammy1b.rpy:70
 translate french tammy1b_bac72fc8:
@@ -238,13 +238,13 @@ translate french tammy1b_2643738c:
 translate french tammy1b_c1b44fe4:
 
     # tm "Well, I had fun today. You're a pretty good workout partner."
-    tm "Eh bien, je me suis bien amusé aujourd'hui. Tu es un très bon partenaire d'entraînement."
+    tm "Eh bien, je me suis bien amusée aujourd'hui. Tu es un très bon partenaire d'entraînement."
 
 # game/Scenes/Tammy/tammy1b.rpy:73
 translate french tammy1b_644168c9:
 
     # tm "Come back and do it again with me sometime. I'm here every afternoon."
-    tm "Reviens m'accompagner un de ces jours. Je suis là tous les après-midis."
+    tm "Reviens t'entraîner avec moi un de ces jours. Je suis là tous les après-midis."
 
 # game/Scenes/Tammy/tammy1b.rpy:74
 translate french tammy1b_67cf3c55:
@@ -256,13 +256,13 @@ translate french tammy1b_67cf3c55:
 translate french tammy1b_e43cb525:
 
     # pc "Okay, I'll do that."
-    pc "D'accord, je le ferai."
+    pc "D'accord, je reviendrai."
 
 # game/Scenes/Tammy/tammy1b.rpy:76
 translate french tammy1b_e4873b3d:
 
     # tm "Build up that muscle, [pcname]. Girls love it. You're looking real sexy with that post-workout shine."
-    tm "Développe ces muscles, [pcname]. Les filles adorent ça. Tu es vraiment sexy avec cette lueur post-entraînement."
+    tm "Développe ces muscles, [pcname]. Les filles adorent ça. Tu es vraiment sexy, tout brillant après l'effort."
 
 # game/Scenes/Tammy/tammy1b.rpy:79
 translate french tammy1b_1df8eb68:
@@ -286,7 +286,7 @@ translate french tammy1b_53fa2ef6:
 translate french tammy1b_85f2c0dc:
 
     # "We head to the back, to separate showers."
-    "On se dirige vers l'arrière, vers des douches séparées."
+    "On va au fond de la salle, chacun vers ses douches."
 
 # game/Scenes/Tammy/tammy1b.rpy:85
 translate french tammy1b_43779587:
