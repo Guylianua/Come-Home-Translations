@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Tammy/TammySex/tammygymcunnilingus.rpy:12
 translate french tammygymcunnilingus_38261e69:
@@ -22,7 +22,7 @@ translate french tammygymcunnilingus_6d8b93b8:
 translate french tammygymcunnilingus_ab8e4b8c:
 
     # "I lift her up until she can put her legs on my shoulders. She's so small and fit, it's not difficult at all."
-    "Je la soulève jusqu’à ce qu’elle puisse poser ses jambes sur mes épaules. Elle est si petite et en forme que ce n’est pas difficile du tout."
+    "Je la soulève jusqu'à ce qu'elle puisse poser ses jambes sur mes épaules. Elle est si petite et si athlétique que ce n'est pas difficile du tout."
 
 # game/Scenes/Tammy/TammySex/tammygymcunnilingus.rpy:26
 translate french tammygymcunnilingus_555f3468:
@@ -76,23 +76,23 @@ translate french tammygymcunnilingus_06f2ccd7:
 translate french tammygymcunnilingus_7dfc596d:
 
     # "I smack my hand on her hip a couple of times, tapping out."
-    "Je tape plusieurs fois ma main sur sa hanche pour signaler que j’arrête."
+    "Je tape plusieurs fois sur sa hanche pour signaler que j'abandonne."
 
 # game/Scenes/Tammy/TammySex/tammygymcunnilingus.rpy:45
 translate french tammygymcunnilingus_b24b0378:
 
     # tm "Oh, shit! Sorry!"
-    tm "Oh, merde ! Désolé !"
+    tm "Oh, merde ! Désolée !"
 
 # game/Scenes/Tammy/TammySex/tammygymcunnilingus.rpy:49
 translate french tammygymcunnilingus_05ecdb84:
 
     # tm "Fuck that felt so good. Sorry I almost choked you out there. That would have been bad for both of us probably."
-    tm "Putain, c’était tellement bon. Désolé, j’ai failli t’étrangler là-bas. Ça aurait probablement été mauvais pour nous deux."
+    tm "Putain, c'était tellement bon. Désolée, j'ai failli t'étrangler. Ça aurait sûrement été embêtant pour nous deux."
 
 # game/Scenes/Tammy/TammySex/tammygymcunnilingus.rpy:50
 translate french tammygymcunnilingus_3955818e:
 
     # tm "Thanks for making me feel amazing. You're the best."
-    tm "Merci de m’avoir fait vivre un moment incroyable. T’es la meilleure."
+    tm "Merci de m'avoir fait vivre un moment incroyable. T'es le meilleur."
 
