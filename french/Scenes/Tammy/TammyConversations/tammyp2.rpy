@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Tammy/TammyConversations/tammyp2.rpy:12
 translate french tammyp2_7dfa5cfc:
@@ -64,7 +64,7 @@ translate french tammyp2_13b080d2:
 translate french tammyp2_7778cec8:
 
     # tm "Eh, it's over now. Mostly, I guess."
-    tm "Eh, c'est fini maintenant. En grande partie, je suppose."
+    tm "Bah, c'est fini maintenant. En grande partie, je suppose."
 
 # game/Scenes/Tammy/TammyConversations/tammyp2.rpy:23
 translate french tammyp2_5d99ef46:
@@ -76,7 +76,7 @@ translate french tammyp2_5d99ef46:
 translate french tammyp2_30dbb2e7:
 
     # tm "Well I still have to get out of my mom's house at some point."
-    tm "Eh bien, je vais quand même devoir quitter la maison de ma mère à un moment ou à un autre."
+    tm "Eh bien, il va quand même falloir que je parte de chez ma mère à un moment ou à un autre."
 
 # game/Scenes/Tammy/TammyConversations/tammyp2.rpy:25
 translate french tammyp2_0c496d09:
