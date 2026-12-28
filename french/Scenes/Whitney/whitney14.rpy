@@ -1594,7 +1594,7 @@ translate french strings:
 
     # game/Scenes/Whitney/whitney14.rpy:321
     old "WARNING: Rejecting Whitney here will cut off her romance path."
-    new "AVERTISSEMENT : Refuser Whitney ici mettra fin à sa voie romantique."
+    new "AVERTISSEMENT : Refuser Whitney ici mettra fin à votre histoire d'amour."
 
     # game/Scenes/Whitney/whitney14.rpy:323
     old "Fuck yes, I want that too"
