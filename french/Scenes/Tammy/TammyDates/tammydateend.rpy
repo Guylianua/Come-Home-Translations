@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Tammy/TammyDates/tammydateend.rpy:5
 translate french tammydateend_868d6f76:
@@ -10,13 +10,13 @@ translate french tammydateend_868d6f76:
 translate french tammydateend_4dfe2e92:
 
     # tm "How about you take me home now and we see if Suzy is up for some fun?"
-    tm "Et si tu me ramenais chez moi maintenant pour voir si Suzy est partante pour s'amuser un peu ?"
+    tm "Et si tu me ramenais à la maison maintenant, pour voir si Suzy est partante pour s'amuser un peu ?"
 
 # game/Scenes/Tammy/TammyDates/tammydateend.rpy:11
 translate french tammydateend_52151c73:
 
     # "When we get back to the house, we find Suzy doing some homework in her bedroom."
-    "Quand on revient à la maison, on trouve Suzy en train de faire ses devoirs dans sa chambre."
+    "Quand on rentre à la maison, on trouve Suzy en train de faire ses devoirs dans sa chambre."
 
 # game/Scenes/Tammy/TammyDates/tammydateend.rpy:12
 translate french tammydateend_582cfa5e:
@@ -52,7 +52,7 @@ translate french tammydateend_fd31597b:
 translate french tammydateend_55f91831:
 
     # tm "Well, whatever. I'll see you around then, I guess."
-    tm "Bon, peu importe. On se reverra plus tard, j'imagine."
+    tm "Bon, peu importe. On se recroisera, j'imagine."
 
 # game/Scenes/Tammy/TammyDates/tammydateend.rpy:27
 translate french tammydateend_8c6c9c67:
@@ -94,7 +94,7 @@ translate french tammydateend_da7684fe:
 translate french tammydateend_f1c417e1:
 
     # tm "Damn, [pcname]. You really know how to get me worked up."
-    tm "Mince, [pcname]. Tu sais vraiment comment m'exciter."
+    tm "Putain, [pcname]. Tu sais vraiment comment m'exciter."
 
 # game/Scenes/Tammy/TammyDates/tammydateend.rpy:57
 translate french tammydateend_8da420bf:
@@ -106,7 +106,7 @@ translate french tammydateend_8da420bf:
 translate french tammydateend_7ed5f90a:
 
     # "I step up to her and put my arms around her. She returns the hug, holding me tight, pressing our bodies together."
-    "Je m'approche d'elle et passe mes bras autour d'elle. Elle me rend l'étreinte, me serrant fort contre elle, pressant nos corps l'un contre l'autre."
+    "Je m'approche d'elle et passe mes bras autour d'elle. Elle me rend mon étreinte, me serrant fort contre elle, pressant nos corps l'un contre l'autre."
 
 # game/Scenes/Tammy/TammyDates/tammydateend.rpy:62
 translate french tammydateend_db8d9b63:
