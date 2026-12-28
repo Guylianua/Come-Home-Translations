@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Tammy/tammy2.rpy:12
 translate french tammy2_58882cf4:
@@ -10,13 +10,13 @@ translate french tammy2_58882cf4:
 translate french tammy2_f8739613:
 
     # "First I spot her."
-    "D'abord, je la repère."
+    "D'abord, je la pare."
 
 # game/Scenes/Tammy/tammy2.rpy:16
 translate french tammy2_b03ba21e:
 
     # "Then she spots me."
-    "Puis elle me repère."
+    "Puis elle me pare."
 
 # game/Scenes/Tammy/tammy2.rpy:20
 translate french tammy2_f59c8527:
@@ -34,13 +34,13 @@ translate french tammy2_e027ab69:
 translate french tammy2_08f599b9:
 
     # pc "MMA? Like fighting?"
-    pc "Le MMA ? Comme le combat ?"
+    pc "Le MMA ? Genre, se battre ?"
 
 # game/Scenes/Tammy/tammy2.rpy:23
 translate french tammy2_7ed92c4d:
 
     # tm "Yeah, like fighting. I train every weekend in the morning."
-    tm "Ouais, comme le combat. Je m'entraîne tous les week-ends le matin."
+    tm "Ouais, se battre. Je m'entraîne tous les week-ends le matin."
 
 # game/Scenes/Tammy/tammy2.rpy:24
 translate french tammy2_690f9781:
@@ -94,7 +94,7 @@ translate french tammy2_9ac6fb46:
 translate french tammy2_cce51848:
 
     # pc "Alright, I'll come wrestle with you some time."
-    pc "D'accord, je viendrai m'entraîner avec toi un de ces jours."
+    pc "D'accord, je viendrai lutter avec toi un de ces jours."
 
 # game/Scenes/Tammy/tammy2.rpy:35
 translate french tammy2_bdefbf8e:
@@ -112,13 +112,13 @@ translate french tammy2_7cd89556:
 translate french tammy2_d33670c7:
 
     # "I have to admit, rolling around on the mat with her has a certain appeal."
-    "Je dois admettre que me rouler par terre sur le tapis avec elle a un certain charme."
+    "Je dois admettre que l'idée de me rouler sur le tapis avec elle a un certain charme."
 
 # game/Scenes/Tammy/tammy2.rpy:42
 translate french tammy2_bf0d0df4:
 
     # "For now though, I leave the gym and go out to my car."
-    "Pour l'instant, je quitte la salle et je sors vers ma voiture."
+    "Pour l'instant, je quitte la salle et je rejoins ma voiture."
 
 translate french strings:
 
