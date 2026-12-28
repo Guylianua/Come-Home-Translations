@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Tammy/tammy3.rpy:15
 translate french tammy3_57a68160:
@@ -28,19 +28,19 @@ translate french tammy3_d672444d:
 translate french tammy3_ad2a727b:
 
     # tm "Not an option."
-    tm "Ce n’est pas une option."
+    tm "Impossible."
 
 # game/Scenes/Tammy/tammy3.rpy:20
 translate french tammy3_3b2e0784:
 
     # pc "Sure it is, if I don't want you to take me to the ground--"
-    pc "Bien sûr que si, si je ne veux pas que tu m'emmènes au sol..."
+    pc "Bien sûr que si, si je ne veux pas que tu me mettes au sol..."
 
 # game/Scenes/Tammy/tammy3.rpy:23
 translate french tammy3_d5995587:
 
     # "What was I saying? All thought is knocked out of my mind as Tammy slams into me like a bullet."
-    "Qu'est-ce que je disais déjà ? Toutes mes pensées s'envolent quand Tammy me percute comme une balle."
+    "Qu'est-ce que je disais déjà ? Toutes mes pensées s'envolent quand Tammy me percute comme un boulet de canon."
 
 # game/Scenes/Tammy/tammy3.rpy:24
 translate french tammy3_6c3dcce2:
@@ -70,13 +70,13 @@ translate french tammy3_cd6347a1:
 translate french tammy3_dae4a999:
 
     # "I attempt to push her off me, but I can't get any leverage from the position I'm in."
-    "J'essaie de la repousser, mais je n'arrive pas à trouver de prise dans la position où je me trouve."
+    "J'essaie de la repousser, mais je n'arrive pas à prendre appui dans la position où je suis."
 
 # game/Scenes/Tammy/tammy3.rpy:33
 translate french tammy3_81be8aeb:
 
     # tm "Not going to happen."
-    tm "Ça n'arrivera pas."
+    tm "Tu rêves."
 
 # game/Scenes/Tammy/tammy3.rpy:35
 translate french tammy3_a4fdb823:
@@ -106,7 +106,7 @@ translate french tammy3_938b0434:
 translate french tammy3_ba765fb2:
 
     # tm "I have my knees bracing myself on both sides of your body and I keep your back pressed against the mat."
-    tm "J'ai mes genoux qui s'appuient de chaque côté de ton corps et je maintiens ton dos plaqué contre le tapis."
+    tm "Mes genoux sont calés de chaque côté de ton corps et je maintiens ton dos plaqué contre le tapis."
 
 # game/Scenes/Tammy/tammy3.rpy:41
 translate french tammy3_c6c5a568:
@@ -124,19 +124,19 @@ translate french tammy3_04908dac:
 translate french tammy3_d9fe7a04:
 
     # tm "I'm a 200-pound hairy man, remember?"
-    tm "Je suis un homme poilu de 90 kg, tu te souviens ?"
+    tm "Je suis un homme poilu de 90 kilos, tu te souviens ?"
 
 # game/Scenes/Tammy/tammy3.rpy:48
 translate french tammy3_7c4a85b3:
 
     # pc "My imagination is not that good."
-    pc "Mon imagination n'est pas si bonne que ça."
+    pc "J'ai pas autant d'imagination."
 
 # game/Scenes/Tammy/tammy3.rpy:50
 translate french tammy3_65ea559e:
 
     # tm "Sorry, you're right. I'll focus on the fighting."
-    tm "Désolé, tu as raison. Je vais me concentrer sur le combat."
+    tm "Désolée, tu as raison. Je vais me concentrer sur le combat."
 
 # game/Scenes/Tammy/tammy3.rpy:53
 translate french tammy3_9e2865cc:
@@ -154,7 +154,7 @@ translate french tammy3_90afe576:
 translate french tammy3_c97236f5:
 
     # tm "You can use your full weight, it's okay. I can take it."
-    tm "Tu peux utiliser tout ton poids, ça va. Je peux le supporter."
+    tm "Tu peux mettre tout ton poids, t'inquiète. Je peux encaisser."
 
 # game/Scenes/Tammy/tammy3.rpy:58
 translate french tammy3_66eb4b07:
@@ -190,7 +190,7 @@ translate french tammy3_6a40f515:
 translate french tammy3_46422fcf:
 
     # tm "You slam your hips upwards to create space, then roll."
-    tm "Tu lances tes hanches vers le haut pour créer de l'espace, puis tu roules."
+    tm "Tu donnes un coup de hanches vers le haut pour créer de l'espace, puis tu roules."
 
 # game/Scenes/Tammy/tammy3.rpy:68
 translate french tammy3_e870d3d9:
@@ -208,19 +208,19 @@ translate french tammy3_1e770403:
 translate french tammy3_d4d7a636:
 
     # tm "Let's practice."
-    tm "Entraînons-nous."
+    tm "On s'entraîne."
 
 # game/Scenes/Tammy/tammy3.rpy:73
 translate french tammy3_72164a62:
 
     # "We return to the previous position."
-    "Nous reprenons la position précédente."
+    "On reprend la position précédente."
 
 # game/Scenes/Tammy/tammy3.rpy:74
 translate french tammy3_a8e28fcc:
 
     # "Then I do what she said. I grab her arm and slam my hips upwards, then roll."
-    "Puis je fais ce qu'elle a dit. J'attrape son bras et je lance mes hanches vers le haut, puis je roule."
+    "Puis je fais ce qu'elle a dit. J'attrape son bras, je donne un coup de hanches vers le haut, puis je roule."
 
 # game/Scenes/Tammy/tammy3.rpy:75
 translate french tammy3_b74e68d2:
@@ -250,7 +250,7 @@ translate french tammy3_7d946eb7:
 translate french tammy3_7c97e1b9:
 
     # tm "Now that you got me in this position, you could do a lot of different things to me."
-    tm "Maintenant que tu m’as mis dans cette position, tu pourrais me faire plein de choses différentes."
+    tm "Maintenant que tu m’as mise dans cette position, tu pourrais me faire plein de choses différentes."
 
 # game/Scenes/Tammy/tammy3.rpy:84
 translate french tammy3_e35118d4:
@@ -262,7 +262,7 @@ translate french tammy3_e35118d4:
 translate french tammy3_14f2bacf:
 
     # tm "You could pass into a half-guard, or even a full mount."
-    tm "Tu pourrais passer en demi-garde, voire en position dominante complète."
+    tm "Tu pourrais passer en demi-garde, voire en full mount."
 
 # game/Scenes/Tammy/tammy3.rpy:86
 translate french tammy3_4b84023a:
@@ -328,19 +328,19 @@ translate french tammy3_00868774:
 translate french tammy3_6ce6700e:
 
     # tm "I had fun too. Any time you want to roll around, you just let me know."
-    tm "Je me suis bien amusée aussi. Quand tu veux faire un combat, dis-le-moi."
+    tm "Je me suis bien amusée aussi. Quand tu veux qu'on se roule par terre, tu me fais signe."
 
 # game/Scenes/Tammy/tammy3.rpy:105
 translate french tammy3_5bc44b07:
 
     # pc "I will."
-    pc "Je le ferai."
+    pc "Promis."
 
 # game/Scenes/Tammy/tammy3.rpy:106
 translate french tammy3_efc77bf1:
 
     # tm "Alright, well I'm going to wash up and head out."
-    tm "Bon, je vais me laver et partir."
+    tm "Bon, je vais me doucher et y aller."
 
 # game/Scenes/Tammy/tammy3.rpy:107
 translate french tammy3_63a1cf3a:
@@ -352,19 +352,19 @@ translate french tammy3_63a1cf3a:
 translate french tammy3_67f3ea81:
 
     # pc "Okay. Bye, Tammy."
-    pc "OK. Salut, Tammy."
+    pc "OK. Au revoir, Tammy."
 
 # game/Scenes/Tammy/tammy3.rpy:109
 translate french tammy3_15a8a240:
 
     # "With that, I go to the showers and clean up, then leave the gym."
-    "Sur ce, je vais prendre une douche, me laver, puis je quitte la salle."
+    "Sur ce, je vais me doucher, puis je quitte la salle."
 
 translate french strings:
 
     # game/Scenes/Tammy/tammy3.rpy:2
     old "After Tammy invites you to come train MMA with her,"
-    new "Après que Tammy t'ait invité à venir t'entraîner au MMA avec elle,"
+    new "Après que Tammy t'a invité à venir t'entraîner au MMA avec elle,"
 
     # game/Scenes/Tammy/tammy3.rpy:3
     old "go to the gym on the weekend in the morning or afternoon and choose to train MMA."
@@ -376,11 +376,11 @@ translate french strings:
 
     # game/Scenes/Tammy/tammy3.rpy:34
     old "Okay you proved your point"
-    new "D'accord, tu as prouvé ton point de vue"
+    new "D'accord, j'ai compris"
 
     # game/Scenes/Tammy/tammy3.rpy:36
     old "Oh, this is kind of nice."
-    new "Oh, c'est plutôt sympa."
+    new "Oh, c'est plutôt sympa"
 
     # game/Scenes/Tammy/tammy3.rpy:46
     old "Why would I want to?"
@@ -396,13 +396,13 @@ translate french strings:
 
     # game/Scenes/Tammy/tammy3.rpy:87
     old "I could think of a few things"
-    new "Je pourrais penser à quelques choses."
+    new "J'ai bien quelques idées"
 
     # game/Scenes/Tammy/tammy3.rpy:100
     old "Thanks for teaching me"
-    new "Merci de m'avoir appris ça."
+    new "Merci de m'avoir appris ça"
 
     # game/Scenes/Tammy/tammy3.rpy:102
     old "Yeah it was fun rolling around with you"
-    new "Ouais, c'était sympa de rouler avec toi."
+    new "Ouais, c'était sympa de me rouler par terre avec toi"
 
