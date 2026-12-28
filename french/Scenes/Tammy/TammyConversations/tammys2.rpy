@@ -1,10 +1,10 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Tammy/TammyConversations/tammys2.rpy:11
 translate french tammys2_c5da1be4:
 
     # tm "I have several step-brothers and step-sisters. Probably have some half-brothers or half-sisters out there too, but who knows?"
-    tm "J’ai plusieurs demi-frères et demi-sœurs. J’ai probablement aussi des demi-frères ou des demi-sœurs quelque part, mais qui sait ?"
+    tm "J’ai plusieurs demi-frères et demi-sœurs par alliance. J’en ai probablement d’autres, de sang, quelque part, mais qui sait ?"
 
 # game/Scenes/Tammy/TammyConversations/tammys2.rpy:12
 translate french tammys2_dca30761:
@@ -16,13 +16,13 @@ translate french tammys2_dca30761:
 translate french tammys2_9f2150a6:
 
     # tm "I'm not really close with any of them, except for Cody. He's a step-brother from my mom's last marriage. He's cool."
-    tm "Je ne suis pas vraiment proche d’aucun d’entre eux, à part Cody. C’est un demi-frère issu du dernier mariage de ma mère. Il est cool."
+    tm "Je ne suis vraiment proche d’aucun d’entre eux, à part Cody. C’est un demi-frère qui vient du dernier mariage de ma mère. Il est cool."
 
 # game/Scenes/Tammy/TammyConversations/tammys2.rpy:14
 translate french tammys2_b1ad8708:
 
     # tm "But I barely ever see him. He lives in Seattle."
-    tm "Mais je le vois à peine. Il vit à Seattle."
+    tm "Mais je ne le vois presque jamais. Il vit à Seattle."
 
 # game/Scenes/Tammy/TammyConversations/tammys2.rpy:15
 translate french tammys2_701b268f:
@@ -34,11 +34,11 @@ translate french tammys2_701b268f:
 translate french tammys2_e839e1a6:
 
     # tm "Eh, he got away. Has a wife and kids. I'm proud of him."
-    tm "Eh, il s’est échappé. Il a une femme et des enfants. Je suis fier de lui."
+    tm "Bah, il s’en est sorti. Il a une femme et des enfants. Je suis fière de lui."
 
 # game/Scenes/Tammy/TammyConversations/tammys2.rpy:17
 translate french tammys2_55d3c9b7:
 
     # tm "So, it's mostly just been me."
-    tm "Donc, c’est surtout moi tout seul."
+    tm "Donc, j’ai surtout été toute seule."
 
