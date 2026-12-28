@@ -1,10 +1,10 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Tammy/tammy0.rpy:14
 translate french tammy0_cb155259:
 
     # "I walk up to the counter to order and the barista comes over and smiles at me. Her nametag says Tammy."
-    "Je m'approche du comptoir pour commander et la barista s'approche et me sourit. Son badge indique « Tammy »."
+    "Je m'approche du comptoir pour commander, et la barista vient vers moi avec un sourire. Son badge indique « Tammy »."
 
 # game/Scenes/Tammy/tammy0.rpy:15
 translate french tammy0_960c569d:
@@ -22,7 +22,7 @@ translate french tammy0_fa6b38f1:
 translate french tammy0_7d493d63:
 
     # tm "Sure, give me just a minute."
-    tm "Bien sûr, donnez-moi juste une minute."
+    tm "Bien sûr, donne-moi juste une minute."
 
 # game/Scenes/Tammy/tammy0.rpy:20
 translate french tammy0_8d2f03a3:
@@ -34,7 +34,7 @@ translate french tammy0_8d2f03a3:
 translate french tammy0_dab90305:
 
     # tm "Do I know you from somewhere?"
-    tm "Je vous ai déjà vue quelque part ?"
+    tm "On se connaît, non ?"
 
 # game/Scenes/Tammy/tammy0.rpy:24
 translate french tammy0_9b99e681:
@@ -46,7 +46,7 @@ translate french tammy0_9b99e681:
 translate french tammy0_ad258c61:
 
     # tm "That's right! Oh my God, you're Suzy's [brother], that's how I know you!"
-    tm "C’est vrai ! Oh mon Dieu, vous êtes la [brother] de Suzy, c’est pour ça que je vous reconnais !"
+    tm "Mais oui ! Oh mon Dieu, t'es le [brother] de Suzy, c'est pour ça que je te reconnais !"
 
 # game/Scenes/Tammy/tammy0.rpy:29
 translate french tammy0_98a6f6cd:
@@ -64,7 +64,7 @@ translate french tammy0_cd371745:
 translate french tammy0_d5c0236e:
 
     # pc "Sorry, I don't."
-    pc "Désolée, je ne m'en souviens pas."
+    pc "Désolé, non."
 
 # game/Scenes/Tammy/tammy0.rpy:32
 translate french tammy0_b2610fc1:
@@ -76,7 +76,7 @@ translate french tammy0_b2610fc1:
 translate french tammy0_847614bb:
 
     # tm "I used to spend the night over at your house all the time."
-    tm "Je passais tout le temps la nuit chez toi."
+    tm "Je dormais tout le temps chez vous."
 
 # game/Scenes/Tammy/tammy0.rpy:34
 translate french tammy0_3c49bd2b:
@@ -88,19 +88,19 @@ translate french tammy0_3c49bd2b:
 translate french tammy0_2192d640:
 
     # tm "Yep!"
-    tm "Oui !"
+    tm "Ouaip !"
 
 # game/Scenes/Tammy/tammy0.rpy:37
 translate french tammy0_b5a15098:
 
     # "I try to think back. I remember Suzy having a friend over all the time, but I couldn't remember her name."
-    "J'essaie de me souvenir. Je me souviens que Suzy avait tout le temps une amie à la maison, mais je ne me souvenais pas de son nom."
+    "J'essaie de me souvenir. Je me souviens que Suzy avait tout le temps une amie à la maison, mais impossible de me rappeler son nom."
 
 # game/Scenes/Tammy/tammy0.rpy:38
 translate french tammy0_9a237cb9:
 
     # "She was a chunky little acne-faced kid though, nothing like this woman in front of me now."
-    "C'était une petite fille potelée avec de l'acné, rien à voir avec la femme qui se tient devant moi maintenant."
+    "Mais c'était une petite gamine potelée pleine d'acné, rien à voir avec la femme qui se tient devant moi."
 
 # game/Scenes/Tammy/tammy0.rpy:39
 translate french tammy0_b0e79f9b:
@@ -166,7 +166,7 @@ translate french tammy0_111d808d:
 translate french tammy0_ea9445fd:
 
     # tm "Anyways, this one is on me, just because it's nice to see you again. Hope you enjoy the latte."
-    tm "Bref, c’est moi qui t’offre ce verre, juste parce que ça me fait plaisir de te revoir. J’espère que tu apprécieras le latte."
+    tm "Bref, celui-là, c'est pour moi, juste parce que ça me fait plaisir de te revoir. J'espère que ton latte te plaira."
 
 # game/Scenes/Tammy/tammy0.rpy:54
 translate french tammy0_ba613065:
@@ -184,7 +184,7 @@ translate french tammy0_ded59627:
 translate french tammy0_3410e17e:
 
     # pc "I will. Thanks again."
-    pc "Je le ferai. Merci encore."
+    pc "Promis. Merci encore."
 
 # game/Scenes/Tammy/tammy0.rpy:57
 translate french tammy0_ebf00fdb:
@@ -220,5 +220,5 @@ translate french tammy0_37b8db91:
 translate french tammy0_ac438237:
 
     # "I drive off to school."
-    "Je pars en direction de l'école."
+    "Je prends la route de la fac."
 
