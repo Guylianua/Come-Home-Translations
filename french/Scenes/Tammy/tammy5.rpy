@@ -1,16 +1,16 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Tammy/tammy5.rpy:23
 translate french tammy5_8fc5eaa3:
 
     # tm "Hey, [pcname]. I was hoping that you would show up today."
-    tm "Hé, [pcname]. J'espérais que tu te pointerais aujourd'hui."
+    tm "Salut, [pcname]. J'espérais que tu te pointerais aujourd'hui."
 
 # game/Scenes/Tammy/tammy5.rpy:24
 translate french tammy5_0a01ae52:
 
     # tm "I have a favor to ask you."
-    tm "J'ai une faveur à te demander."
+    tm "J'ai un service à te demander."
 
 # game/Scenes/Tammy/tammy5.rpy:25
 translate french tammy5_1c87ad9d:
@@ -28,7 +28,7 @@ translate french tammy5_2a86d305:
 translate french tammy5_6290e18b:
 
     # tm "I even took evenings off from Java Lava, so I can spend more time up here."
-    tm "J'ai même pris mes soirées de congé chez Java Lava pour pouvoir passer plus de temps ici."
+    tm "J'ai même posé mes soirées au Java Lava pour pouvoir passer plus de temps ici."
 
 # game/Scenes/Tammy/tammy5.rpy:28
 translate french tammy5_73b1ac92:
@@ -40,7 +40,7 @@ translate french tammy5_73b1ac92:
 translate french tammy5_4f9b80dd:
 
     # tm "That's what I like to hear!"
-    tm "C'est ce que j'aime entendre !"
+    tm "Voilà ce que je voulais entendre !"
 
 # game/Scenes/Tammy/tammy5.rpy:33
 translate french tammy5_2425bb2b:
@@ -58,7 +58,7 @@ translate french tammy5_0fc31211:
 translate french tammy5_669580a7:
 
     # tm "I mean, yeah. It is a lot of work."
-    tm "Je veux dire, ouais. C'est beaucoup de boulot."
+    tm "Ben, ouais. C'est beaucoup de boulot."
 
 # game/Scenes/Tammy/tammy5.rpy:40
 translate french tammy5_265faf02:
@@ -70,7 +70,7 @@ translate french tammy5_265faf02:
 translate french tammy5_1135a251:
 
     # tm "Anyway, if you're not into it, that's fine. I'll be here though if you want to help."
-    tm "Bref, si ça ne te dit rien, c'est pas grave. Mais je serai là si tu veux de l'aide."
+    tm "Bref, si ça ne te dit rien, c'est pas grave. Mais je serai là si tu veux m'aider."
 
 # game/Scenes/Tammy/tammy5.rpy:48
 translate french tammyspar0_90680151:
@@ -106,19 +106,19 @@ translate french tammyspar0_cb9c08ec:
 translate french tammyspar0_67943849:
 
     # tm "Aw, you're fine."
-    tm "Oh, ça va."
+    tm "Oh, arrête, t'as rien."
 
 # game/Scenes/Tammy/tammy5.rpy:56
 translate french tammyspar0_22fdacf8:
 
     # tm "Thanks for sparring with me though. I felt like it really helped."
-    tm "Merci quand même de t'être entraîné avec moi. J'ai l'impression que ça m'a vraiment aidé."
+    tm "Merci quand même de t'être entraîné avec moi. J'ai l'impression que ça m'a vraiment aidée."
 
 # game/Scenes/Tammy/tammy5.rpy:57
 translate french tammyspar0_0e1da4af:
 
     # pc "You think you're ready?"
-    pc "Tu penses que tu es prêt ?"
+    pc "Tu penses que tu es prête ?"
 
 # game/Scenes/Tammy/tammy5.rpy:58
 translate french tammyspar0_e746934f:
@@ -130,7 +130,7 @@ translate french tammyspar0_e746934f:
 translate french tammyspar0_62a75dd2:
 
     # tm "Think you could come back sometime during the week to spar more? I'll be here in the evening."
-    tm "Tu pourrais revenir un de ces jours cette semaine pour t'entraîner encore ? Je serai là ce soir."
+    tm "Tu pourrais revenir un de ces jours cette semaine pour t'entraîner encore ? Je serai là le soir."
 
 # game/Scenes/Tammy/tammy5.rpy:60
 translate french tammyspar0_61f77a4c:
@@ -148,13 +148,13 @@ translate french tammyspar0_56e3b38a:
 translate french tammyspar0_d48d741a:
 
     # pc "I could do that."
-    pc "Je pourrais faire ça."
+    pc "Ça marche."
 
 # game/Scenes/Tammy/tammy5.rpy:63
 translate french tammyspar0_2c10d237:
 
     # tm "You're kind of good at this stuff you know. You could fight too if you wanted."
-    tm "Tu es plutôt douée pour ça, tu sais. Tu pourrais te battre toi aussi si tu le voulais."
+    tm "Tu es plutôt doué pour ça, tu sais. Tu pourrais te battre toi aussi si tu le voulais."
 
 # game/Scenes/Tammy/tammy5.rpy:64
 translate french tammyspar0_97747303:
@@ -178,7 +178,7 @@ translate french tammyspar0_1fcc5232:
 translate french tammyspar0_efb5c0de:
 
     # tm "I'm going to clean up and head home. I'm so tired."
-    tm "Je vais me rafraîchir et rentrer chez moi. Je suis tellement fatiguée."
+    tm "Je vais me doucher et rentrer chez moi. Je suis tellement fatiguée."
 
 # game/Scenes/Tammy/tammy5.rpy:68
 translate french tammyspar0_f91621b1:
@@ -190,7 +190,7 @@ translate french tammyspar0_f91621b1:
 translate french tammyspar0_8dc2f452:
 
     # "She grabs her things and heads to the ladies' showers, while I head to the men's showers."
-    "Elle attrape ses affaires et se dirige vers les douches des filles, tandis que je me dirige vers celles des garçons."
+    "Elle attrape ses affaires et se dirige vers les douches des femmes, tandis que je vais vers celles des hommes."
 
 # game/Scenes/Tammy/tammy5.rpy:72
 translate french tammyspar0_7d804453:
@@ -202,13 +202,13 @@ translate french tammyspar0_7d804453:
 translate french tammyspar0_37a6f478:
 
     # "It was a fun sparring session though. I'll have to come back and help her spar more before her fight."
-    "C'était quand même une séance de combat d'entraînement sympa. Je vais devoir revenir pour l'aider à s'entraîner davantage avant son combat."
+    "C'était quand même une séance de sparring sympa. Je vais devoir revenir pour l'aider à s'entraîner davantage avant son combat."
 
 # game/Scenes/Tammy/tammy5.rpy:79
 translate french tammyspar0_cc85c375:
 
     # "Now I need to hurry and get to school."
-    "Maintenant, je dois me dépêcher d'aller à l'école."
+    "Maintenant, je dois me dépêcher d'aller à la fac."
 
 # game/Scenes/Tammy/tammy5.rpy:87
 translate french tammyspar0_08c4d45a:
@@ -220,7 +220,7 @@ translate french tammyspar0_08c4d45a:
 translate french tammyspar0_72f2c360:
 
     # tm "I'm glad. Alright, get in the ring so I can beat you up."
-    tm "Je suis content. Bon, monte sur le ring pour que je puisse te tabasser."
+    tm "Je suis contente. Bon, monte sur le ring pour que je puisse te tabasser."
 
 # game/Scenes/Tammy/tammy5.rpy:94
 translate french tammyspar0_8399f090:
@@ -232,7 +232,7 @@ translate french tammyspar0_8399f090:
 translate french tammyspar1_6f0ed0c2:
 
     # tm "Hey, [pcname]. Ready to help me train?"
-    tm "Hé, [pcname]. Prêt à m'aider à m'entraîner ?"
+    tm "Salut, [pcname]. Prêt à m'aider à m'entraîner ?"
 
 # game/Scenes/Tammy/tammy5.rpy:104
 translate french tammyspar1_f420071e:
@@ -250,7 +250,7 @@ translate french tammyspar1_7329cae6:
 translate french tammyspar1_91f2a02c:
 
     # "She holds back on her punches and kicks, but man after a few hundred of them they really start to hurt."
-    "Elle retient ses coups de poing et ses coups de pied, mais bon sang, après quelques centaines d'entre eux, ça commence vraiment à faire mal."
+    "Elle retient ses coups de poing et ses coups de pied, mais bon sang, après quelques centaines, ça commence vraiment à faire mal."
 
 # game/Scenes/Tammy/tammy5.rpy:109
 translate french tammyspar1_cc658c83:
@@ -286,19 +286,19 @@ translate french tammyspar1_209b5ba6:
 translate french tammyspar1_a82bf39b:
 
     # tm "Better for sure. I feel like I'm almost in the zone."
-    tm "Bien mieux, c'est sûr. J'ai l'impression d'être presque dans le rythme."
+    tm "Bien mieux, c'est sûr. J'ai l'impression d'être presque dans ma bulle."
 
 # game/Scenes/Tammy/tammy5.rpy:117
 translate french tammyspar1_3b41957d:
 
     # tm "One more sparring session should do it."
-    tm "Encore une séance de combat d'entraînement devrait suffire."
+    tm "Encore une séance de sparring devrait suffire."
 
 # game/Scenes/Tammy/tammy5.rpy:118
 translate french tammyspar1_de22b3bd:
 
     # tm "You up for it?"
-    tm "Tu es partante ?"
+    tm "Tu es partant ?"
 
 # game/Scenes/Tammy/tammy5.rpy:119
 translate french tammyspar1_c4a56d2f:
@@ -316,7 +316,7 @@ translate french tammyspar1_e5162b79:
 translate french tammyspar1_45351dd0:
 
     # tm "Might be something good in it for you too."
-    tm "Ça pourrait aussi t'apporter quelque chose de positif."
+    tm "Il y aurait peut-être quelque chose à y gagner pour toi aussi."
 
 # game/Scenes/Tammy/tammy5.rpy:122
 translate french tammyspar1_ae871f39:
@@ -328,7 +328,7 @@ translate french tammyspar1_ae871f39:
 translate french tammyspar1_3aaffb9d:
 
     # tm "After the fight, I could see some good things going your way."
-    tm "Après le combat, je vois de bonnes choses s'annoncer pour toi."
+    tm "Après le combat, il pourrait bien t'arriver de bonnes choses."
 
 # game/Scenes/Tammy/tammy5.rpy:124
 translate french tammyspar1_d93e675a:
@@ -340,7 +340,7 @@ translate french tammyspar1_d93e675a:
 translate french tammyspar1_6d5412f5:
 
     # pc "You'll win. You're a great fighter."
-    pc "Tu vas gagner. C'est une excellente combattante."
+    pc "Tu vas gagner. T'es une super combattante."
 
 # game/Scenes/Tammy/tammy5.rpy:126
 translate french tammyspar1_ade4dc1d:
@@ -352,31 +352,31 @@ translate french tammyspar1_ade4dc1d:
 translate french tammyspar1_7c0189e9:
 
     # tm "I'm going to go clean up. I'll see you next time."
-    tm "Je vais aller me rafraîchir. À la prochaine."
+    tm "Je vais aller me doucher. À la prochaine."
 
 # game/Scenes/Tammy/tammy5.rpy:128
 translate french tammyspar1_e08706c1:
 
     # pc "Alright. Bye, Tammy."
-    pc "D'accord. Salut, Tammy."
+    pc "D'accord. Au revoir, Tammy."
 
 # game/Scenes/Tammy/tammy5.rpy:131
 translate french tammyspar1_9ae56f74:
 
     # "She goes to the showers. I clean up too and then leave the gym for the day."
-    "Elle va aux douches. Je me rafraîchis aussi, puis je quitte la salle pour la journée."
+    "Elle va aux douches. Je me douche aussi, puis je quitte la salle pour la journée."
 
 # game/Scenes/Tammy/tammy5.rpy:137
 translate french tammyspar1_cc85c375:
 
     # "Now I need to hurry and get to school."
-    "Maintenant, je dois me dépêcher d’aller à l’école."
+    "Maintenant, je dois me dépêcher d’aller à la fac."
 
 # game/Scenes/Tammy/tammy5.rpy:149
 translate french tammyspar2_6f0ed0c2:
 
     # tm "Hey, [pcname]. Ready to help me train?"
-    tm "Hé, [pcname]. Prêt à m’aider à m’entraîner ?"
+    tm "Salut, [pcname]. Prêt à m’aider à m’entraîner ?"
 
 # game/Scenes/Tammy/tammy5.rpy:150
 translate french tammyspar2_c640c08c:
@@ -388,7 +388,7 @@ translate french tammyspar2_c640c08c:
 translate french tammyspar2_d4e6c2a5:
 
     # tm "Aw, look at you, toughing it out for me."
-    tm "Oh, regarde-toi, tu serres les dents pour moi."
+    tm "Oh, t’es mignon, tu serres les dents pour moi."
 
 # game/Scenes/Tammy/tammy5.rpy:153
 translate french tammyspar2_48881b94:
@@ -442,7 +442,7 @@ translate french tammyspar2_c46a0b54:
 translate french tammyspar2_60bd297a:
 
     # pc "Actually, I take that back. I'm going to need a little while to recuperate from this."
-    pc "En fait, je retire ce que j’ai dit. Je vais avoir besoin d’un peu de temps pour récupérer de ça."
+    pc "En fait, je retire ce que j’ai dit. Je vais avoir besoin d’un peu de temps pour m’en remettre."
 
 # game/Scenes/Tammy/tammy5.rpy:164
 translate french tammyspar2_310e49e5:
@@ -478,7 +478,7 @@ translate french tammyspar2_a2038558:
 translate french tammyspar2_e296303f:
 
     # tm "Thanks again, [pcname]. You're the best."
-    tm "Merci encore, [pcname]. T’es la meilleure."
+    tm "Merci encore, [pcname]. T’es le meilleur."
 
 # game/Scenes/Tammy/tammy5.rpy:170
 translate french tammyspar2_4cac4a98:
@@ -508,25 +508,25 @@ translate french tammyspar2_1523472a:
 translate french tammyspar2_6471f1e5:
 
     # tm "Bye, [pcname]."
-    tm "Salut, [pcname]."
+    tm "Au revoir, [pcname]."
 
 # game/Scenes/Tammy/tammy5.rpy:176
 translate french tammyspar2_a23552f4:
 
     # "We get cleaned up and then leave the gym."
-    "On se rafraîchit puis on quitte la salle de sport."
+    "On se douche, puis on quitte la salle de sport."
 
 # game/Scenes/Tammy/tammy5.rpy:177
 translate french tammyspar2_89763f7f:
 
     # "Tammy's fight is coming up this weekend. I can't wait to see her win this thing."
-    "Le combat de Tammy approche ce week-end. J'ai hâte de la voir gagner ce truc."
+    "Le combat de Tammy approche ce week-end. J'ai hâte de la voir gagner ce combat."
 
 # game/Scenes/Tammy/tammy5.rpy:183
 translate french tammyspar2_cc85c375:
 
     # "Now I need to hurry and get to school."
-    "Maintenant, je dois me dépêcher d'aller à l'école."
+    "Maintenant, je dois me dépêcher d'aller à la fac."
 
 translate french strings:
 
