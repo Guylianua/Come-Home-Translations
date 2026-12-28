@@ -1692,7 +1692,7 @@ translate french strings:
 
     # game/Scenes/Tammy/tammy6.rpy:332
     old "Turn down anal sex, like a crazy person"
-    new "Refuse le sexe anal, comme une fou"
+    new "Refuse le sexe anal, comme un fou"
 
     # game/Scenes/Tammy/tammy6.rpy:346
     old "Rub her asshole"
