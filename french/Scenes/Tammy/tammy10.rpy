@@ -1,10 +1,10 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Tammy/tammy10.rpy:15
 translate french tammy10_24f3f445:
 
     # "I walk into Java Lava a little late. It's pretty close to closing time."
-    "J'arrive un peu en retard au Java Lava. C'est presque l'heure de la fermeture."
+    "J'arrive au Java Lava assez tard. C'est presque l'heure de la fermeture."
 
 # game/Scenes/Tammy/tammy10.rpy:18
 translate french tammy10_4fa8e537:
@@ -70,7 +70,7 @@ translate french tammy10_a846ba2f:
 translate french tammy10_457c4eea:
 
     # tm "I literally just mopped it. It's clean, I promise."
-    tm "Je viens littéralement de passer la serpillière. C'est propre, promis."
+    tm "Je viens tout juste de passer la serpillière. C'est propre, promis."
 
 # game/Scenes/Tammy/tammy10.rpy:34
 translate french tammy10_858e319d:
@@ -106,7 +106,7 @@ translate french tammy10_beaca9d8:
 translate french tammy10_06f7ec20:
 
     # pc "I don't just get naked and lie on every coffee shop floor, you know?"
-    pc "Je ne me déshabille pas et ne m'allonge pas sur n'importe quel sol de café, tu sais ?"
+    pc "Je ne me mets pas tout nu par terre dans n'importe quel café, tu sais ?"
 
 # game/Scenes/Tammy/tammy10.rpy:44
 translate french tammy10_26f492c2:
@@ -166,7 +166,7 @@ translate french tammy10_6219503b:
 translate french tammy10_3efe17f3:
 
     # tm "Ha! I have to get out of here eventually, or Mr. McGee might suspect something."
-    tm "Ha ! Je vais devoir finir par partir d'ici, sinon M. McGee pourrait se douter de quelque chose."
+    tm "Ha ! Je vais devoir finir par partir d'ici, sinon monsieur McGee pourrait se douter de quelque chose."
 
 # game/Scenes/Tammy/tammy10.rpy:58
 translate french tammy10_a34a64e6:
@@ -178,7 +178,7 @@ translate french tammy10_a34a64e6:
 translate french tammy10_5ed4145e:
 
     # pc "Do you think he'd care?"
-    pc "Tu crois que ça l'intéresserait ?"
+    pc "Tu crois que ça le dérangerait ?"
 
 # game/Scenes/Tammy/tammy10.rpy:60
 translate french tammy10_fb0a1fc2:
@@ -214,7 +214,7 @@ translate french tammy10_1dba88d9:
 translate french tammy10_47ec0d16:
 
     # "She bounces up and down my length and I thrust up into her as she comes down."
-    "Elle rebondit de haut en bas sur ma queue et je la pénètre de plus en plus fort quand elle redescend."
+    "Elle rebondit de haut en bas sur ma queue et je la pénètre de plus en plus profondément quand elle redescend."
 
 # game/Scenes/Tammy/tammy10.rpy:68
 translate french tammy10_117836f6:
@@ -274,7 +274,7 @@ translate french tammy10_8fe293f4:
 translate french tammy10_a4df409b:
 
     # "Suzy is standing at the end of the counter, looking at us, tears in her eyes."
-    "Suzy se tient au bout du comptoir, les yeux remplis de larmes, en train de nous regarder."
+    "Suzy est debout au bout du comptoir et nous regarde, les larmes aux yeux."
 
 # game/Scenes/Tammy/tammy10.rpy:85
 translate french tammy10_d41d8cd9:
@@ -310,13 +310,13 @@ translate french tammy10_56f7a730:
 translate french tammy10_15741989:
 
     # tm "Oh God, I'm sorry! Hold on a second!"
-    tm "Oh mon Dieu, je suis désolé ! Attends une seconde !"
+    tm "Oh mon Dieu, je suis désolée ! Attends une seconde !"
 
 # game/Scenes/Tammy/tammy10.rpy:93
 translate french tammy10_f2feb929:
 
     # "But Suzy's already gone, rushing through the back door, slamming it on her way out."
-    "Mais Suzy est déjà partie, se précipitant vers la porte de derrière, la claquant en sortant."
+    "Mais Suzy est déjà partie : elle s'est précipitée par la porte de derrière et l'a claquée en sortant."
 
 # game/Scenes/Tammy/tammy10.rpy:96
 translate french tammy10_3afa0b2a:
@@ -340,19 +340,19 @@ translate french tammy10_cca7ce04:
 translate french tammy10_bff86e04:
 
     # tm "We made a deal that neither of us would do anything without the other."
-    tm "On avait convenu qu'aucune de nous ne ferait rien sans l'autre."
+    tm "On s'était promis qu'aucune de nous deux ne ferait rien sans l'autre."
 
 # game/Scenes/Tammy/tammy10.rpy:100
 translate french tammy10_7151cf1b:
 
     # tm "We both like you, so we were only going to mess around with you together."
-    tm "On t'aime bien toutes les deux, donc on allait seulement s'amuser avec toi ensemble."
+    tm "On t'aime bien toutes les deux, alors on s'était dit qu'on ne s'amuserait avec toi qu'à deux."
 
 # game/Scenes/Tammy/tammy10.rpy:101
 translate french tammy10_c53d3dd6:
 
     # pc "Oh. Well Suzy and I have been doing stuff together too though."
-    pc "Oh. Eh bien, Suzy et moi, on a fait des trucs ensemble aussi."
+    pc "Ah. Pourtant, Suzy et moi, on a fait des trucs ensemble, nous aussi."
 
 # game/Scenes/Tammy/tammy10.rpy:104
 translate french tammy10_8fe9bbe2:
@@ -454,7 +454,7 @@ translate french strings:
 
     # game/Scenes/Tammy/tammy10.rpy:6
     old "Give her a few days and she will come to you in the night in your bedroom."
-    new "Donne-lui quelques jours et elle viendra te voir dans la nuit dans ta chambre."
+    new "Donne-lui quelques jours et elle viendra te voir dans ta chambre pendant la nuit."
 
     # game/Scenes/Tammy/tammy10.rpy:7
     old "Right now, Tammy is refusing to have sex with you. You will have to wait until she is ready."
