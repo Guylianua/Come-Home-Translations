@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Tammy/TammyConversations/tammyq1.rpy:10
 translate french tammyq1_8df91389:
@@ -10,7 +10,7 @@ translate french tammyq1_8df91389:
 translate french tammyq1_227ecc4d:
 
     # pc "Mostly, I studied. Classes were hard there. I had to study all the time just to keep up. And I wasn't even doing that really."
-    pc "Je passais surtout mon temps à étudier. Les cours étaient difficiles là-bas. Je devais étudier tout le temps juste pour suivre. Et je ne le faisais même pas vraiment."
+    pc "Je passais surtout mon temps à étudier. Les cours étaient difficiles là-bas. Je devais étudier tout le temps, juste pour suivre. Et encore, j'y arrivais à peine."
 
 # game/Scenes/Tammy/TammyConversations/tammyq1.rpy:12
 translate french tammyq1_6aa10827:
@@ -46,13 +46,13 @@ translate french tammyq1_e5b4e8e2:
 translate french tammyq1_4461663f:
 
     # tm "That bad huh?"
-    tm "C'était si terrible que ça ?"
+    tm "C'était si nul que ça ?"
 
 # game/Scenes/Tammy/TammyConversations/tammyq1.rpy:18
 translate french tammyq1_82a8dd28:
 
     # pc "No, it wasn't bad. But I wasn't really me down there."
-    pc "Non, ce n'était pas terrible. Mais je n'étais pas vraiment moi-même là-bas."
+    pc "Non, ce n'était pas nul. Mais je n'étais pas vraiment moi-même là-bas."
 
 # game/Scenes/Tammy/TammyConversations/tammyq1.rpy:19
 translate french tammyq1_67c2a06d:
@@ -76,7 +76,7 @@ translate french tammyq1_bfbea163:
 translate french tammyq1_9ae15d59:
 
     # pc "Yeah, I guess so. It feels weird honestly. Like something that didn't even happen."
-    pc "Ouais, je suppose. Ça fait bizarre, honnêtement. Comme si ça ne s’était même pas produit."
+    pc "Ouais, je suppose. Ça fait bizarre, honnêtement. Comme si ce n'était même pas arrivé."
 
 # game/Scenes/Tammy/TammyConversations/tammyq1.rpy:23
 translate french tammyq1_8f6ca0d6:
