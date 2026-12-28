@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Tammy/TammyGym/tammygym.rpy:18
 translate french tammygymnormal_58882cf4:
@@ -10,13 +10,13 @@ translate french tammygymnormal_58882cf4:
 translate french tammygymnormal_f8739613:
 
     # "First I spot her."
-    "D’abord, je la guide."
+    "D'abord, je la pare."
 
 # game/Scenes/Tammy/TammyGym/tammygym.rpy:22
 translate french tammygymnormal_b03ba21e:
 
     # "Then she spots me."
-    "Puis c’est elle qui me guide."
+    "Puis elle me pare."
 
 # game/Scenes/Tammy/TammyGym/tammygym.rpy:26
 translate french tammygymnormal_92c57df3:
@@ -46,7 +46,7 @@ translate french tammygymsex_4664af7e:
 translate french tammygymdate_4a0ba4cc:
 
     # tm "Do you want to maybe go on a date with me at the Park?"
-    tm "Tu veux peut-être sortir avec moi au parc ?"
+    tm "Ça te dirait, un rencard avec moi au parc ?"
 
 # game/Scenes/Tammy/TammyGym/tammygym.rpy:56
 translate french tammygymdate_c7ad2d66:
@@ -58,7 +58,7 @@ translate french tammygymdate_c7ad2d66:
 translate french tammygymdate_e1a14ce4:
 
     # "We both get changed and head out to the park."
-    "On se change tous les deux et on part au parc."
+    "On se change tous les deux et on file au parc."
 
 # game/Scenes/Tammy/TammyGym/tammygym.rpy:60
 translate french tammygymdate_c7ad2d66_1:
@@ -76,7 +76,7 @@ translate french tammygymdate_e1a14ce4_1:
 translate french tammygymdate_2b31a184:
 
     # tm "Okay, no problem."
-    tm "OK, pas de problème."
+    tm "D'accord, pas de problème."
 
 # game/Scenes/Tammy/TammyGym/tammygym.rpy:65
 translate french tammygymdate_795eb20f:
@@ -92,11 +92,11 @@ translate french strings:
 
     # game/Scenes/Tammy/TammyGym/tammygym.rpy:36
     old "Eat Pussy"
-    new "Léchage de chatte"
+    new "Lui lécher la chatte"
 
     # game/Scenes/Tammy/TammyGym/tammygym.rpy:38
     old "Eat Pussy (NEW)"
-    new "Léchage de chatte (NOUVEAU)"
+    new "Lui lécher la chatte (NOUVEAU)"
 
     # game/Scenes/Tammy/TammyGym/tammygym.rpy:44
     old "No sex"
