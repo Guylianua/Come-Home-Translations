@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Tammy/TammyConversations/tammyp1.rpy:12
 translate french tammyp1_f68fca00:
@@ -16,7 +16,7 @@ translate french tammyp1_45410ac1:
 translate french tammyp1_9613f9be:
 
     # tm "Fuck-buddies, one-night-stands, and friends-with-benefits. That's about it really."
-    tm "Des plans cul, des aventures d'un soir et des amis avec avantages. C'est à peu près tout, en fait."
+    tm "Des plans cul, des coups d'un soir et des sexfriends. C'est à peu près tout, en fait."
 
 # game/Scenes/Tammy/TammyConversations/tammyp1.rpy:16
 translate french tammyp1_a4d167d7:
