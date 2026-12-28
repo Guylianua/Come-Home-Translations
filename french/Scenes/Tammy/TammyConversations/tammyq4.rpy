@@ -1,10 +1,10 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Tammy/TammyConversations/tammyq4.rpy:10
 translate french tammyq4_4b68ecb1:
 
     # tm "What do you think about girls with muscles?"
-    tm "Que penses-tu des filles musclées ?"
+    tm "Tu penses quoi des filles musclées ?"
 
 # game/Scenes/Tammy/TammyConversations/tammyq4.rpy:13
 translate french tammyq4_37be1a56:
@@ -22,19 +22,19 @@ translate french tammyq4_26e72fb3:
 translate french tammyq4_17f36dd7:
 
     # tm "I'm not bodybuilding or anything, but I need some more strength. Some more weight."
-    tm "Je ne fais pas de musculation ni rien, mais j'ai besoin d'un peu plus de force. Un peu plus de masse."
+    tm "Je ne fais pas de bodybuilding ni rien, mais j'ai besoin d'un peu plus de force. Un peu plus de masse."
 
 # game/Scenes/Tammy/TammyConversations/tammyq4.rpy:19
 translate french tammyq4_9e66a6eb:
 
     # tm "That way I can take on heavier opponents."
-    tm "Comme ça, je pourrai affronter des adversaires plus costauds."
+    tm "Comme ça, je pourrai affronter des adversaires plus lourdes."
 
 # game/Scenes/Tammy/TammyConversations/tammyq4.rpy:20
 translate french tammyq4_d29900c3:
 
     # pc "I'm all for it baby. You're going to look amazing, no matter what."
-    pc "Je suis tout à fait d'accord, chérie. Tu seras superbe, quoi qu'il arrive."
+    pc "Je suis à fond pour, bébé. Tu seras superbe, quoi qu'il arrive."
 
 # game/Scenes/Tammy/TammyConversations/tammyq4.rpy:23
 translate french tammyq4_b9f47d76:
@@ -46,31 +46,31 @@ translate french tammyq4_b9f47d76:
 translate french tammyq4_17f36dd7_1:
 
     # tm "I'm not bodybuilding or anything, but I need some more strength. Some more weight."
-    tm "Je ne fais pas de musculation ni rien, mais j’ai besoin d’un peu plus de force. Un peu plus de masse."
+    tm "Je ne fais pas de bodybuilding ni rien, mais j'ai besoin d'un peu plus de force. Un peu plus de masse."
 
 # game/Scenes/Tammy/TammyConversations/tammyq4.rpy:27
 translate french tammyq4_9e66a6eb_1:
 
     # tm "That way I can take on heavier opponents."
-    tm "Comme ça, je pourrai affronter des adversaires plus lourds."
+    tm "Comme ça, je pourrai affronter des adversaires plus lourdes."
 
 # game/Scenes/Tammy/TammyConversations/tammyq4.rpy:28
 translate french tammyq4_a96d4c0f:
 
     # pc "I'm sure you'll look great, if you're not bodybuilding."
-    pc "Je suis sûre que tu seras superbe, même si tu ne fais pas de musculation."
+    pc "Je suis sûr que tu seras superbe, tant que tu ne fais pas de bodybuilding."
 
 # game/Scenes/Tammy/TammyConversations/tammyq4.rpy:30
 translate french tammyq4_3d32de39:
 
     # tm "Bodybuilders look great too."
-    tm "Les culturistes sont superbes aussi."
+    tm "Les bodybuildeuses sont superbes aussi."
 
 # game/Scenes/Tammy/TammyConversations/tammyq4.rpy:31
 translate french tammyq4_71cadbfa:
 
     # pc "I'm just not into them."
-    pc "C’est juste que ça ne m’intéresse pas."
+    pc "C’est juste que ce n’est pas mon truc."
 
 # game/Scenes/Tammy/TammyConversations/tammyq4.rpy:34
 translate french tammyq4_6de228a4:
@@ -106,13 +106,13 @@ translate french tammyq4_1aed1932:
 translate french tammyq4_17f36dd7_2:
 
     # tm "I'm not bodybuilding or anything, but I need some more strength. Some more weight."
-    tm "Je ne fais pas de musculation ni rien, mais j'ai besoin d'un peu plus de force. Un peu plus de poids."
+    tm "Je ne fais pas de bodybuilding ni rien, mais j'ai besoin d'un peu plus de force. Un peu plus de masse."
 
 # game/Scenes/Tammy/TammyConversations/tammyq4.rpy:43
 translate french tammyq4_9e66a6eb_2:
 
     # tm "That way I can take on heavier opponents."
-    tm "Comme ça, je pourrai affronter des adversaires plus lourds."
+    tm "Comme ça, je pourrai affronter des adversaires plus lourdes."
 
 # game/Scenes/Tammy/TammyConversations/tammyq4.rpy:44
 translate french tammyq4_8545245e:
@@ -154,7 +154,7 @@ translate french strings:
 
     # game/Scenes/Tammy/TammyConversations/tammyq4.rpy:12
     old "I love a muscle mommy"
-    new "J'adore les mamans musclées"
+    new "J'adore les femmes musclées"
 
     # game/Scenes/Tammy/TammyConversations/tammyq4.rpy:21
     old "As long as they don't get too big"
