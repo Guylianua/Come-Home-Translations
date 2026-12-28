@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Tammy/TammyConversations/tammyq2.rpy:10
 translate french tammyq2_20987c31:
@@ -22,13 +22,13 @@ translate french tammyq2_6f1ea561:
 translate french tammyq2_8d51a089:
 
     # tm "You do whatever makes you happy. Maybe I'll even join in sometime."
-    tm "Fais ce qui te rend heureuse. Peut-être que je me joindrai même à toi un jour."
+    tm "Fais ce qui te rend heureux. Peut-être même que je me joindrai à vous un de ces jours."
 
 # game/Scenes/Tammy/TammyConversations/tammyq2.rpy:18
 translate french tammyq2_29014446:
 
     # pc "I'm glad you're cool with it."
-    pc "Je suis contente que ça ne te dérange pas."
+    pc "Je suis content que ça ne te dérange pas."
 
 # game/Scenes/Tammy/TammyConversations/tammyq2.rpy:19
 translate french tammyq2_31b4c384:
@@ -64,7 +64,7 @@ translate french tammyq2_11c7e8b1:
 translate french tammyq2_26f0fda9:
 
     # tm "Do whatever makes you happy. Maybe I'll even join in sometime."
-    tm "Fais ce qui te rend heureuse. Peut-être que je me joindrai même à toi un de ces jours."
+    tm "Fais ce qui te rend heureux. Peut-être même que je me joindrai à vous un de ces jours."
 
 # game/Scenes/Tammy/TammyConversations/tammyq2.rpy:28
 translate french tammyq2_cd96d818:
