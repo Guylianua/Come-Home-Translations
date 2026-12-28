@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Tammy/tammy1.rpy:12
 translate french tammy1_61f20ba2:
@@ -106,7 +106,7 @@ translate french tammy1_7e8b0ee1:
 translate french tammy1_40dda578:
 
     # pc "Isn't that place pretty rough?"
-    pc "C'est pas un endroit un peu rude là-bas ?"
+    pc "C'est pas un coin un peu chaud, là-bas ?"
 
 # game/Scenes/Tammy/tammy1.rpy:39
 translate french tammy1_6f117f59:
@@ -142,7 +142,7 @@ translate french tammy1_b79833dd:
 translate french tammy1_f14b89df:
 
     # pc "I guess I could do that."
-    pc "Je pense que je pourrais faire ça."
+    pc "Ça devrait pouvoir se faire."
 
 # game/Scenes/Tammy/tammy1.rpy:45
 translate french tammy1_26cf52a7:
@@ -166,13 +166,13 @@ translate french tammy1_fca9b16a:
 translate french tammy1_195d6734:
 
     # pc "All right, I'm sold."
-    pc "D'accord, tu m'as convaincue."
+    pc "D'accord, tu m'as convaincu."
 
 # game/Scenes/Tammy/tammy1.rpy:50
 translate french tammy1_4047c36d:
 
     # "Tammy and I chit-chat for a little bit longer, then a crowd of customers comes in and she has to get back to work."
-    "Tammy et moi bavardons encore un peu, puis une foule de clients entre et elle doit retourner travailler."
+    "Tammy et moi bavardons encore un peu, puis tout un groupe de clients arrive et elle doit retourner travailler."
 
 # game/Scenes/Tammy/tammy1.rpy:51
 translate french tammy1_c0781de6:
