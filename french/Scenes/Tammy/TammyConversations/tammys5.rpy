@@ -1,16 +1,16 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Tammy/TammyConversations/tammys5.rpy:13
 translate french tammys5_48948579:
 
     # tm "Naw... I don't have the money for that."
-    tm "Non… j’ai pas les moyens pour ça."
+    tm "Non… j’ai pas les moyens."
 
 # game/Scenes/Tammy/TammyConversations/tammys5.rpy:15
 translate french tammys5_4d8e4809:
 
     # tm "Can't afford a car payment. Or insurance. Or gas."
-    tm "Je ne peux pas me permettre de payer une voiture. Ni l'assurance. Ni l'essence."
+    tm "Je ne peux pas me permettre les mensualités d'une voiture. Ni l'assurance. Ni l'essence."
 
 # game/Scenes/Tammy/TammyConversations/tammys5.rpy:17
 translate french tammys5_5b66a54d:
@@ -28,19 +28,19 @@ translate french tammys5_f17af986:
 translate french tammys5_2dbf0af7:
 
     # pc "You just run all over town?"
-    pc "Tu cours partout en ville ?"
+    pc "Tu te déplaces en courant dans toute la ville ?"
 
 # game/Scenes/Tammy/TammyConversations/tammys5.rpy:21
 translate french tammys5_12ac523e:
 
     # tm "Yeah, pretty much. I'm surprised you haven't seen me."
-    tm "Ouais, à peu près. Je suis surpris que tu ne m'aies pas vu."
+    tm "Ouais, à peu près. Je suis surprise que tu ne m'aies pas vue."
 
 # game/Scenes/Tammy/TammyConversations/tammys5.rpy:22
 translate french tammys5_61bf3490:
 
     # tm "It helps with my cardio too. Which is good, because I hate treadmills."
-    tm "Ça m'aide aussi pour mon cardio. Ce qui est bien, parce que je déteste les tapis de course."
+    tm "Ça m'aide aussi pour mon cardio. Et tant mieux, parce que je déteste les tapis de course."
 
 # game/Scenes/Tammy/TammyConversations/tammys5.rpy:24
 translate french tammys5_8632be03:
@@ -58,13 +58,13 @@ translate french tammys5_d68e2014:
 translate french tammys5_60385a7d:
 
     # tm "When it's raining, I get wet."
-    tm "Quand il pleut, je me fais mouiller."
+    tm "Quand il pleut, je suis trempée."
 
 # game/Scenes/Tammy/TammyConversations/tammys5.rpy:28
 translate french tammys5_fde216a9:
 
     # tm "I'm not going to melt."
-    tm "Je ne vais pas fondre."
+    tm "Je ne suis pas en sucre."
 
 # game/Scenes/Tammy/TammyConversations/tammys5.rpy:29
 translate french tammys5_38a7c577:
@@ -76,7 +76,7 @@ translate french tammys5_38a7c577:
 translate french tammys5_2f02c5cf:
 
     # tm "Maybe you should. It'll keep you healthy."
-    tm "Tu devrais peut-être. Ça te permettra de rester en forme."
+    tm "Peut-être que tu devrais. Ça te permettra de rester en forme."
 
 # game/Scenes/Tammy/TammyConversations/tammys5.rpy:33
 translate french tammys5_f435d759:
