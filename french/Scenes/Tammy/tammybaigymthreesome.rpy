@@ -1226,7 +1226,7 @@ translate french strings:
 
     # game/Scenes/Tammy/tammybaigymthreesome.rpy:4
     old "After that, invite Bai to come to the gym with you by talking to him on the phone or on a date. If you are on a romance path with Bai, this option will only be available after having sex with him. Then go to the gym on a weekend morning and workout with Tammy."
-    new "Après ça, invite Bai à venir à la salle de sport avec toi en lui parlant au téléphone ou lors d'un rendez-vous. Si tu suis la voie romantique avec Bai, cette option ne sera disponible qu'après avoir couché avec lui. Ensuite, va à la salle de sport un matin de week-end et entraîne-toi avec Tammy."
+    new "Après ça, invite Bai à venir à la salle de sport avec toi en lui parlant au téléphone ou lors d'un rendez-vous. Si tu vis une histoire d'amour avec Bai, cette option ne sera disponible qu'après avoir couché avec lui. Ensuite, va à la salle de sport un matin de week-end et entraîne-toi avec Tammy."
 
     # game/Scenes/Tammy/tammybaigymthreesome.rpy:259
     old "Finish in Bai"
