@@ -1,10 +1,10 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Tammy/TammyDates/tammyparkdate.rpy:26
 translate french tammyparkstartdate_65b5db69:
 
     # "Tammy and I walk around the trails, chit-chatting for a while."
-    "Tammy et moi, on se promène sur les sentiers en bavardant un moment."
+    "Tammy et moi nous promenons sur les sentiers en bavardant un moment."
 
 # game/Scenes/Tammy/TammyDates/tammyparkdate.rpy:34
 translate french tammyparkstartdate_330ddafe:
@@ -28,7 +28,7 @@ translate french tammyparkstartdate_6cb3d585:
 translate french tammyparkstartdate_660af5b5:
 
     # "Then we make out for a while, just enjoying each other's company and the feeling of our bodies next to one another."
-    "Puis on s’embrasse un moment, profitant simplement de la compagnie de l’autre et de la sensation de nos corps l’un contre l’autre."
+    "Puis on s'embrasse un moment, en profitant simplement de la compagnie de l'autre et de la sensation de nos corps l'un contre l'autre."
 
 # game/Scenes/Tammy/TammyDates/tammyparkdate.rpy:49
 translate french tammyparkstartdate_9c411538:
