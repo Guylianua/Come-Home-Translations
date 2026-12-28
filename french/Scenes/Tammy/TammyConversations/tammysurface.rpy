@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-06-02 13:12
+# TODO: Translation updated at 2026-06-02 13:12
 
 # game/Scenes/Tammy/TammyConversations/tammysurface.rpy:2
 translate french tammysurface_33ee1634:
@@ -10,7 +10,7 @@ translate french tammysurface_33ee1634:
 translate french tammysurface_c134f55b:
 
     # "We just talk about nothing important for a while."
-    "On parle juste de choses sans importance pendant un moment."
+    "On parle de tout et de rien pendant un moment."
 
 translate french strings:
 
@@ -21,4 +21,3 @@ translate french strings:
     # game/Scenes/Tammy/TammyConversations/tammysurface.rpy:12
     old "Do you have a car?"
     new "Tu as une voiture ?"
-
